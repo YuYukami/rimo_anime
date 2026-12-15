@@ -136,10 +136,22 @@ function seasonCard(a) {
         <dt>製作公司</dt><dd>${esc(a.studio || '—')}</dd>
         ${a.genre ? `<dt>類型</dt><dd>${esc(a.genre)}</dd>` : ''}
       </dl>
-      <div class="sites">${siteLinks(a.sites)}</div>
+      <div class="sites">${siteLinks([...a.sites, ...providerSites(a.title)])}</div>
       <div class="actions">${action}</div>
     </div>
   </article>`;
+}
+
+/** 使用者自訂的搜尋網站：把動畫名稱套進網址範本（{title}），程式不綁定任何特定網站 */
+function providerSites(title) {
+  const q = encodeURIComponent(title || '');
+  return store.getProviders()
+    .filter((p) => p.tpl)
+    .map((p) => ({
+      name: p.name || '搜尋',
+      url: p.tpl.includes('{title}') ? p.tpl.replaceAll('{title}', q) : p.tpl + q,
+      kind: 'search',
+    }));
 }
 
 /** 合併觀看網站（同名時，直接連結優先於搜尋連結） */
@@ -176,7 +188,7 @@ function listSites(it) {
   const sites = mergeSites(it.sites || [], catalogSitesFor(it));
   // 你有 Netflix 會員：沒有直接連結時附上 Netflix 站內搜尋
   if (!sites.some((s) => s.name === 'Netflix')) sites.push(netflixSearch(it.title));
-  return sites;
+  return mergeSites(sites, providerSites(it.title));
 }
 
 function listCard(it) {
@@ -602,8 +614,30 @@ $('#btn-settings').addEventListener('click', () => {
   const cfg = store.getSync();
   formSync.elements.token.value = cfg.token || '';
   formSync.elements.gistId.value = cfg.gistId || '';
+  $('#form-providers').elements.providers.value = store
+    .getProviders()
+    .map((p) => `${p.name} | ${p.tpl}`)
+    .join('\n');
   paintSync(store.getSyncState());
   dlgSync.showModal();
+});
+
+$('#form-providers').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const providers = e.target.elements.providers.value
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .map((line) => {
+      const i = line.search(/[|｜]/);
+      return i < 0
+        ? { name: '搜尋', tpl: line }
+        : { name: line.slice(0, i).trim() || '搜尋', tpl: line.slice(i + 1).trim() };
+    })
+    .filter((p) => p.tpl);
+  store.setProviders(providers);
+  render();
+  toast(providers.length ? `已更新自訂搜尋網站（${providers.length} 個）` : '已清空自訂搜尋網站');
 });
 formSync.addEventListener('submit', async (e) => {
   e.preventDefault();

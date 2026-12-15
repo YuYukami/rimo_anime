@@ -105,6 +105,16 @@
       </div>
     </form>
     <hr>
+    <form id="form-providers">
+      <label>自訂搜尋網站（每行一個：名稱 | 網址，用 <code>{title}</code> 代入動畫名稱）
+        <textarea name="providers" rows="3" placeholder="例如：某站 | https://example.com/?s={title}"></textarea>
+      </label>
+      <p class="hint">每部動畫的卡片會多出這些搜尋鈕，用動畫名稱到該網站搜尋。網址由你自己填寫與維護；啟用同步後會跟著清單在各裝置之間同步。</p>
+      <div class="dlg-actions">
+        <button class="btn primary" value="save">儲存搜尋網站</button>
+      </div>
+    </form>
+    <hr>
     <div class="dlg-actions start">
       <button class="btn" type="button" id="btn-export">匯出備份 JSON</button>
       <label class="btn">匯入備份 JSON<input type="file" id="file-import" accept="application/json,.json" hidden></label>

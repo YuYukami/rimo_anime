@@ -1,17 +1,50 @@
 // 待看 / 已看過清單：存在 localStorage，可選擇同步到 GitHub 私人 Gist
 const KEY = 'rimo-anime:list:v1';
 const SYNC_KEY = 'rimo-anime:sync:v1';
+const PROVIDERS_KEY = 'rimo-anime:providers:v1';
 const GIST_FILE = 'rimo-anime-list.json';
 
 const listeners = new Set();
 let data = load();
+migrateLegacyProviders();
+
+// 舊版的自訂搜尋網站存在獨立 key；搬進清單資料後寫回一次並清掉舊 key，日後才會跟著同步
+function migrateLegacyProviders() {
+  if (localStorage.getItem(PROVIDERS_KEY) === null) return;
+  localStorage.removeItem(PROVIDERS_KEY);
+  localStorage.setItem(KEY, JSON.stringify(data));
+}
 
 function load() {
+  let d;
   try {
-    const d = JSON.parse(localStorage.getItem(KEY));
-    if (d && d.items) return d;
+    d = JSON.parse(localStorage.getItem(KEY));
   } catch {}
-  return { version: 1, items: {} };
+  if (!d || !d.items) d = { version: 1, items: {} };
+  // 從舊版獨立儲存的自訂搜尋網站搬進清單資料，之後就會跟著同步
+  if (!Array.isArray(d.providers)) {
+    try {
+      const legacy = JSON.parse(localStorage.getItem(PROVIDERS_KEY));
+      if (Array.isArray(legacy)) {
+        d.providers = legacy;
+        d.providersUpdatedAt = Date.now();
+      }
+    } catch {}
+    if (!Array.isArray(d.providers)) d.providers = [];
+  }
+  return d;
+}
+
+// ---------- 自訂搜尋網站（通用範本，跟著清單一起同步）----------
+// 每筆為 { name, tpl }，tpl 裡的 {title} 會換成動畫名稱。網址由使用者自行填寫維護。
+export function getProviders() {
+  return data.providers || [];
+}
+export function setProviders(arr) {
+  data.providers = Array.isArray(arr) ? arr : [];
+  data.providersUpdatedAt = Date.now();
+  persist();
+  scheduleSync();
 }
 
 function persist() {
@@ -76,6 +109,12 @@ function merge(remote) {
       changed = true;
     }
   }
+  // 自訂搜尋網站整組以較新的時間戳為準
+  if ((remote.providersUpdatedAt || 0) > (data.providersUpdatedAt || 0)) {
+    data.providers = Array.isArray(remote.providers) ? remote.providers : [];
+    data.providersUpdatedAt = remote.providersUpdatedAt;
+    changed = true;
+  }
   return changed;
 }
 
@@ -89,6 +128,7 @@ export function importJSON(text) {
   // 匯入的資料視為最新
   const now = Date.now();
   for (const it of Object.values(parsed.items)) it.updatedAt = Math.max(it.updatedAt || 0, now);
+  if (Array.isArray(parsed.providers)) parsed.providersUpdatedAt = now;
   merge(parsed);
   persist();
   scheduleSync();
