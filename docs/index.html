@@ -74,14 +74,14 @@
   <!-- 搜尋 / 手動新增 -->
   <dialog id="dlg-add" closedby="any" aria-labelledby="dlg-add-title" class="wide">
     <div class="dlg-head">
-      <h2 id="dlg-add-title">搜尋動畫加入待看</h2>
+      <h2 id="dlg-add-title">搜尋動畫加入待看（新番、舊番都可以）</h2>
       <button class="icon-btn" type="button" data-close aria-label="關閉">✕</button>
     </div>
     <form id="form-search" class="search-row">
-      <input name="q" type="search" placeholder="輸入日文、英文或羅馬拼音名稱（AniList 搜尋）" required>
+      <input name="q" type="search" placeholder="輸入動畫名稱（中文可搜動畫瘋、YouTube；日文 / 英文可搜 AniList）" required>
       <button class="btn primary">搜尋</button>
     </form>
-    <p class="hint">AniList 沒有中文名，加入後可按「編輯」改成中文名稱。也可以 <button type="button" class="link" id="btn-manual">直接手動新增</button>。</p>
+    <p class="hint">中文名稱會搜尋巴哈動畫瘋的所有動畫和木棉花、Ani-One 的 YouTube 播放清單；AniList 沒有中文名，從 AniList 加入的可以按「編輯」改名。找不到也可以 <button type="button" class="link" id="btn-manual">直接手動新增</button>。</p>
     <div id="search-results" class="results"></div>
   </dialog>
 

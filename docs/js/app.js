@@ -1,5 +1,6 @@
 import * as store from './store.js';
-import { buildSites } from './sites.js';
+import { buildSites, netflixSearch, youtubePlaylistUrl, aniRefUrl } from './sites.js';
+import { normTitle, findPlaylists, sameTitle } from './match.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -13,6 +14,9 @@ const state = {
   sort: { season: 'date', towatch: 'added', watched: 'added' },
   season: null, // season.json
   seasonById: new Map(),
+  catalog: null, // catalog.json：動畫瘋所有動畫 + YouTube 播放清單
+  aniByAcg: new Map(),
+  aniByTitle: new Map(),
 };
 
 // ---------- 小工具 ----------
@@ -138,7 +142,48 @@ function seasonCard(a) {
   </article>`;
 }
 
+/** 合併觀看網站（同名時，直接連結優先於搜尋連結） */
+function mergeSites(...lists) {
+  const map = new Map();
+  for (const s of lists.flat()) {
+    if (!s?.url) continue;
+    const cur = map.get(s.name);
+    if (!cur || (cur.kind === 'search' && s.kind !== 'search')) map.set(s.name, s);
+  }
+  return [...map.values()];
+}
+
+/** 從舊番目錄找這部動畫的動畫瘋 / YouTube 播放清單 */
+function catalogEntry(it) {
+  if (!state.catalog) return null;
+  const acg = it.id?.startsWith('acg-') ? it.id.slice(4) : '';
+  return (acg && state.aniByAcg.get(acg)) || state.aniByTitle.get(normTitle(it.title)) || null;
+}
+
+function catalogSitesFor(it) {
+  const cat = state.catalog;
+  if (!cat) return [];
+  const out = [];
+  const a = catalogEntry(it);
+  if (a) out.push({ name: '巴哈姆特動畫瘋', url: aniRefUrl(a.sn), kind: 'official' });
+  for (const p of findPlaylists([it.title], cat.youtube)) {
+    out.push({ name: p.ch, url: youtubePlaylistUrl(p.id), kind: 'official' });
+  }
+  return out;
+}
+
+function listSites(it) {
+  const sites = mergeSites(it.sites || [], catalogSitesFor(it));
+  // 你有 Netflix 會員：沒有直接連結時附上 Netflix 站內搜尋
+  if (!sites.some((s) => s.name === 'Netflix')) sites.push(netflixSearch(it.title));
+  return sites;
+}
+
 function listCard(it) {
+  // 加入時資料還沒補齊的，顯示時用舊番目錄補上製作公司 / 開播日
+  const ce = catalogEntry(it);
+  const studio = it.studio || ce?.s || '';
+  const premiere = it.premiere || ce?.d || '';
   const watched = it.status === 'watched';
   const link = it.acgUrl || it.anilistUrl;
   const titleHtml = link
@@ -156,11 +201,11 @@ function listCard(it) {
       <h3 class="title">${titleHtml}</h3>
       ${it.titleJa ? `<p class="sub" title="${esc(it.titleJa)}">${esc(it.titleJa)}</p>` : ''}
       <dl class="facts">
-        <dt>開播日期</dt><dd>${fmtDate(it.premiere) || '未定'}</dd>
-        <dt>製作公司</dt><dd>${esc(it.studio || '—')}</dd>
+        <dt>開播日期</dt><dd>${fmtDate(premiere) || esc(it.premiereText || '') || '未定'}</dd>
+        <dt>製作公司</dt><dd>${esc(studio || '—')}</dd>
         ${when}
       </dl>
-      <div class="sites">${siteLinks(it.sites, it.customSites)}</div>
+      <div class="sites">${siteLinks(listSites(it), it.customSites)}</div>
       ${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}
       <div class="actions">
         ${watched
@@ -372,49 +417,84 @@ $('#btn-add').addEventListener('click', () => {
 });
 
 let lastResults = [];
+const ANILIST_QUERY = `query($q:String){Page(perPage:15){media(search:$q,type:ANIME,isAdult:false,sort:SEARCH_MATCH){
+  id siteUrl format episodes title{native romaji english} synonyms startDate{year month day}
+  coverImage{large} studios(isMain:true){nodes{name}} externalLinks{site url type} nextAiringEpisode{airingAt episode}}}}`;
+
+async function anilistSearch(q) {
+  const res = await fetch('https://graphql.anilist.co', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ query: ANILIST_QUERY, variables: { q } }),
+  });
+  const json = await res.json();
+  return json.data?.Page?.media || [];
+}
+
+/** 在舊番目錄（動畫瘋所有動畫、YouTube 播放清單）裡用中文搜尋 */
+function catalogSearch(q) {
+  const cat = state.catalog;
+  const k = normTitle(q);
+  if (!cat || !k) return { ani: [], yt: [] };
+  const seasonAcg = new Set((state.season?.items || []).map((a) => a.acgSn));
+  const hit = (t) => t && normTitle(t).includes(k);
+  const ani = cat.ani.filter((a) => !seasonAcg.has(a.acg) && (hit(a.t) || hit(a.j))).slice(0, 40);
+  const covered = new Set();
+  for (const a of ani) for (const p of findPlaylists([a.t], cat.youtube)) covered.add(p.id);
+  const yt = cat.youtube.filter((p) => !covered.has(p.id) && hit(p.t)).slice(0, 30);
+  return { ani, yt };
+}
+
+const catalogId = (a) => (a.acg ? `acg-${a.acg}` : `ani-${a.sn}`);
+const section = (title, rows) => (rows ? `<h4 class="res-head">${esc(title)}</h4>${rows}` : '');
+
 $('#form-search').addEventListener('submit', async (e) => {
   e.preventDefault();
   const q = e.target.elements.q.value.trim();
   const box = $('#search-results');
-  box.innerHTML = '<p class="hint">搜尋中…</p>';
-  // 先找本季新番（有中文名）
   const local = (state.season?.items || []).filter((a) => matchesQuery(a, q));
-  try {
-    const res = await fetch('https://graphql.anilist.co', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        query: `query($q:String){Page(perPage:15){media(search:$q,type:ANIME,isAdult:false,sort:SEARCH_MATCH){
-          id siteUrl format episodes title{native romaji english} startDate{year month day}
-          coverImage{large} studios(isMain:true){nodes{name}} externalLinks{site url type} nextAiringEpisode{airingAt episode}}}}`,
-        variables: { q },
-      }),
-    });
-    const json = await res.json();
-    lastResults = json.data?.Page?.media || [];
-  } catch (err) {
-    lastResults = [];
-    toast('AniList 搜尋失敗，請稍後再試');
-  }
-  const localHtml = local
-    .map((a) => resultRow({
+  const { ani, yt } = catalogSearch(q);
+
+  let html =
+    section('本季新番', local.map((a) => resultRow({
       key: `season:${a.id}`,
       cover: a.cover || a.coverHQ,
       title: a.title,
-      sub: `本季新番・${a.studio || ''}・${a.premiere || ''}`,
+      sub: [a.studio, a.premiere].filter(Boolean).join('・'),
       listed: store.get(a.id),
-    }))
-    .join('');
-  const remoteHtml = lastResults
-    .map((m) => resultRow({
-      key: `anilist:${m.id}`,
-      cover: m.coverImage?.large,
-      title: m.title.native || m.title.romaji,
-      sub: [m.title.romaji, m.format, m.startDate?.year, (m.studios?.nodes || []).map((n) => n.name).join(' / ')].filter(Boolean).join('・'),
-      listed: store.get(`al-${m.id}`),
-    }))
-    .join('');
-  box.innerHTML = localHtml + remoteHtml || '<p class="hint">找不到結果，可以改用「直接手動新增」。</p>';
+    })).join('')) +
+    section('巴哈姆特動畫瘋', ani.map((a) => {
+      const ytHit = findPlaylists([a.t], state.catalog.youtube).map((p) => p.ch.replace(' YouTube', ''));
+      return resultRow({
+        key: `ani:${a.sn}`,
+        cover: a.c,
+        title: a.t,
+        sub: [a.y, a.n, a.s, ytHit.length ? `YouTube：${ytHit.join('、')}` : ''].filter(Boolean).join('・'),
+        listed: store.get(catalogId(a)),
+      });
+    }).join('')) +
+    section('YouTube 官方播放清單', yt.map((p) => resultRow({
+      key: `yt:${p.id}`,
+      cover: p.img,
+      title: p.t,
+      sub: `${p.ch}・${p.n} 部影片`,
+      listed: store.get(`yt-${p.id}`),
+    })).join(''));
+  box.innerHTML = html + '<p class="hint">AniList 搜尋中…</p>';
+
+  try {
+    lastResults = await anilistSearch(q);
+  } catch (err) {
+    lastResults = [];
+  }
+  html += section('AniList（用日文 / 英文名稱搜尋較準）', lastResults.map((m) => resultRow({
+    key: `anilist:${m.id}`,
+    cover: m.coverImage?.large,
+    title: m.title.native || m.title.romaji,
+    sub: [m.title.romaji, m.format, m.startDate?.year, (m.studios?.nodes || []).map((n) => n.name).join(' / ')].filter(Boolean).join('・'),
+    listed: store.get(`al-${m.id}`),
+  })).join(''));
+  box.innerHTML = html || '<p class="hint">找不到結果，可以改用「直接手動新增」。</p>';
 });
 
 function resultRow({ key, cover, title, sub, listed }) {
@@ -425,18 +505,71 @@ function resultRow({ key, cover, title, sub, listed }) {
   </div>`;
 }
 
+function snapshotFromCatalog(a) {
+  const youtube = findPlaylists([a.t], state.catalog.youtube).map((p) => ({ name: p.ch, url: youtubePlaylistUrl(p.id) }));
+  return {
+    title: a.t,
+    titleJa: a.j || '',
+    cover: a.c,
+    premiere: a.d || '',
+    premiereText: a.y ? `${a.y}（${a.n || ''}）` : '',
+    studio: a.s || '',
+    agency: a.ag || '',
+    acgUrl: a.acg ? `https://acg.gamer.com.tw/acgDetail.php?s=${a.acg}` : '',
+    sites: buildSites({ title: a.t, aniUrl: aniRefUrl(a.sn), agency: a.ag, youtube }),
+  };
+}
+
+/** 用日文名到 AniList 補 Netflix 等串流連結與製作公司（背景執行，找不到就算了） */
+async function enrichFromAniList(id, ja) {
+  if (!ja) return;
+  try {
+    const m = (await anilistSearch(ja)).find((x) => [x.title.native, ...(x.synonyms || [])].some((t) => sameTitle(t, ja)));
+    const it = store.get(id);
+    if (!m || !it) return;
+    const extra = buildSites({ title: it.title, anilistLinks: m.externalLinks || [] });
+    store.upsert(id, {
+      sites: mergeSites(it.sites || [], extra),
+      studio: it.studio || (m.studios?.nodes || []).map((n) => n.name).join(' / '),
+      anilistUrl: m.siteUrl,
+      nextAiring: m.nextAiringEpisode || null,
+    });
+  } catch {}
+}
+
+const cleanPlaylistTitle = (t) => t.replace(/【[^】]*】|\[[^\]]*\]/g, '').replace(/[《》]/g, ' ').replace(/\s+/g, ' ').trim() || t;
+
 $('#search-results').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-add]');
   if (!btn) return;
   const [src, rawId] = btn.dataset.add.split(':');
+  const base = { status: 'towatch', note: '', customSites: [] };
   if (src === 'season') {
     const a = state.seasonById.get(rawId);
-    store.upsert(a.id, { ...snapshotFromSeason(a), status: 'towatch', note: '', customSites: [] });
+    store.upsert(a.id, { ...snapshotFromSeason(a), ...base });
     toast(`已加入待看：${a.title}`);
+  } else if (src === 'ani') {
+    const a = state.catalog.ani.find((x) => x.sn === rawId);
+    const id = catalogId(a);
+    store.upsert(id, { ...snapshotFromCatalog(a), ...base });
+    toast(`已加入待看：${a.t}`);
+    enrichFromAniList(id, a.j);
+  } else if (src === 'yt') {
+    const p = state.catalog.youtube.find((x) => x.id === rawId);
+    const title = cleanPlaylistTitle(p.t);
+    store.upsert(`yt-${p.id}`, {
+      ...base,
+      title,
+      cover: p.img,
+      premiere: '',
+      studio: '',
+      sites: [{ name: p.ch, url: youtubePlaylistUrl(p.id), kind: 'official' }],
+    });
+    toast(`已加入待看：${title}（可按編輯補開播日期、製作公司）`);
   } else {
     const m = lastResults.find((x) => String(x.id) === rawId);
     const snap = snapshotFromAniList(m);
-    store.upsert(`al-${m.id}`, { ...snap, status: 'towatch', note: '', customSites: [] });
+    store.upsert(`al-${m.id}`, { ...snap, ...base });
     toast(`已加入待看：${snap.title}（可按編輯改中文名）`);
   }
   btn.disabled = true;
@@ -526,13 +659,26 @@ async function loadSeason() {
   render();
 }
 
+async function loadCatalog() {
+  try {
+    const res = await fetch('data/catalog.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    state.catalog = await res.json();
+    state.aniByAcg = new Map(state.catalog.ani.filter((a) => a.acg).map((a) => [a.acg, a]));
+    state.aniByTitle = new Map(state.catalog.ani.map((a) => [normTitle(a.t), a]));
+    render();
+  } catch (err) {
+    console.error(err);
+  }
+}
+
 const initialTab = location.hash.slice(1);
 if (['season', 'towatch', 'watched'].includes(initialTab)) {
   state.tab = initialTab;
   $$('.tabs button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tab === initialTab)));
 }
 render();
-loadSeason();
+loadSeason().then(loadCatalog);
 store.syncNow();
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') store.syncNow();

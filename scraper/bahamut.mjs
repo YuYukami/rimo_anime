@@ -1,6 +1,6 @@
 // 巴哈姆特爬蟲：ACG 資料庫「本季新作」、作品詳細頁、動畫瘋首頁「本季新番」
 import * as cheerio from 'cheerio';
-import { fetchText, absUrl, log } from './util.mjs';
+import { fetchText, absUrl, log, sleep } from './util.mjs';
 
 const ACG = 'https://acg.gamer.com.tw/';
 const ANI = 'https://ani.gamer.com.tw/';
@@ -114,6 +114,45 @@ export async function fetchAniGamerNew() {
   log(`動畫瘋本季新番：${out.size} 部`);
   return [...out.values()];
 }
+
+/**
+ * 動畫瘋「所有動畫」清單（約 70 頁、2000 部），用於舊番搜尋。
+ * @returns {Promise<{t:string,sn:string,acg:string,y:string,n:string,c:string}[]>}
+ */
+export async function fetchAniCatalog({ maxPages = 200, onlyPages } = {}) {
+  const out = new Map();
+  let last = onlyPages || maxPages;
+  for (let page = 1; page <= last; page++) {
+    const html = await fetchText(`${ANI}animeList.php?page=${page}&tags=全部&category=全部&target=全部&sort=1`);
+    const $ = cheerio.load(html);
+    if (page === 1 && !onlyPages) {
+      const nums = $('.page_number a').map((_, a) => Number($(a).text())).get().filter(Boolean);
+      last = Math.min(maxPages, Math.max(1, ...nums));
+    }
+    let added = 0;
+    $('a.theme-list-main').each((_, a) => {
+      const $a = $(a);
+      const sn = ($a.attr('href') || '').match(/sn=(\d+)/)?.[1];
+      if (!sn || out.has(sn)) return;
+      const cover = $a.find('img.theme-img').attr('data-src') || '';
+      out.set(sn, {
+        t: $a.find('.theme-name').text().trim(),
+        sn,
+        acg: cover.match(/\/0*(\d+)\.JPG$/i)?.[1] || '',
+        y: $a.find('.theme-time').text().replace(/^年份：/, '').trim(),
+        n: $a.find('.theme-number').text().trim(),
+        c: cover,
+      });
+      added++;
+    });
+    if (page % 10 === 0 || page === last) log(`動畫瘋所有動畫 第 ${page}/${last} 頁，累計 ${out.size} 部`);
+    if (!added) break;
+    await sleep(1500);
+  }
+  return [...out.values()];
+}
+
+export const aniRefUrl = (sn) => `${ANI}animeRef.php?sn=${sn}`;
 
 /** 從動畫瘋影片頁找出對應的 ACG 作品編號 */
 export async function resolveAcgSnFromVideo(videoUrl) {

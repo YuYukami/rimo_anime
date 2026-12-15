@@ -49,15 +49,8 @@ export async function mapLimit(items, limit, fn, { gapMs = 300 } = {}) {
   return results;
 }
 
-/** 正規化標題以便跨來源比對：全形轉半形、去空白與標點、轉小寫。 */
-export function normTitle(s) {
-  if (!s) return '';
-  return s
-    .normalize('NFKC')
-    .toLowerCase()
-    .replace(/[\s　]+/g, '')
-    .replace(/[・･·、，,。．.!！?？:：;；\-‐–—~〜～'"“”‘’「」『』【】\[\]()（）<>《》〈〉♪☆★／/\\&＆#＃*＊]/g, '');
-}
+// 標題正規化與前端共用
+export { normTitle } from '../docs/js/match.js';
 
 export function absUrl(href, base) {
   if (!href) return '';

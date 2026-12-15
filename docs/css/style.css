@@ -151,6 +151,7 @@ code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
 .search-row { flex-direction: row !important; margin-top: 12px; }
 .search-row input { flex: 1; }
 .results { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.res-head { margin: 14px 0 2px; font-size: .85rem; color: var(--accent); }
 .result { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center; padding: 8px; border-radius: 10px; background: var(--panel-2); }
 .result img { width: 56px; height: 78px; object-fit: cover; border-radius: 6px; background: var(--bg); }
 .result h3 { margin: 0; font-size: .95rem; }

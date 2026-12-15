@@ -35,7 +35,7 @@ const TW_STREAMING = [
 ];
 
 /**
- * @param {{ title: string, aniUrl?: string, agency?: string, anilistLinks?: {site:string,url:string,type?:string}[] }} a
+ * @param {{ title: string, aniUrl?: string, agency?: string, anilistLinks?: {site:string,url:string,type?:string}[], youtube?: {name:string,url:string}[] }} a
  * @returns {{ name: string, url: string, kind: 'official'|'search' }[]}
  */
 export function buildSites(a) {
@@ -48,6 +48,8 @@ export function buildSites(a) {
   };
 
   if (a.aniUrl) add('巴哈姆特動畫瘋', a.aniUrl, 'official');
+  // 官方 YouTube 頻道的播放清單（直接連結，優先於代理商搜尋連結）
+  for (const y of a.youtube || []) add(y.name, y.url, 'official');
 
   for (const l of a.anilistLinks || []) {
     if (l.type && l.type !== 'STREAMING') continue;
@@ -60,8 +62,19 @@ export function buildSites(a) {
     if (rule.match.test(agency)) add(rule.name, rule.url(a.title), 'search');
   }
   // 有代理商但沒有已知管道：給一個 YouTube 搜尋
-  if (agency && !AGENCY_RULES.some((r) => r.match.test(agency))) {
+  // （Crunchyroll 等台灣看不到的平台不給連結）
+  if (agency && !/crunchyroll|hidive/i.test(agency) && !AGENCY_RULES.some((r) => r.match.test(agency))) {
     add(`${agency}（搜尋）`, yt(`${agency} ${a.title}`), 'search');
   }
   return sites;
 }
+
+/** Netflix 站內搜尋（需登入；用於沒有直接連結時） */
+export const netflixSearch = (title) => ({
+  name: 'Netflix',
+  url: `https://www.netflix.com/search?q=${encodeURIComponent(title)}`,
+  kind: 'search',
+});
+
+export const youtubePlaylistUrl = (id) => `https://www.youtube.com/playlist?list=${id}`;
+export const aniRefUrl = (sn) => `https://ani.gamer.com.tw/animeRef.php?sn=${sn}`;

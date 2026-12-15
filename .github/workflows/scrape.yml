@@ -30,10 +30,13 @@ jobs:
 
       - name: 抓取新番資料
         run: npm run scrape
+        env:
+          # 在 Settings → Secrets and variables → Actions 新增，沒設定也能跑（只是沒有 YouTube 播放清單）
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: 有變更才提交
         run: |
-          if git diff --quiet -- docs/data; then
+          if [ -z "$(git status --porcelain -- docs/data)" ]; then
             echo "資料沒有變更"
             exit 0
           fi

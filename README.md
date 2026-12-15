@@ -5,7 +5,8 @@
 - **本季新番**：列出台灣有播的本季新番。每天由 GitHub Actions 自動爬巴哈姆特 ACG 資料庫、動畫瘋與 AniList 更新兩次。
 - **待看 / 已看過**：按「＋ 加入待看」把動畫放進待看清單，看完按「✓ 看完了」移到已看過。
 - 每部動畫都會列出**開播日期、動畫名稱、製作公司、觀看網站**。觀看網站可以自己補連結，也可以寫備註。
-- 可以搜尋 AniList，把舊番或其他作品加入待看，也可以全部手動新增。
+- 舊番可以用中文搜尋（動畫瘋所有動畫、木棉花 / Ani-One 的 YouTube 播放清單），或用日文 / 英文搜尋 AniList，也可以全部手動新增。
+- 待看清單裡沒有直接 Netflix 連結的，會附上「🔍 Netflix」站內搜尋。
 - 清單存在瀏覽器裡。若要在手機和電腦之間同步，可以存到 GitHub **私人 Gist**。
 
 ## 資料夾結構
@@ -17,11 +18,14 @@ docs/                 ← GitHub Pages 網站（純 HTML/CSS/JS，不需要打�
   js/app.js           ← 畫面與操作
   js/store.js         ← 待看清單（localStorage + Gist 同步）
   js/sites.js         ← 觀看網站規則（爬蟲與網頁共用）
+  js/match.js         ← 標題比對（爬蟲與網頁共用）
   data/season.json    ← 爬蟲產出的本季新番資料
+  data/catalog.json   ← 舊番目錄（動畫瘋所有動畫 + YouTube 播放清單）
 scraper/              ← Node.js 爬蟲
   scrape.mjs          ← 主程式
   bahamut.mjs         ← 巴哈 ACG / 動畫瘋解析
   anilist.mjs         ← AniList GraphQL
+  youtube.mjs         ← YouTube 播放清單（需 API 金鑰）
   serve.mjs           ← 本機預覽伺服器
 .github/workflows/scrape.yml  ← 每天自動更新資料
 ```
@@ -45,6 +49,20 @@ scraper/              ← Node.js 爬蟲
 
 > **關於隱私**：免費帳號的 GitHub Pages 需要公開 repo，所以「本季新番」的資料任何人都看得到（本來就是公開資訊）。
 > 你的**待看 / 已看過清單不在 repo 裡**，只存在你的瀏覽器，或你自己的私人 Gist。網頁也加了 `noindex`，不會被搜尋引擎收錄。
+
+## YouTube 播放清單（建議設定）
+
+設定後，爬蟲每天會抓木棉花（@MuseTW）和 Ani-One（@AniOneAsia）頻道的所有播放清單。新番和舊番都會直接連到該動畫的播放清單，不再只是搜尋結果。金鑰免費，每天約用 20～40 單位，免費額度是 10,000。
+
+1. 到 [Google Cloud Console](https://console.cloud.google.com/) 建立一個專案（名稱隨意）。
+2. 到「API 和服務 → 程式庫」，搜尋 **YouTube Data API v3**，然後按「啟用」。
+3. 到「API 和服務 → 憑證」，選「建立憑證 → API 金鑰」。建議按「編輯 API 金鑰」，在「API 限制」只勾選 YouTube Data API v3。
+4. 到 GitHub repo 的 **Settings → Secrets and variables → Actions → New repository secret**：
+   - Name：`YOUTUBE_API_KEY`
+   - Secret：貼上剛剛的金鑰
+5. 到 Actions 手動跑一次「更新本季新番」。
+
+要加其他頻道的話，修改 `scraper/youtube.mjs` 裡的 `CHANNELS`。
 
 ## 跨裝置同步（可選）
 
@@ -71,6 +89,8 @@ npm run serve    # 開 http://localhost:5173 預覽
 | 中文名、日文名、台灣首播、當地首播、製作廠商、台灣代理、官網 | 巴哈姆特 ACG 資料庫「本季新作」與作品頁 |
 | 動畫瘋連結、最新集數 | 巴哈姆特動畫瘋首頁「本季新番」，以及 ACG 作品頁的「動畫瘋線上看」 |
 | 下一集播出時間、Netflix 等串流連結、缺漏的製作公司 | AniList |
+| 舊番搜尋（中文） | 動畫瘋「所有動畫」約 2000 部，每 7 天更新一次；製作公司和首播日每次從 ACG 補 150 筆，約一週補齊 |
+| YouTube 播放清單 | YouTube Data API（木棉花、Ani-One 官方頻道） |
 
 - **台灣有播**的判斷：動畫瘋有上架，或有台灣代理商，或 AniList 上有台灣可用的串流平台。
 - 代理商只有 YouTube 頻道的（木棉花、羚邦 Ani-One、曼迪等），會顯示「🔍 搜尋」連結，打開就是該代理商頻道的搜尋結果。
