@@ -121,6 +121,19 @@
     </div>
   </dialog>
 
+  <!-- 站內播放（YouTube 官方嵌入） -->
+  <dialog id="dlg-player" closedby="any" aria-labelledby="dlg-player-title" class="player">
+    <div class="dlg-head">
+      <h2 id="dlg-player-title">播放</h2>
+      <div class="dlg-head-actions">
+        <a id="player-yt-link" class="btn small" href="#" target="_blank" rel="noopener noreferrer">在 YouTube 開啟</a>
+        <button class="icon-btn" type="button" data-close aria-label="關閉">✕</button>
+      </div>
+    </div>
+    <div id="player-frame" class="player-frame"></div>
+    <p class="hint" id="player-hint"></p>
+  </dialog>
+
   <template id="tpl-toast"><div class="toast" role="status"></div></template>
 </body>
 </html>

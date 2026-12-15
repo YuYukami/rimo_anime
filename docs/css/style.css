@@ -168,6 +168,15 @@ code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
   100% { opacity: 0; }
 }
 
+/* ---------- 站內播放 ---------- */
+dialog.player { width: min(1100px, calc(100% - 24px)); padding: 14px; }
+dialog.player h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.dlg-head-actions { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
+.player-frame { margin-top: 10px; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
+.player-frame iframe, .player-frame > div { width: 100%; height: 100%; border: 0; display: block; }
+.btn.play { border-color: #ff4e45; color: #ff8a84; }
+.btn.play:hover { background: color-mix(in srgb, #ff4e45 18%, var(--panel-2)); }
+
 @media (max-width: 600px) {
   .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
   .body { padding: 10px; }

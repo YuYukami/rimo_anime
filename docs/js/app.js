@@ -137,9 +137,38 @@ function seasonCard(a) {
         ${a.genre ? `<dt>類型</dt><dd>${esc(a.genre)}</dd>` : ''}
       </dl>
       <div class="sites">${siteLinks([...a.sites, ...providerSites(a.title)])}</div>
-      <div class="actions">${action}</div>
+      <div class="actions">${playButton(a.id, a.sites, a.title)}${action}</div>
     </div>
   </article>`;
+}
+
+/** 找第一個可站內播放的 YouTube 連結（播放清單或單支影片；搜尋連結不算） */
+function ytSourceOf(sites) {
+  // 官方頻道（木棉花、Ani-One…）的播放清單優先，AniList 上泛稱「YouTube」的連結最後才用
+  const ordered = [...sites].sort((a, b) => (a?.name === 'YouTube') - (b?.name === 'YouTube'));
+  for (const s of ordered) {
+    if (!s?.url || s.kind === 'search') continue;
+    let u;
+    try {
+      u = new URL(s.url);
+    } catch {
+      continue;
+    }
+    if (!/(^|\.)youtube\.com$/.test(u.hostname) && u.hostname !== 'youtu.be') continue;
+    const list = u.searchParams.get('list');
+    if (list) return { list };
+    const video = u.hostname === 'youtu.be' ? u.pathname.slice(1) : u.searchParams.get('v');
+    if (video) return { video };
+  }
+  return null;
+}
+
+function playButton(id, sites, title) {
+  const src = ytSourceOf(sites);
+  if (!src) return '';
+  const p = store.get(id)?.ytProgress;
+  const label = src.list && p?.list === src.list && p.index > 0 ? `▶ 從第 ${p.index + 1} 部繼續` : '▶ 站內播放';
+  return `<button class="btn small play" data-act="play" data-id="${esc(id)}" data-list="${esc(src.list || '')}" data-video="${esc(src.video || '')}" data-title="${esc(title)}">${label}</button>`;
 }
 
 /** 使用者自訂的搜尋網站：把動畫名稱套進網址範本（{title}），程式不綁定任何特定網站 */
@@ -196,6 +225,7 @@ function listCard(it) {
   const ce = catalogEntry(it);
   const studio = it.studio || ce?.s || '';
   const premiere = it.premiere || ce?.d || '';
+  const sites = listSites(it);
   const watched = it.status === 'watched';
   const link = it.acgUrl || it.anilistUrl;
   const titleHtml = link
@@ -217,9 +247,10 @@ function listCard(it) {
         <dt>製作公司</dt><dd>${esc(studio || '—')}</dd>
         ${when}
       </dl>
-      <div class="sites">${siteLinks(listSites(it), it.customSites)}</div>
+      <div class="sites">${siteLinks(sites, it.customSites)}</div>
       ${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}
       <div class="actions">
+        ${playButton(it.id, [...(it.customSites || []), ...sites], it.title)}
         ${watched
           ? `<button class="btn small" data-act="unwatch" data-id="${esc(it.id)}">↩ 移回待看</button>`
           : `<button class="btn small done" data-act="watched" data-id="${esc(it.id)}">✓ 看完了</button>`}
@@ -328,6 +359,8 @@ $('#grid').addEventListener('click', (e) => {
     const it = store.get(id);
     store.remove(id);
     toast(`已移除：${it?.title || ''}`);
+  } else if (act === 'play') {
+    openPlayer(id, btn.dataset);
   } else if (act === 'edit') {
     openEdit(id);
   }
@@ -353,6 +386,103 @@ $('#sort').addEventListener('change', (e) => {
 });
 $$('#season-filters input').forEach((i) => i.addEventListener('change', render));
 store.onChange(render);
+
+// ---------- 站內播放（YouTube 官方嵌入）----------
+const dlgPlayer = $('#dlg-player');
+let ytApi = null;
+let player = null;
+
+/** 載入 YouTube IFrame Player API（只載一次） */
+function loadYouTubeApi() {
+  if (window.YT?.Player) return Promise.resolve(window.YT);
+  ytApi ||= new Promise((resolve, reject) => {
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => {
+      prev?.();
+      resolve(window.YT);
+    };
+    const s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    s.onerror = () => reject(new Error('YouTube 播放器載入失敗'));
+    document.head.append(s);
+    setTimeout(() => reject(new Error('YouTube 播放器載入逾時')), 10_000);
+  });
+  return ytApi;
+}
+
+const YT_ERRORS = {
+  2: '影片參數錯誤。',
+  5: '瀏覽器無法播放這部影片。',
+  100: '影片不存在或已被設為私人。',
+  101: '版權方不允許在其他網站播放這部影片。',
+  150: '版權方不允許在其他網站播放這部影片。',
+  153: '播放器設定錯誤（缺少來源資訊）。',
+};
+
+/** 播放中記下看到播放清單的第幾部（只記清單裡有的動畫） */
+function saveProgress(id, list) {
+  const it = store.get(id);
+  const index = player?.getPlaylistIndex?.();
+  if (!it || typeof index !== 'number' || index < 0) return;
+  if (it.ytProgress?.list === list && it.ytProgress.index === index) return;
+  store.upsert(id, { ytProgress: { list, index, at: Date.now() } });
+}
+
+async function openPlayer(id, { list, video, title }) {
+  const saved = store.get(id)?.ytProgress;
+  const start = list && saved?.list === list ? saved.index || 0 : 0;
+  $('#dlg-player-title').textContent = title || '播放';
+  $('#player-yt-link').href = list
+    ? `https://www.youtube.com/playlist?list=${encodeURIComponent(list)}`
+    : `https://www.youtube.com/watch?v=${encodeURIComponent(video)}`;
+  $('#player-hint').textContent = start
+    ? `從上次看到的第 ${start + 1} 部接著播放。`
+    : store.get(id) ? '' : '提示：先加入待看，就會記住看到第幾集。';
+  const frame = $('#player-frame');
+  frame.innerHTML = '<div id="player"></div>';
+  dlgPlayer.showModal();
+
+  try {
+    const YT = await loadYouTubeApi();
+    if (!dlgPlayer.open) return;
+    player = new YT.Player('player', {
+      host: 'https://www.youtube-nocookie.com',
+      width: '100%',
+      height: '100%',
+      ...(video ? { videoId: video } : {}),
+      playerVars: {
+        autoplay: 1,
+        rel: 0,
+        playsinline: 1,
+        origin: location.origin,
+        ...(list ? { listType: 'playlist', list, index: start } : {}),
+      },
+      events: {
+        onStateChange: (e) => {
+          if (e.data === YT.PlayerState.PLAYING && list) saveProgress(id, list);
+        },
+        onError: (e) => {
+          $('#player-hint').textContent = `${YT_ERRORS[e.data] || '無法播放這部影片。'}請按「在 YouTube 開啟」觀看。`;
+        },
+      },
+    });
+  } catch (err) {
+    // API 載不到時退回最基本的嵌入（不能記進度）
+    ytApi = null;
+    const src = list
+      ? `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(list)}`
+      : `https://www.youtube-nocookie.com/embed/${encodeURIComponent(video)}`;
+    frame.innerHTML = `<iframe src="${esc(src)}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    $('#player-hint').textContent = '進階播放器載入失敗，已改用基本播放器（這次不會記住進度）。';
+  }
+}
+
+// 關閉時停止播放並釋放播放器
+dlgPlayer.addEventListener('close', () => {
+  player?.destroy?.();
+  player = null;
+  $('#player-frame').innerHTML = '';
+});
 
 // ---------- 對話框共用 ----------
 for (const dlg of $$('dialog')) {

@@ -2,13 +2,13 @@
 
 const ZH_NUM = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
 
-/** 把各種「第幾季」寫法統一成 s2、s3…（第二季 / 第2期 / Season 2 / 2nd Season / II） */
+/** 把各種「第幾季」寫法統一成 §2、§3…（第二季 / 第2期 / Season 2 / 2nd Season / II） */
 function canonSeason(s) {
   return s
-    .replace(/第\s*([一二三四五六七八九十]|\d+)\s*[季期部]/g, (_, n) => ` s${ZH_NUM[n] || Number(n)} `)
-    .replace(/season\s*(\d+)/gi, (_, n) => ` s${Number(n)} `)
-    .replace(/(\d+)(?:st|nd|rd|th)\s*season/gi, (_, n) => ` s${Number(n)} `)
-    .replace(/\s(II|III|IV)(?=\s|$)/g, (_, r) => ` s${{ II: 2, III: 3, IV: 4 }[r]} `);
+    .replace(/第\s*([一二三四五六七八九十]|\d+)\s*[季期部]/g, (_, n) => ` §${ZH_NUM[n] || Number(n)} `)
+    .replace(/season\s*(\d+)/gi, (_, n) => ` §${Number(n)} `)
+    .replace(/(\d+)(?:st|nd|rd|th)\s*season/gi, (_, n) => ` §${Number(n)} `)
+    .replace(/\s(II|III|IV)(?=\s|$)/g, (_, r) => ` §${{ II: 2, III: 3, IV: 4 }[r]} `);
 }
 
 /** 正規化標題以便跨來源比對：統一季數寫法、全形轉半形、去空白與標點、轉小寫。 */
@@ -20,7 +20,7 @@ export function normTitle(s) {
     .replace(/[・･·、，,。．.!！?？:：;；\-‐–—~〜～'"“”‘’「」『』【】\[\]()（）<>《》〈〉♪☆★／/\\&＆#＃*＊|｜]/g, '');
 }
 
-const seasonsOf = (k) => (k.match(/s\d+/g) || []).filter((x) => x !== 's1');
+const seasonsOf = (k) => [...new Set((k.match(/§\d+/g) || []).filter((x) => x !== '§1'))].sort();
 
 /**
  * 在 YouTube 播放清單中找這部動畫（每個頻道取最接近的一個）。
