@@ -5,34 +5,56 @@ import { fetchText, absUrl, log, sleep } from './util.mjs';
 const ACG = 'https://acg.gamer.com.tw/';
 const ANI = 'https://ani.gamer.com.tw/';
 
+/** 解析 ACG 作品列表頁（「本季新作」與「未播映」版面相同） */
+function parseAcgList(html) {
+  const $ = cheerio.load(html);
+  const items = [];
+  $('.ACG-mainbox1').each((_, box) => {
+    const $b = $(box);
+    const link = $b.find('h1.ACG-maintitle a[href*="acgDetail.php"]').first();
+    const sn = (link.attr('href') || '').match(/s=(\d+)/)?.[1];
+    if (!sn) return;
+    const meta = $b.find('.ACG-mainbox2 > ul').first().find('li').first().text().trim();
+    const [genre, date] = meta.split('/').map((s) => s.trim());
+    items.push({
+      acgSn: sn,
+      title: link.text().trim(),
+      genre: genre || '',
+      date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '',
+      cover: absUrl($b.find('.ACG-mainbox2B img').attr('src'), ACG),
+      rating: parseFloat($b.find('.ACG-mainboxpoint span').text()) || null,
+      popularity: parseInt($b.find('.ACG-mainplay span').text(), 10) || 0,
+    });
+  });
+  return { items, hasNext: Boolean($('#BH-pagebtn a.next').attr('href')) };
+}
+
 /** ACG「本季新作」列表（自動翻頁），回傳 [{ acgSn, title, genre, date, cover, rating, popularity }] */
 export async function fetchQuarterly({ maxPages = 15 } = {}) {
   const out = new Map();
   for (let page = 1; page <= maxPages; page++) {
-    const html = await fetchText(`${ACG}quarterly.php?page=${page}&d=0`);
-    const $ = cheerio.load(html);
+    const { items, hasNext } = parseAcgList(await fetchText(`${ACG}quarterly.php?page=${page}&d=0`));
     let added = 0;
-    $('.ACG-mainbox1').each((_, box) => {
-      const $b = $(box);
-      const link = $b.find('h1.ACG-maintitle a[href*="acgDetail.php"]').first();
-      const sn = (link.attr('href') || '').match(/s=(\d+)/)?.[1];
-      if (!sn || out.has(sn)) return;
-      const meta = $b.find('.ACG-mainbox2 > ul').first().find('li').first().text().trim();
-      const [genre, date] = meta.split('/').map((s) => s.trim());
-      out.set(sn, {
-        acgSn: sn,
-        title: link.text().trim(),
-        genre: genre || '',
-        date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '',
-        cover: absUrl($b.find('.ACG-mainbox2B img').attr('src'), ACG),
-        rating: parseFloat($b.find('.ACG-mainboxpoint span').text()) || null,
-        popularity: parseInt($b.find('.ACG-mainplay span').text(), 10) || 0,
-      });
-      added++;
-    });
+    for (const it of items) if (!out.has(it.acgSn)) (out.set(it.acgSn, it), added++);
     log(`ACG 本季新作 第 ${page} 頁：${added} 部`);
-    const hasNext = $('#BH-pagebtn a.next').attr('href');
     if (!added || !hasNext) break;
+  }
+  return [...out.values()];
+}
+
+/**
+ * ACG「未播映」列表（依首播日由近到遠排序），抓到首播日超過 until 為止。
+ * @param {{ until: string, maxPages?: number }} opts until 為 YYYY-MM-DD
+ */
+export async function fetchUpcoming({ until, maxPages = 30 }) {
+  const out = new Map();
+  for (let page = 1; page <= maxPages; page++) {
+    const { items, hasNext } = parseAcgList(await fetchText(`${ACG}index.php?page=${page}&p=ANIME&t=2`));
+    for (const it of items) if (!out.has(it.acgSn)) out.set(it.acgSn, it);
+    const dates = items.map((it) => it.date).filter(Boolean).sort();
+    log(`ACG 未播映 第 ${page} 頁：${items.length} 部（${dates[0] || '?'} ～ ${dates.at(-1) || '?'}）`);
+    if (!items.length || !hasNext || (dates.length && dates[0] > until)) break;
+    await sleep(1500);
   }
   return [...out.values()];
 }

@@ -46,6 +46,12 @@ export function seasonOf(dateStr) {
   return { year: y, season, month: [1, 4, 7, 10][Math.floor((m - 1) / 3)] };
 }
 
+export function nextSeason({ year, season }) {
+  const order = ['WINTER', 'SPRING', 'SUMMER', 'FALL'];
+  const i = order.indexOf(season);
+  return i === 3 ? { year: year + 1, season: 'WINTER' } : { year, season: order[i + 1] };
+}
+
 export function prevSeason({ year, season }) {
   const order = ['WINTER', 'SPRING', 'SUMMER', 'FALL'];
   const i = order.indexOf(season);

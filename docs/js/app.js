@@ -14,6 +14,9 @@ const state = {
   sort: { season: 'date', towatch: 'added', watched: 'added' },
   season: null, // season.json
   seasonById: new Map(),
+  seasonKey: 'current', // current＝本季、next＝下季預告、YYYY-SEASON＝往期（來自動畫瘋目錄）
+  viewById: new Map(), // 目前新番頁顯示中的作品（加入待看時用）
+  pastCache: new Map(),
   catalog: null, // catalog.json：動畫瘋所有動畫 + YouTube 播放清單
   aniByAcg: new Map(),
   aniByTitle: new Map(),
@@ -58,6 +61,7 @@ function snapshotFromSeason(a) {
     titleJa: a.titleJa,
     cover: a.cover || a.coverHQ,
     premiere: a.premiere || a.premiereTW || a.premiereJP,
+    premiereText: a.premiereText || '',
     studio: a.studio,
     agency: a.agency,
     sites: a.sites,
@@ -111,13 +115,14 @@ function seasonCard(a) {
   const badges = [
     a.onAniGamer ? '<span class="badge ani">動畫瘋</span>' : '',
     a.agency ? `<span class="badge">${esc(a.agency)}</span>` : '',
-    !a.inQuarterly ? '<span class="badge">跨季</span>' : '',
+    a.inQuarterly === false ? '<span class="badge">跨季</span>' : '',
+    a.upcoming ? '<span class="badge status">下季預告</span>' : '',
     listed ? `<span class="badge ${listed.status === 'watched' ? 'watched' : 'status'}">${listed.status === 'watched' ? '已看過' : '待看中'}</span>` : '',
   ].join('');
   const dateLine =
     a.premiereJP && a.premiere && a.premiere !== a.premiereJP
       ? `${fmtDate(a.premiere)}<br><small class="sub">日本 ${esc(a.premiereJP)}</small>`
-      : fmtDate(a.premiere) || '未定';
+      : fmtDate(a.premiere) || esc(a.premiereText || '') || '未定';
   const action = listed
     ? `<button class="btn small" disabled>${listed.status === 'watched' ? '✓ 已看過' : '✓ 已在待看'}</button>`
     : `<button class="btn small primary" data-act="add" data-id="${esc(a.id)}">＋ 加入待看</button>`;
@@ -129,7 +134,9 @@ function seasonCard(a) {
       ${a.nextAiring ? `<div class="next-ep">${esc(nextAiringText(a.nextAiring))}</div>` : a.latestEpisode ? `<div class="next-ep">動畫瘋更新至 ${esc(a.latestEpisode)}</div>` : ''}
     </div>
     <div class="body">
-      <h3 class="title"><a href="${esc(a.acgUrl)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+      <h3 class="title">${a.acgUrl || a.aniUrl
+        ? `<a href="${esc(a.acgUrl || a.aniUrl)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>`
+        : esc(a.title)}</h3>
       ${a.titleJa ? `<p class="sub" title="${esc(a.titleJa)}">${esc(a.titleJa)}</p>` : ''}
       <dl class="facts">
         <dt>開播日期</dt><dd>${dateLine}</dd>
@@ -271,7 +278,8 @@ function matchesQuery(a, q) {
 function sorter(key) {
   // 本季新作排前面，跨季續播排後面
   const tier = (a) => (a.inQuarterly === false ? 1 : 0);
-  const byDate = (a, b) => tier(a) - tier(b) || (a.premiere || '9').localeCompare(b.premiere || '9');
+  const dateOf = (a) => a.premiere || a.sortDate || '9';
+  const byDate = (a, b) => tier(a) - tier(b) || dateOf(a).localeCompare(dateOf(b));
   return {
     date: byDate,
     weekday: (a, b) => weekdayKey(a) - weekdayKey(b) || byDate(a, b),
@@ -281,13 +289,136 @@ function sorter(key) {
   }[key] || byDate;
 }
 
+const catalogId = (a) => (a.acg ? `acg-${a.acg}` : `ani-${a.sn}`);
+
+// ---------- 季度切換 ----------
+const SEASON_ZH = { WINTER: '冬', SPRING: '春', SUMMER: '夏', FALL: '秋' };
+const SEASON_MONTH = { WINTER: 1, SPRING: 4, SUMMER: 7, FALL: 10 };
+const SEASON_ORDER = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
+const monthToSeason = (m) => (m <= 3 ? 'WINTER' : m <= 6 ? 'SPRING' : m <= 9 ? 'SUMMER' : 'FALL');
+const seasonName = (year, season) => `${year} ${SEASON_ZH[season]}季（${SEASON_MONTH[season]} 月）`;
+
+/** 動畫瘋目錄的「年份：2025/07」→ 2025-SUMMER */
+function catalogSeasonKey(a) {
+  const m = (a.y || '').match(/^(\d{4})\/(\d{1,2})/);
+  return m ? `${m[1]}-${monthToSeason(Number(m[2]))}` : '';
+}
+
+/** 把動畫瘋目錄的一筆轉成新番卡片用的格式 */
+function catalogToItem(a) {
+  const youtube = findPlaylists([a.t], state.catalog.youtube).map((p) => ({ name: p.ch, url: youtubePlaylistUrl(p.id) }));
+  const ym = (a.y || '').match(/^(\d{4})\/(\d{1,2})/);
+  return {
+    id: catalogId(a),
+    acgSn: a.acg,
+    title: a.t,
+    titleJa: a.j || '',
+    cover: a.c,
+    premiere: a.d || '',
+    premiereText: a.y ? `${a.y}${a.n ? `（${a.n}）` : ''}` : '',
+    sortDate: ym ? `${ym[1]}-${ym[2].padStart(2, '0')}-01` : '',
+    studio: a.s || '',
+    agency: a.ag || '',
+    acgUrl: a.acg ? `https://acg.gamer.com.tw/acgDetail.php?s=${a.acg}` : '',
+    aniUrl: aniRefUrl(a.sn),
+    sites: buildSites({ title: a.t, aniUrl: aniRefUrl(a.sn), agency: a.ag, youtube }),
+    onAniGamer: true,
+    taiwan: true,
+    inQuarterly: true,
+    popularity: 0,
+  };
+}
+
+/** 季度選單的選項：下季預告、本季、往期（動畫瘋目錄裡有作品的季度） */
+function seasonOptions() {
+  const s = state.season;
+  const opts = [];
+  if (s?.next?.items?.length) {
+    opts.push({ key: 'next', label: `${seasonName(s.next.year, s.next.season)}・下季預告（${s.next.items.length}）` });
+  }
+  if (s) opts.push({ key: 'current', label: `${seasonName(s.season.year, s.season.season)}・本季（${s.items.length}）` });
+  if (state.catalog) {
+    const skip = new Set([s && `${s.season.year}-${s.season.season}`, s?.next && `${s.next.year}-${s.next.season}`]);
+    const counts = new Map();
+    for (const a of state.catalog.ani) {
+      const k = catalogSeasonKey(a);
+      if (k && !skip.has(k)) counts.set(k, (counts.get(k) || 0) + 1);
+    }
+    const keys = [...counts.keys()].sort((x, y) => {
+      const [ya, sa] = x.split('-');
+      const [yb, sb] = y.split('-');
+      return yb - ya || SEASON_ORDER[sb] - SEASON_ORDER[sa];
+    });
+    for (const k of keys) {
+      const [y, se] = k.split('-');
+      opts.push({ key: k, label: `${SEASON_ZH[se]}季（${SEASON_MONTH[se]} 月）・${counts.get(k)} 部` });
+    }
+  }
+  return opts;
+}
+
+function updateSeasonPicker() {
+  const sel = $('#season-pick');
+  const opts = seasonOptions();
+  const sig = opts.map((o) => o.key + o.label).join('|');
+  if (sel.dataset.sig !== sig) {
+    // 下季預告、本季放最上面；往期依年份分組
+    const opt = (o) => `<option value="${esc(o.key)}">${esc(o.label)}</option>`;
+    const top = opts.filter((o) => o.key === 'next' || o.key === 'current');
+    const byYear = new Map();
+    for (const o of opts.filter((o) => !top.includes(o))) {
+      const y = o.key.split('-')[0];
+      if (!byYear.has(y)) byYear.set(y, []);
+      byYear.get(y).push(o);
+    }
+    sel.innerHTML =
+      top.map(opt).join('') +
+      [...byYear].map(([y, list]) => `<optgroup label="${esc(y)} 年">${list.map(opt).join('')}</optgroup>`).join('');
+    sel.dataset.sig = sig;
+  }
+  if (!opts.some((o) => o.key === state.seasonKey)) state.seasonKey = 'current';
+  sel.value = state.seasonKey;
+}
+
+/** 目前選到的季度要顯示哪些作品 */
+function seasonView() {
+  const s = state.season;
+  if (!s) return { items: [], meta: '' };
+  const updated = `資料更新於 ${new Date(s.generatedAt).toLocaleString('zh-TW')}`;
+  if (state.seasonKey === 'next' && s.next) {
+    return {
+      items: s.next.items,
+      meta: `${s.next.label}（預告）・共 ${s.next.items.length} 部・台灣代理已公布 ${s.next.items.filter((a) => a.agency).length} 部，會隨巴哈公布陸續更新・${updated}`,
+    };
+  }
+  if (state.seasonKey !== 'current' && state.catalog) {
+    if (!state.pastCache.has(state.seasonKey)) {
+      state.pastCache.set(
+        state.seasonKey,
+        state.catalog.ani.filter((a) => catalogSeasonKey(a) === state.seasonKey).map(catalogToItem)
+      );
+    }
+    const items = state.pastCache.get(state.seasonKey);
+    const [y, se] = state.seasonKey.split('-');
+    return {
+      items,
+      meta: `${seasonName(y, se)}・動畫瘋有上架的 ${items.length} 部・製作公司、首播日陸續補齊中`,
+    };
+  }
+  return { items: s.items, meta: `${s.season.label}・共 ${s.items.length} 部・${updated}` };
+}
+
 function render() {
   const items = store.all();
   const towatch = items.filter((i) => i.status !== 'watched');
   const watched = items.filter((i) => i.status === 'watched');
-  const seasonItems = state.season?.items || [];
+  updateSeasonPicker();
+  const view = seasonView();
+  const seasonItems = view.items;
+  state.viewById = new Map(seasonItems.map((a) => [a.id, a]));
 
-  $('#count-season').textContent = seasonItems.filter((a) => !$('#f-taiwan').checked || a.taiwan).length;
+  const twFilter = $('#f-taiwan').checked && state.seasonKey !== 'next';
+  $('#count-season').textContent = seasonItems.filter((a) => !twFilter || a.taiwan).length;
   $('#count-towatch').textContent = towatch.length;
   $('#count-watched').textContent = watched.length;
 
@@ -300,7 +431,7 @@ function render() {
   let list;
   let html;
   if (state.tab === 'season') {
-    const onlyTW = $('#f-taiwan').checked;
+    const onlyTW = twFilter;
     const onlyAni = $('#f-ani').checked;
     const hideListed = $('#f-hide-listed').checked;
     list = seasonItems.filter(
@@ -308,10 +439,7 @@ function render() {
     );
     list.sort(sorter(state.sort.season));
     html = list.map(seasonCard).join('');
-    const s = state.season;
-    $('#meta').textContent = s
-      ? `${s.season.label}・共 ${seasonItems.length} 部・資料更新於 ${new Date(s.generatedAt).toLocaleString('zh-TW')}`
-      : '';
+    $('#meta').textContent = view.meta;
   } else {
     list = (state.tab === 'towatch' ? towatch : watched).filter((a) => matchesQuery(a, state.q));
     list.sort(sorter(state.sort[state.tab]));
@@ -346,7 +474,7 @@ $('#grid').addEventListener('click', (e) => {
   if (!btn) return;
   const { act, id } = btn.dataset;
   if (act === 'add') {
-    const a = state.seasonById.get(id);
+    const a = state.viewById.get(id) || state.seasonById.get(id);
     store.upsert(id, { ...snapshotFromSeason(a), status: 'towatch', note: '', customSites: [] });
     toast(`已加入待看：${a.title}`);
   } else if (act === 'watched') {
@@ -379,6 +507,11 @@ $$('.tabs button').forEach((b) =>
 $('#search').addEventListener('input', (e) => {
   state.q = e.target.value.trim();
   render();
+});
+$('#season-pick').addEventListener('change', (e) => {
+  state.seasonKey = e.target.value;
+  render();
+  scrollTo({ top: 0 });
 });
 $('#sort').addEventListener('change', (e) => {
   state.sort[state.tab] = e.target.value;
@@ -587,7 +720,6 @@ function catalogSearch(q) {
   return { ani, yt };
 }
 
-const catalogId = (a) => (a.acg ? `acg-${a.acg}` : `ani-${a.sn}`);
 const section = (title, rows) => (rows ? `<h4 class="res-head">${esc(title)}</h4>${rows}` : '');
 
 $('#form-search').addEventListener('submit', async (e) => {
@@ -810,7 +942,7 @@ async function loadSeason() {
   try {
     const res = await fetch('data/season.json', { cache: 'no-cache' });
     state.season = await res.json();
-    state.seasonById = new Map(state.season.items.map((a) => [a.id, a]));
+    state.seasonById = new Map([...state.season.items, ...(state.season.next?.items || [])].map((a) => [a.id, a]));
     // 讓清單裡的本季動畫自動帶入最新觀看網站 / 播出資訊
     for (const it of store.all()) {
       const a = state.seasonById.get(it.id);

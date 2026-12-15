@@ -14,7 +14,7 @@
   <header class="topbar">
     <div class="brand">Rimo <span>Anime</span></div>
     <nav class="tabs" role="tablist" aria-label="清單">
-      <button role="tab" data-tab="season" aria-selected="true">本季新番 <b id="count-season">0</b></button>
+      <button role="tab" data-tab="season" aria-selected="true">新番 <b id="count-season">0</b></button>
       <button role="tab" data-tab="towatch" aria-selected="false">待看 <b id="count-towatch">0</b></button>
       <button role="tab" data-tab="watched" aria-selected="false">已看過 <b id="count-watched">0</b></button>
     </nav>
@@ -27,6 +27,7 @@
     <section class="toolbar">
       <input id="search" type="search" placeholder="搜尋動畫名稱、製作公司、代理商…" autocomplete="off" aria-label="搜尋">
       <div class="filters" id="season-filters">
+        <select id="season-pick" aria-label="選擇季度"></select>
         <label class="chip"><input type="checkbox" id="f-taiwan" checked> 只看台灣有播</label>
         <label class="chip"><input type="checkbox" id="f-ani"> 只看動畫瘋</label>
         <label class="chip"><input type="checkbox" id="f-hide-listed"> 隱藏已加入清單</label>
@@ -106,7 +107,7 @@
     </form>
     <hr>
     <form id="form-providers">
-      <label>自訂搜尋網站（每行一個：名稱 | 網址，用 <code>{title}</code> 代入動畫名稱）
+      <label><span>自訂搜尋網站（每行一個：名稱 | 網址，用 <code>{title}</code> 代入動畫名稱）</span>
         <textarea name="providers" rows="3" placeholder="例如：某站 | https://example.com/?s={title}"></textarea>
       </label>
       <p class="hint">每部動畫的卡片會多出這些搜尋鈕，用動畫名稱到該網站搜尋。網址由你自己填寫與維護；啟用同步後會跟著清單在各裝置之間同步。</p>

@@ -1,17 +1,27 @@
-// 主程式：抓取台灣本季新番 → 寫入 docs/data/season.json
-// 來源：巴哈 ACG「本季新作」+ 動畫瘋「本季新番」（台灣播出資訊），AniList（製作公司 / 播出時間 / 串流連結補充）
+// 主程式：抓取台灣本季新番與下一季預告 → 寫入 docs/data/season.json
+// 來源：巴哈 ACG「本季新作」「未播映」+ 動畫瘋「本季新番」（台灣播出資訊），AniList（製作公司 / 播出時間 / 串流連結補充）
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   fetchQuarterly,
+  fetchUpcoming,
   fetchAcgDetail,
   fetchAniGamerNew,
   resolveAcgSnFromVideo,
   fetchAniCatalog,
   aniRefUrl,
 } from './bahamut.mjs';
-import { fetchSeason, searchMedia, buildIndex, matchInIndex, pickBest, seasonOf, prevSeason } from './anilist.mjs';
+import {
+  fetchSeason,
+  searchMedia,
+  buildIndex,
+  matchInIndex,
+  pickBest,
+  seasonOf,
+  prevSeason,
+  nextSeason,
+} from './anilist.mjs';
 import { fetchPlaylists, playlistUrl } from './youtube.mjs';
 import { buildSites } from '../docs/js/sites.js';
 import { findPlaylists } from '../docs/js/match.js';
@@ -20,15 +30,30 @@ import { mapLimit, log, sleep } from './util.mjs';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'docs/data/season.json');
 const CATALOG = resolve(ROOT, 'docs/data/catalog.json');
-const DETAIL_TTL = 7 * 24 * 3600 * 1000;
-const CATALOG_TTL = 7 * 24 * 3600 * 1000;
+const DAY = 24 * 3600 * 1000;
+const DETAIL_TTL = 7 * DAY; // 本季作品頁快取
+const UPCOMING_TTL = 3 * DAY; // 下一季資訊變動快（代理商、首播日陸續公布），快取短一點
+const CATALOG_TTL = 7 * DAY;
 const CATALOG_DETAIL_PER_RUN = Number(process.env.CATALOG_DETAIL_PER_RUN) || 150;
+const ANILIST_SEARCH_BUDGET = 80;
 const SEASON_ZH = { WINTER: '冬', SPRING: '春', SUMMER: '夏', FALL: '秋' };
+const SEASON_MONTH = { WINTER: 1, SPRING: 4, SUMMER: 7, FALL: 10 };
+
+const seasonLabel = ({ year, season }) => `${year} 年 ${SEASON_MONTH[season]} 月（${SEASON_ZH[season]}季）新番`;
+
+/** 季度的日期範圍（開始日往前抓 7 天，涵蓋提早首播的作品） */
+function seasonRange({ year, season }) {
+  const m = SEASON_MONTH[season];
+  const start = new Date(Date.UTC(year, m - 1, 1) - 7 * DAY).toISOString().slice(0, 10);
+  const end = new Date(Date.UTC(year, m + 2, 0)).toISOString().slice(0, 10); // 季末最後一天
+  return { start, end };
+}
 
 async function loadPrevious() {
   try {
     const prev = JSON.parse(await readFile(OUT, 'utf8'));
-    return new Map(prev.items.map((it) => [it.acgSn, it]));
+    const all = [...(prev.items || []), ...(prev.next?.items || [])];
+    return new Map(all.map((it) => [it.acgSn, it]));
   } catch {
     return new Map();
   }
@@ -37,6 +62,127 @@ async function loadPrevious() {
 /** 依開播日規則挑顯示用日期 */
 function pickPremiere(tw, jp) {
   return tw && (!jp || tw >= jp) ? tw : jp || tw || '';
+}
+
+function median(arr) {
+  const s = [...arr].sort();
+  return s[Math.floor(s.length / 2)];
+}
+
+/**
+ * 抓 ACG 作品詳細頁（巴哈有限流：一次一筆；快取期限內的沿用舊資料）
+ * @returns {Map<string, object>} sn → detail（含 __cachedAt；失敗且無舊資料時為 { __error }）
+ */
+async function getDetails(sns, previous, ttl, label) {
+  const fresh = (sn) => {
+    const p = previous.get(sn);
+    return p?.detail && Date.now() - Date.parse(p.detailFetchedAt || 0) < ttl;
+  };
+  const toFetch = sns.filter((sn) => !fresh(sn));
+  log(`ACG 詳細頁（${label}）：需抓 ${toFetch.length} 筆，沿用快取 ${sns.length - toFetch.length} 筆`);
+  const fetched = await mapLimit(toFetch, 1, (sn) => fetchAcgDetail(sn), { gapMs: 1500 });
+  const fetchedMap = new Map(toFetch.map((sn, i) => [sn, fetched[i]]));
+  const out = new Map();
+  for (const sn of sns) {
+    const prev = previous.get(sn);
+    const cached = prev?.detail ? { ...prev.detail, __cachedAt: prev.detailFetchedAt } : null;
+    if (!fetchedMap.has(sn)) {
+      out.set(sn, cached);
+      continue;
+    }
+    const d = fetchedMap.get(sn);
+    if (d.__error && cached) {
+      log(`ACG ${sn} 失敗，沿用舊資料：${d.__error.message}`);
+      out.set(sn, cached);
+    } else {
+      out.set(sn, d);
+    }
+  }
+  return out;
+}
+
+/** 由 ACG 詳細頁 + 列表資訊組出一部動畫的基本資料 */
+function makeItem(sn, d, { listInfo, ani, previous, now, extra }) {
+  const { __cachedAt, ...detail } = d;
+  return {
+    detail,
+    detailFetchedAt: __cachedAt || now,
+    aniAnimeSn: ani?.animeSn || previous.get(sn)?.aniAnimeSn || '',
+    id: `acg-${sn}`,
+    acgSn: sn,
+    acgUrl: d.acgUrl,
+    title: d.title || listInfo?.title || ani?.title || '',
+    titleJa: d.titleJa,
+    titleEn: d.titleEn,
+    cover: d.cover || listInfo?.cover || ani?.cover || '',
+    genre: d.genre || listInfo?.genre || '',
+    broadcast: d.broadcast,
+    premiereTW: d.premiereTW,
+    premiereJP: d.premiereJP || listInfo?.date || '',
+    studio: d.studio,
+    agency: d.agency,
+    official: d.official,
+    aniUrl: ani?.videoUrl || d.aniUrl,
+    latestEpisode: ani?.latestEpisode || (d.aniEpisodes ? `第${d.aniEpisodes}集` : ''),
+    onAniGamer: Boolean(ani || d.aniUrl),
+    rating: listInfo?.rating ?? null,
+    popularity: listInfo?.popularity ?? 0,
+    ...extra,
+  };
+}
+
+function buildItems(sns, details, ctx) {
+  const items = [];
+  for (const sn of sns) {
+    const d = details.get(sn);
+    if (!d || d.__error) {
+      log(`ACG ${sn} 失敗（無舊資料，略過）：${d?.__error?.message || '無資料'}`);
+      continue;
+    }
+    items.push(makeItem(sn, d, { ...ctx, listInfo: ctx.listBySn.get(sn), ani: ctx.aniBySn?.get(sn), extra: ctx.extraFor(sn) }));
+  }
+  return items;
+}
+
+/** 用 AniList、動畫瘋目錄、YouTube 播放清單補充並產生觀看網站 */
+async function enrich(items, { index, catalog, aniByAcg, budget }) {
+  for (const it of items) {
+    if (!it.aniUrl && aniByAcg.has(it.acgSn)) {
+      it.aniUrl = aniRefUrl(aniByAcg.get(it.acgSn).sn);
+      it.onAniGamer = true;
+    }
+    let m = matchInIndex(index, it.titleJa, it.titleEn);
+    if (!m && (it.titleJa || it.titleEn) && budget.left > 0) {
+      budget.left--;
+      try {
+        m = pickBest(await searchMedia(it.titleJa || it.titleEn), it.titleJa, it.titleEn);
+      } catch (err) {
+        log(`AniList 搜尋失敗 ${it.title}：${err.message}`);
+      }
+    }
+    if (m) {
+      it.anilistId = m.id;
+      it.anilistUrl = m.siteUrl;
+      if (!it.studio) it.studio = m.studios.nodes.map((n) => n.name).join(' / ');
+      if (!it.premiereJP && m.startDate?.year) {
+        const { year, month, day } = m.startDate;
+        it.premiereJP = [year, month, day].every(Boolean)
+          ? `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
+          : '';
+      }
+      it.totalEpisodes = m.episodes || null;
+      it.nextAiring = m.nextAiringEpisode || null;
+      it.coverHQ = m.coverImage?.extraLarge || m.coverImage?.large || '';
+      it.anilistLinks = (m.externalLinks || []).filter((l) => l.type === 'STREAMING').map(({ site, url }) => ({ site, url }));
+    }
+    const youtube = findPlaylists([it.title, it.titleEn], catalog.youtube).map((p) => ({ name: p.ch, url: playlistUrl(p.id) }));
+    it.sites = buildSites({ title: it.title, aniUrl: it.aniUrl, agency: it.agency, anilistLinks: it.anilistLinks, youtube });
+    // 台灣有播：動畫瘋有上架、有台灣代理，或有台灣可用的串流平台
+    it.taiwan = it.onAniGamer || Boolean(it.agency) || it.sites.some((s) => s.kind === 'official');
+    // 顯示用開播日：台灣首播，但若早於日本首播（ACG 資料打錯年份等）就改用日本首播
+    it.premiere = pickPremiere(it.premiereTW, it.premiereJP);
+  }
+  items.sort((a, b) => (a.premiere || '9').localeCompare(b.premiere || '9'));
 }
 
 async function updateCatalog(knownDetails) {
@@ -99,13 +245,9 @@ async function updateCatalog(knownDetails) {
   return cat;
 }
 
-function median(arr) {
-  const s = [...arr].sort();
-  return s[Math.floor(s.length / 2)];
-}
-
 async function main() {
   const previous = await loadPrevious();
+  const now = new Date().toISOString();
 
   // 1) 巴哈 ACG 本季新作 + 動畫瘋本季新番
   const quarterly = await fetchQuarterly();
@@ -139,136 +281,76 @@ async function main() {
   for (const r of resolved) if (r && !r.__error) aniBySn.set(r.acgSn, r);
   log(`動畫瘋對應到 ACG 編號：${aniBySn.size} / ${aniNew.length}`);
 
-  const allSns = [...new Set([...quarterlySet, ...aniBySn.keys()])];
+  const curSns = [...new Set([...quarterlySet, ...aniBySn.keys()])];
 
-  // 2) ACG 詳細頁（巴哈有限流：一次一筆；7 天內抓過的沿用快取）
-  const fresh = (sn) => {
-    const p = previous.get(sn);
-    return p?.detail && Date.now() - Date.parse(p.detailFetchedAt || 0) < DETAIL_TTL;
-  };
-  const toFetch = allSns.filter((sn) => !fresh(sn));
-  log(`ACG 詳細頁：需抓 ${toFetch.length} 筆，沿用快取 ${allSns.length - toFetch.length} 筆`);
-  const fetched = await mapLimit(toFetch, 1, (sn) => fetchAcgDetail(sn), { gapMs: 1500 });
-  const fetchedMap = new Map(toFetch.map((sn, i) => [sn, fetched[i]]));
-  const now = new Date().toISOString();
-  const details = allSns.map((sn) => {
-    if (!fetchedMap.has(sn)) return { ...previous.get(sn).detail, __cachedAt: previous.get(sn).detailFetchedAt };
-    const d = fetchedMap.get(sn);
-    // 抓取失敗時，退回舊資料
-    if (d.__error && previous.get(sn)?.detail) {
-      log(`ACG ${sn} 失敗，沿用舊資料：${d.__error.message}`);
-      return { ...previous.get(sn).detail, __cachedAt: previous.get(sn).detailFetchedAt };
-    }
-    return d;
+  // 2) 本季作品詳細頁
+  const curDetails = await getDetails(curSns, previous, DETAIL_TTL, '本季');
+  const items = buildItems(curSns, curDetails, {
+    listBySn: new Map(quarterly.map((q) => [q.acgSn, q])),
+    aniBySn,
+    previous,
+    now,
+    extraFor: (sn) => ({ inQuarterly: quarterlySet.has(sn) }),
   });
 
-  const items = [];
-  allSns.forEach((sn, i) => {
-    const d = details[i];
-    const q = quarterly.find((x) => x.acgSn === sn);
-    const ani = aniBySn.get(sn);
-    if (d.__error) {
-      log(`ACG ${sn} 失敗（無舊資料，略過）：${d.__error.message}`);
-      return;
-    }
-    const { __cachedAt, ...detail } = d;
-    items.push({
-      detail,
-      detailFetchedAt: __cachedAt || now,
-      aniAnimeSn: ani?.animeSn || previous.get(sn)?.aniAnimeSn || '',
-      id: `acg-${sn}`,
-      acgSn: sn,
-      acgUrl: d.acgUrl,
-      title: d.title || q?.title || ani?.title || '',
-      titleJa: d.titleJa,
-      titleEn: d.titleEn,
-      cover: d.cover || q?.cover || ani?.cover || '',
-      genre: d.genre || q?.genre || '',
-      broadcast: d.broadcast,
-      premiereTW: d.premiereTW,
-      premiereJP: d.premiereJP || q?.date || '',
-      studio: d.studio,
-      agency: d.agency,
-      official: d.official,
-      aniUrl: ani?.videoUrl || d.aniUrl,
-      latestEpisode: ani?.latestEpisode || (d.aniEpisodes ? `第${d.aniEpisodes}集` : ''),
-      onAniGamer: Boolean(ani || d.aniUrl),
-      inQuarterly: quarterlySet.has(sn),
-      rating: q?.rating ?? null,
-      popularity: q?.popularity ?? 0,
-    });
-  });
-
-  // 3) AniList 補充
   // 以 ACG 本季新作的首播日中位數判斷季度
   const dates = items.filter((it) => it.inQuarterly).map((it) => it.premiereJP || it.premiereTW).filter(Boolean);
-  const cur = seasonOf((dates.length && median(dates)) || new Date().toISOString().slice(0, 10));
+  const cur = seasonOf((dates.length && median(dates)) || now.slice(0, 10));
+  const nxt = nextSeason(cur);
+
+  // 3) 下一季預告：ACG「未播映」中首播日落在下一季範圍內的作品
+  let nextItems = [];
+  try {
+    const range = seasonRange(nxt);
+    const curSet = new Set(curSns);
+    const upcoming = (await fetchUpcoming({ until: range.end })).filter(
+      (u) => !curSet.has(u.acgSn) && u.date && u.date >= range.start && u.date <= range.end
+    );
+    log(`下一季（${seasonLabel(nxt)}）：${upcoming.length} 部`);
+    const nextSns = upcoming.map((u) => u.acgSn);
+    const nextDetails = await getDetails(nextSns, previous, UPCOMING_TTL, '下一季');
+    nextItems = buildItems(nextSns, nextDetails, {
+      listBySn: new Map(upcoming.map((u) => [u.acgSn, u])),
+      previous,
+      now,
+      extraFor: () => ({ inQuarterly: true, upcoming: true }),
+    });
+  } catch (err) {
+    log('下一季預告抓取失敗（沿用舊資料）：', err.message);
+    nextItems = [...previous.values()].filter((p) => p.upcoming);
+  }
+
+  // 4) AniList 季度清單（本季、上一季、下一季）
   let index = new Map();
   try {
-    const list = [...(await fetchSeason(cur.season, cur.year))];
-    const prev = prevSeason(cur);
-    list.push(...(await fetchSeason(prev.season, prev.year)));
+    const list = [];
+    for (const s of [cur, prevSeason(cur), nxt]) list.push(...(await fetchSeason(s.season, s.year)));
     index = buildIndex(list);
   } catch (err) {
     log('AniList 季度清單失敗（略過）：', err.message);
   }
 
-  // 3.5) 舊番目錄：動畫瘋所有動畫（每 7 天全抓一次）+ YouTube 官方頻道播放清單（每次）
-  const catalog = await updateCatalog(new Map(items.map((it) => [it.acgSn, it])));
+  // 5) 舊番目錄：動畫瘋所有動畫（每 7 天全抓一次）+ YouTube 官方頻道播放清單（每次）
+  const catalog = await updateCatalog(new Map([...items, ...nextItems].map((it) => [it.acgSn, it])));
   const aniByAcg = new Map(catalog.ani.filter((a) => a.acg).map((a) => [a.acg, a]));
 
-  let searched = 0;
-  for (const it of items) {
-    if (!it.aniUrl && aniByAcg.has(it.acgSn)) {
-      it.aniUrl = aniRefUrl(aniByAcg.get(it.acgSn).sn);
-      it.onAniGamer = true;
-    }
-    let m = matchInIndex(index, it.titleJa, it.titleEn);
-    if (!m && (it.titleJa || it.titleEn) && searched < 60) {
-      searched++;
-      try {
-        m = pickBest(await searchMedia(it.titleJa || it.titleEn), it.titleJa, it.titleEn);
-      } catch (err) {
-        log(`AniList 搜尋失敗 ${it.title}：${err.message}`);
-      }
-    }
-    if (m) {
-      it.anilistId = m.id;
-      it.anilistUrl = m.siteUrl;
-      if (!it.studio) it.studio = m.studios.nodes.map((n) => n.name).join(' / ');
-      if (!it.premiereJP && m.startDate?.year) {
-        const { year, month, day } = m.startDate;
-        it.premiereJP = [year, month, day].every(Boolean)
-          ? `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
-          : '';
-      }
-      it.totalEpisodes = m.episodes || null;
-      it.nextAiring = m.nextAiringEpisode || null;
-      it.coverHQ = m.coverImage?.extraLarge || m.coverImage?.large || '';
-      it.anilistLinks = (m.externalLinks || []).filter((l) => l.type === 'STREAMING').map(({ site, url }) => ({ site, url }));
-    }
-    const youtube = findPlaylists([it.title, it.titleEn], catalog.youtube).map((p) => ({ name: p.ch, url: playlistUrl(p.id) }));
-    it.sites = buildSites({ title: it.title, aniUrl: it.aniUrl, agency: it.agency, anilistLinks: it.anilistLinks, youtube });
-    // 台灣有播：動畫瘋有上架、有台灣代理，或有台灣可用的串流平台
-    it.taiwan = it.onAniGamer || Boolean(it.agency) || it.sites.some((s) => s.kind === 'official');
-  }
-  log(`AniList 對應：${items.filter((i) => i.anilistId).length} / ${items.length}（額外搜尋 ${searched} 次）`);
-
-  for (const it of items) {
-    // 顯示用開播日：台灣首播，但若早於日本首播（ACG 資料打錯年份等）就改用日本首播
-    it.premiere = pickPremiere(it.premiereTW, it.premiereJP);
-  }
-  items.sort((a, b) => (a.premiere || '9').localeCompare(b.premiere || '9'));
+  // 6) 補充資料、產生觀看網站
+  const budget = { left: ANILIST_SEARCH_BUDGET };
+  await enrich(items, { index, catalog, aniByAcg, budget });
+  await enrich(nextItems, { index, catalog, aniByAcg, budget });
+  const all = [...items, ...nextItems];
+  log(`AniList 對應：${all.filter((i) => i.anilistId).length} / ${all.length}（額外搜尋 ${ANILIST_SEARCH_BUDGET - budget.left} 次）`);
 
   const out = {
-    generatedAt: new Date().toISOString(),
-    season: { year: cur.year, season: cur.season, label: `${cur.year} 年 ${cur.month} 月（${SEASON_ZH[cur.season]}季）新番` },
+    generatedAt: now,
+    season: { year: cur.year, season: cur.season, label: seasonLabel(cur) },
     sources: ['巴哈姆特 ACG 資料庫', '巴哈姆特動畫瘋', 'AniList'],
     items,
+    next: { year: nxt.year, season: nxt.season, label: seasonLabel(nxt), items: nextItems },
   };
   await mkdir(dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(out, null, 1) + '\n', 'utf8');
-  log(`完成：${items.length} 部（台灣有播 ${items.filter((i) => i.taiwan).length} 部）→ ${OUT}`);
+  log(`完成：本季 ${items.length} 部（台灣有播 ${items.filter((i) => i.taiwan).length} 部）、下一季 ${nextItems.length} 部 → ${OUT}`);
 }
 
 main().catch((err) => {
