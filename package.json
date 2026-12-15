@@ -1,0 +1,17 @@
+{
+  "name": "rimo-anime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "私人動漫新番追蹤網站：台灣本季新番 + 待看 / 已看過清單",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "node scraper/scrape.mjs",
+    "serve": "node scraper/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

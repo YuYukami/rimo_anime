@@ -1,0 +1,6024 @@
+{
+ "generatedAt": "2026-12-15T07:33:31.121Z",
+ "season": {
+  "year": 2026,
+  "season": "FALL",
+  "label": "2026 年 10 月（秋季）新番"
+ },
+ "sources": [
+  "巴哈姆特 ACG 資料庫",
+  "巴哈姆特動畫瘋",
+  "AniList"
+ ],
+ "items": [
+  {
+   "detail": {
+    "acgSn": "142294",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
+    "title": "殺手旅店",
+    "titleJa": "ホテル・インヒューマンズ",
+    "titleEn": "HOTEL INHUMANS",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "premiereJP": "2025-07-06",
+    "premiereTW": "2025-07-06",
+    "episodes": "",
+    "studio": "Bridge、AISLE",
+    "agency": "羚邦",
+    "official": "https://hotel-inhumans.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=44034",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "113845",
+   "id": "acg-142294",
+   "acgSn": "142294",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
+   "title": "殺手旅店",
+   "titleJa": "ホテル・インヒューマンズ",
+   "titleEn": "HOTEL INHUMANS",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "premiereTW": "2025-07-06",
+   "premiereJP": "2025-07-06",
+   "studio": "Bridge、AISLE",
+   "agency": "羚邦",
+   "official": "https://hotel-inhumans.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 184034,
+   "anilistUrl": "https://anilist.co/anime/184034",
+   "totalEpisodes": 13,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184034-gjIi5TIHJpZv.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%AE%BA%E6%89%8B%E6%97%85%E5%BA%97",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-07-06"
+  },
+  {
+   "detail": {
+    "acgSn": "141062",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
+    "title": "野生的大魔王出現了！",
+    "titleJa": "野生のラスボスが現れた！",
+    "titleEn": "A wild last boss appeared!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2025-09-27",
+    "premiereTW": "2025-09-27",
+    "episodes": "",
+    "studio": "WAO World",
+    "agency": "回歸線娛樂",
+    "official": "https://www.lastboss-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45568",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "113895",
+   "id": "acg-141062",
+   "acgSn": "141062",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
+   "title": "野生的大魔王出現了！",
+   "titleJa": "野生のラスボスが現れた！",
+   "titleEn": "A wild last boss appeared!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2025-09-27",
+   "premiereJP": "2025-09-27",
+   "studio": "WAO World",
+   "agency": "回歸線娛樂",
+   "official": "https://www.lastboss-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 180523,
+   "anilistUrl": "https://anilist.co/anime/180523",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180523-FjvW1XByUNMK.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-",
+     "kind": "official"
+    },
+    {
+     "name": "回歸線娛樂（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8F%BE%E4%BA%86%EF%BC%81",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-09-27"
+  },
+  {
+   "detail": {
+    "acgSn": "140852",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
+    "title": "彈珠汽水瓶裡的千歲同學",
+    "titleJa": "千歳くんはラムネ瓶のなか",
+    "titleEn": "Chitose Is in the Ramune Bottle",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2025-10-07",
+    "premiereTW": "2025-10-07",
+    "episodes": "",
+    "studio": "feel.",
+    "agency": "羚邦",
+    "official": "https://chiramune.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45591",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "113878",
+   "id": "acg-140852",
+   "acgSn": "140852",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
+   "title": "彈珠汽水瓶裡的千歲同學",
+   "titleJa": "千歳くんはラムネ瓶のなか",
+   "titleEn": "Chitose Is in the Ramune Bottle",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "2025-10-07",
+   "premiereJP": "2025-10-07",
+   "studio": "feel.",
+   "agency": "羚邦",
+   "official": "https://chiramune.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53169",
+   "latestEpisode": "第22集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 180082,
+   "anilistUrl": "https://anilist.co/anime/180082",
+   "totalEpisodes": 13,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180082-IZAlf06G2VVm.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2247268"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53169",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2247268",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%BD%88%E7%8F%A0%E6%B1%BD%E6%B0%B4%E7%93%B6%E8%A3%A1%E7%9A%84%E5%8D%83%E6%AD%B2%E5%90%8C%E5%AD%B8",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "141989",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
+    "title": "拉拉熊",
+    "titleJa": "リラックマ",
+    "titleEn": "Rilakkuma",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-04-04",
+    "premiereTW": "2026-04-04",
+    "episodes": "",
+    "studio": "Production I.G",
+    "agency": "木棉花",
+    "official": "https://rilakkuma-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48430",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114053",
+   "id": "acg-141989",
+   "acgSn": "141989",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
+   "title": "拉拉熊",
+   "titleJa": "リラックマ",
+   "titleEn": "Rilakkuma",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "2026-04-04",
+   "premiereJP": "2026-04-04",
+   "studio": "Production I.G",
+   "agency": "木棉花",
+   "official": "https://rilakkuma-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
+   "latestEpisode": "第36集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 183231,
+   "anilistUrl": "https://anilist.co/anime/183231",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797639960,
+    "episode": 37
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00374493/rilakkuma"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLrNN1YufWexxShPaboLMvvD7uZdqFGFDm"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E6%8B%89%E6%8B%89%E7%86%8A",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-04"
+  },
+  {
+   "detail": {
+    "acgSn": "144286",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
+    "title": "魔法姊妹露露特莉莉",
+    "titleJa": "魔法の姉妹ルルットリリィ",
+    "titleEn": "Magical Sisters LuluttoLilly",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+    "genre": "其他",
+    "broadcast": "電視",
+    "premiereJP": "2026-04-05",
+    "premiereTW": "2026-04-05",
+    "episodes": "",
+    "studio": "Studio Pierrot",
+    "agency": "羚邦",
+    "official": "https://www.luluttolilly.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48445",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114028",
+   "id": "acg-144286",
+   "acgSn": "144286",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
+   "title": "魔法姊妹露露特莉莉",
+   "titleJa": "魔法の姉妹ルルットリリィ",
+   "titleEn": "Magical Sisters LuluttoLilly",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+   "genre": "其他",
+   "broadcast": "電視",
+   "premiereTW": "2026-04-05",
+   "premiereJP": "2026-04-05",
+   "studio": "Studio Pierrot",
+   "agency": "羚邦",
+   "official": "https://www.luluttolilly.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 178749,
+   "anilistUrl": "https://anilist.co/anime/178749",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178749-2TRwfr1T7jzI.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E5%A7%8A%E5%A6%B9%E9%9C%B2%E9%9C%B2%E7%89%B9%E8%8E%89%E8%8E%89",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-05"
+  },
+  {
+   "detail": {
+    "acgSn": "139432",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
+    "title": "鑽石王牌 act2 第二季",
+    "titleJa": "ダイヤのA actⅡ -Second Season-",
+    "titleEn": "Ace of the Diamond actII -Second Season-",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
+    "genre": "運動競技",
+    "broadcast": "電視",
+    "premiereJP": "2026-04-05",
+    "premiereTW": "2026-04-05",
+    "episodes": "",
+    "studio": "OLM Team Yoshioka",
+    "agency": "木棉花",
+    "official": "https://diaace.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48442",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114047",
+   "id": "acg-139432",
+   "acgSn": "139432",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
+   "title": "鑽石王牌 act2 第二季",
+   "titleJa": "ダイヤのA actⅡ -Second Season-",
+   "titleEn": "Ace of the Diamond actII -Second Season-",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
+   "genre": "運動競技",
+   "broadcast": "電視",
+   "premiereTW": "2026-04-05",
+   "premiereJP": "2026-04-05",
+   "studio": "OLM Team Yoshioka",
+   "agency": "木棉花",
+   "official": "https://diaace.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 213658,
+   "anilistUrl": "https://anilist.co/anime/213658",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797755400,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%91%BD%E7%9F%B3%E7%8E%8B%E7%89%8C%20act2%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-05"
+  },
+  {
+   "detail": {
+    "acgSn": "141776",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
+    "title": "夜櫻家大作戰 第二季",
+    "titleJa": "夜桜さんちの大作戦 第2期",
+    "titleEn": "Mission: Yozakura Family Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "premiereJP": "2026-04-12",
+    "premiereTW": "2026-04-12",
+    "episodes": "",
+    "studio": "SILVER LINK.",
+    "agency": "木棉花",
+    "official": "https://mission-yozakura-family.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48566",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114050",
+   "id": "acg-141776",
+   "acgSn": "141776",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
+   "title": "夜櫻家大作戰 第二季",
+   "titleJa": "夜桜さんちの大作戦 第2期",
+   "titleEn": "Mission: Yozakura Family Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "premiereTW": "2026-04-12",
+   "premiereJP": "2026-04-12",
+   "studio": "SILVER LINK.",
+   "agency": "木棉花",
+   "official": "https://mission-yozakura-family.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
+   "latestEpisode": "第49集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 182578,
+   "anilistUrl": "https://anilist.co/anime/182578",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182578-Te8W0EwesgrS.jpg",
+   "anilistLinks": [
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
+    },
+    {
+     "site": "Hulu",
+     "url": "https://www.hulu.com/series/mission-yozakura-family-ac689bea-f955-4d95-8693-7b87b5a309cb"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
+     "kind": "official"
+    },
+    {
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%A4%9C%E6%AB%BB%E5%AE%B6%E5%A4%A7%E4%BD%9C%E6%88%B0%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-12"
+  },
+  {
+   "detail": {
+    "acgSn": "141262",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
+    "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+    "titleJa": "追放された転生重騎士はゲーム知識で無双する",
+    "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-07-02",
+    "premiereTW": "2026-07-02",
+    "episodes": "",
+    "studio": "GoHands",
+    "agency": "木棉花",
+    "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49963",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114118",
+   "id": "acg-141262",
+   "acgSn": "141262",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
+   "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+   "titleJa": "追放された転生重騎士はゲーム知識で無双する",
+   "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-07-02",
+   "premiereJP": "2026-07-02",
+   "studio": "GoHands",
+   "agency": "木棉花",
+   "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 180136,
+   "anilistUrl": "https://anilist.co/anime/180136",
+   "totalEpisodes": 26,
+   "nextAiring": {
+    "airingAt": 1797521160,
+    "episode": 25
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/media/2411725"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/a5a0t3nwm1"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/media/2411725",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%81%AD%E5%88%B0%E6%B5%81%E6%94%BE%E7%9A%84%E8%BD%89%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E6%86%91%E8%97%89%E9%81%8A%E6%88%B2%E7%9F%A5%E8%AD%98%E5%A4%A7%E9%96%8B%E7%84%A1%E9%9B%99",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-02"
+  },
+  {
+   "detail": {
+    "acgSn": "148591",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
+    "title": "我家的弟弟們真是讓您費心了",
+    "titleJa": "うちの弟どもがすみません",
+    "titleEn": "Please Excuse My Younger Brothers",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-07-03",
+    "premiereTW": "2026-07-04",
+    "episodes": "",
+    "studio": "Lay-duce",
+    "agency": "羚邦",
+    "official": "https://uchioto-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49951",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114133",
+   "id": "acg-148591",
+   "acgSn": "148591",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
+   "title": "我家的弟弟們真是讓您費心了",
+   "titleJa": "うちの弟どもがすみません",
+   "titleEn": "Please Excuse My Younger Brothers",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "2026-07-04",
+   "premiereJP": "2026-07-03",
+   "studio": "Lay-duce",
+   "agency": "羚邦",
+   "official": "https://uchioto-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 203490,
+   "anilistUrl": "https://anilist.co/anime/203490",
+   "totalEpisodes": 24,
+   "nextAiring": {
+    "airingAt": 1797606000,
+    "episode": 24
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371926/"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%88%91%E5%AE%B6%E7%9A%84%E5%BC%9F%E5%BC%9F%E5%80%91%E7%9C%9F%E6%98%AF%E8%AE%93%E6%82%A8%E8%B2%BB%E5%BF%83%E4%BA%86",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-04"
+  },
+  {
+   "detail": {
+    "acgSn": "150959",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
+    "title": "超人力霸王狄奧",
+    "titleJa": "ウルトラマンテオ",
+    "titleEn": "ULTRAMAN TEO",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-07-04",
+    "premiereTW": "2026-07-05",
+    "episodes": "",
+    "studio": "圓谷製作",
+    "agency": "野獸國",
+    "official": "https://m-78.jp/videoworks/ultraman-teo/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49860",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114111",
+   "id": "acg-150959",
+   "acgSn": "150959",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
+   "title": "超人力霸王狄奧",
+   "titleJa": "ウルトラマンテオ",
+   "titleEn": "ULTRAMAN TEO",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-07-05",
+   "premiereJP": "2026-07-04",
+   "studio": "圓谷製作",
+   "agency": "野獸國",
+   "official": "https://m-78.jp/videoworks/ultraman-teo/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
+   "latestEpisode": "第22集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
+     "kind": "official"
+    },
+    {
+     "name": "野獸國（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E9%87%8E%E7%8D%B8%E5%9C%8B%20%E8%B6%85%E4%BA%BA%E5%8A%9B%E9%9C%B8%E7%8E%8B%E7%8B%84%E5%A5%A7",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-05"
+  },
+  {
+   "detail": {
+    "acgSn": "149879",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
+    "title": "赤河戀影",
+    "titleJa": "天は赤い河のほとり",
+    "titleEn": "Red River",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-07-07",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "龍之子",
+    "agency": "回歸線娛樂",
+    "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52124",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114236",
+   "id": "acg-149879",
+   "acgSn": "149879",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
+   "title": "赤河戀影",
+   "titleJa": "天は赤い河のほとり",
+   "titleEn": "Red River",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-07-07",
+   "studio": "龍之子",
+   "agency": "回歸線娛樂",
+   "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53167",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 207809,
+   "anilistUrl": "https://anilist.co/anime/207809",
+   "totalEpisodes": 24,
+   "nextAiring": {
+    "airingAt": 1797352500,
+    "episode": 24
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378099/red-river"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53167",
+     "kind": "official"
+    },
+    {
+     "name": "回歸線娛樂（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E8%B5%A4%E6%B2%B3%E6%88%80%E5%BD%B1",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-07"
+  },
+  {
+   "detail": {
+    "acgSn": "152891",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
+    "title": "假面騎士 MY-TH",
+    "titleJa": "仮面ライダーマイス",
+    "titleEn": "Kamen Rider MY-TH",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
+    "genre": "其他",
+    "broadcast": "電視",
+    "premiereJP": "2026-09-06",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "テレビ朝日・東映・ADKエモーションズ",
+    "agency": "木棉花",
+    "official": "https://www.kamen-rider-official.com/my-th/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51859",
+    "aniEpisodes": 9
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114185",
+   "id": "acg-152891",
+   "acgSn": "152891",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
+   "title": "假面騎士 MY-TH",
+   "titleJa": "仮面ライダーマイス",
+   "titleEn": "Kamen Rider MY-TH",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
+   "genre": "其他",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-09-06",
+   "studio": "テレビ朝日・東映・ADKエモーションズ",
+   "agency": "木棉花",
+   "official": "https://www.kamen-rider-official.com/my-th/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53188",
+   "latestEpisode": "第9集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53188",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%81%87%E9%9D%A2%E9%A8%8E%E5%A3%AB%20MY-TH",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-09-06"
+  },
+  {
+   "detail": {
+    "acgSn": "143064",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
+    "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
+    "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
+    "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-09-27",
+    "premiereTW": "2026-09-27",
+    "episodes": "",
+    "studio": "GeyeG Pictures",
+    "agency": "羚邦",
+    "official": "https://kanteiskill.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51574",
+    "aniEpisodes": 12
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114215",
+   "id": "acg-143064",
+   "acgSn": "143064",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
+   "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
+   "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
+   "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-09-27",
+   "premiereJP": "2026-09-27",
+   "studio": "GeyeG Pictures",
+   "agency": "羚邦",
+   "official": "https://kanteiskill.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
+   "latestEpisode": "第36集",
+   "onAniGamer": true,
+   "inQuarterly": false,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 185756,
+   "anilistUrl": "https://anilist.co/anime/185756",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/onlibp0le1"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432255"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432255",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%BD%89%E7%94%9F%E8%B2%B4%E6%97%8F%E6%86%91%E9%91%91%E5%AE%9A%E6%8A%80%E8%83%BD%E6%89%AD%E8%BD%89%E4%BA%BA%E7%94%9F%20%E7%AC%AC%E4%B8%89%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-09-27"
+  },
+  {
+   "detail": {
+    "acgSn": "129331",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129331",
+    "title": "轉生就是劍 第二季",
+    "titleJa": "転生したら剣でした II",
+    "titleEn": "Reincarnated as a Sword Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-09-30",
+    "premiereTW": "2026-09-30",
+    "episodes": "",
+    "studio": "C2C",
+    "agency": "羚邦",
+    "official": "https://tenken-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114195",
+   "id": "acg-129331",
+   "acgSn": "129331",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129331",
+   "title": "轉生就是劍 第二季",
+   "titleJa": "転生したら剣でした II",
+   "titleEn": "Reincarnated as a Sword Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-09-30",
+   "premiereJP": "2026-09-30",
+   "studio": "C2C",
+   "agency": "羚邦",
+   "official": "https://tenken-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 61887,
+   "anilistId": 159042,
+   "anilistUrl": "https://anilist.co/anime/159042",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797435000,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
+   "anilistLinks": [
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39506"
+    },
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1v4ebkyoz21"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432099"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
+     "kind": "official"
+    },
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432099",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%BD%89%E7%94%9F%E5%B0%B1%E6%98%AF%E5%8A%8D%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-09-30"
+  },
+  {
+   "detail": {
+    "acgSn": "149355",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149355",
+    "title": "FX 戰士久留美",
+    "titleJa": "FX戦士くるみちゃん",
+    "titleEn": "FX Fighter Kurumi-chan",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-01",
+    "premiereTW": "2026-10-01",
+    "episodes": "",
+    "studio": "Passione",
+    "agency": "羚邦",
+    "official": "https://fxkurumi-info.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114196",
+   "id": "acg-149355",
+   "acgSn": "149355",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149355",
+   "title": "FX 戰士久留美",
+   "titleJa": "FX戦士くるみちゃん",
+   "titleEn": "FX Fighter Kurumi-chan",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-01",
+   "premiereJP": "2026-10-01",
+   "studio": "Passione",
+   "agency": "羚邦",
+   "official": "https://fxkurumi-info.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 90309,
+   "anilistId": 206401,
+   "anilistUrl": "https://anilist.co/anime/206401",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797510600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://crunchyroll.com/series/GT00384001/fx-fighter-kurumi-chan"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20FX%20%E6%88%B0%E5%A3%AB%E4%B9%85%E7%95%99%E7%BE%8E",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-01"
+  },
+  {
+   "detail": {
+    "acgSn": "152869",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152869",
+    "title": "冰之城牆 第二季",
+    "titleJa": "氷の城壁 第2期",
+    "titleEn": "THE RAMPARTS OF ICE Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
+    "genre": "青春校園",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-01",
+    "premiereTW": "2026-10-01",
+    "episodes": "",
+    "studio": "Studio KAI",
+    "agency": "Netflix",
+    "official": "https://korinojoheki-pr.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-152869",
+   "acgSn": "152869",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152869",
+   "title": "冰之城牆 第二季",
+   "titleJa": "氷の城壁 第2期",
+   "titleEn": "THE RAMPARTS OF ICE Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
+   "genre": "青春校園",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-01",
+   "premiereJP": "2026-10-01",
+   "studio": "Studio KAI",
+   "agency": "Netflix",
+   "official": "https://korinojoheki-pr.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 22,
+   "anilistId": 213805,
+   "anilistUrl": "https://anilist.co/anime/213805",
+   "totalEpisodes": 13,
+   "nextAiring": {
+    "airingAt": 1797519360,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
+   "anilistLinks": [
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/82031882"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82031882",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-01"
+  },
+  {
+   "detail": {
+    "acgSn": "151577",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151577",
+    "title": "黑化吧！聖女大人 第二季",
+    "titleJa": "傷だらけ聖女より報復をこめて Season2",
+    "titleEn": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-01",
+    "premiereTW": "2026-10-02",
+    "episodes": "",
+    "studio": "Imagica Infos、Imageworks Studio",
+    "agency": "羚邦",
+    "official": "https://animationid.com/kizudarakeseijo2/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114198",
+   "id": "acg-151577",
+   "acgSn": "151577",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151577",
+   "title": "黑化吧！聖女大人 第二季",
+   "titleJa": "傷だらけ聖女より報復をこめて Season2",
+   "titleEn": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-02",
+   "premiereJP": "2026-10-01",
+   "studio": "Imagica Infos、Imageworks Studio",
+   "agency": "羚邦",
+   "official": "https://animationid.com/kizudarakeseijo2/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 3.9,
+   "popularity": 11664,
+   "anilistId": 212144,
+   "anilistUrl": "https://anilist.co/anime/212144",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797519600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcnM8O8NMtiU"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcnM8O8NMtiU",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%BB%91%E5%8C%96%E5%90%A7%EF%BC%81%E8%81%96%E5%A5%B3%E5%A4%A7%E4%BA%BA%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "139962",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139962",
+    "title": "東京復仇者 三天戰爭篇",
+    "titleJa": "東京リベンジャーズ 第4期 三天戦争編",
+    "titleEn": "Tokyo Revengers",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000139962.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "LIDENFILMS",
+    "agency": "Disney",
+    "official": "https://tokyo-revengers-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-139962",
+   "acgSn": "139962",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139962",
+   "title": "東京復仇者 三天戰爭篇",
+   "titleJa": "東京リベンジャーズ 第4期 三天戦争編",
+   "titleEn": "Tokyo Revengers",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000139962.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-02",
+   "studio": "LIDENFILMS",
+   "agency": "Disney",
+   "official": "https://tokyo-revengers-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 8,
+   "sites": [
+    {
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/search?q=%E6%9D%B1%E4%BA%AC%E5%BE%A9%E4%BB%87%E8%80%85%20%E4%B8%89%E5%A4%A9%E6%88%B0%E7%88%AD%E7%AF%87",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "147879",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147879",
+    "title": "藥師少女的獨語 第三季",
+    "titleJa": "薬屋のひとりごと 第3期",
+    "titleEn": "Kusuriya no Hitorigoto Season 3",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000147879.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "OLM",
+    "agency": "Netflix",
+    "official": "https://kusuriyanohitorigoto.jp/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-147879",
+   "acgSn": "147879",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147879",
+   "title": "藥師少女的獨語 第三季",
+   "titleJa": "薬屋のひとりごと 第3期",
+   "titleEn": "Kusuriya no Hitorigoto Season 3",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000147879.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-02",
+   "studio": "OLM",
+   "agency": "Netflix",
+   "official": "https://kusuriyanohitorigoto.jp/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 55,
+   "anilistId": 195516,
+   "anilistUrl": "https://anilist.co/anime/195516",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797602400,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/us/title/81712068"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/us/title/81712068",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "149010",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149010",
+    "title": "麵包小偷",
+    "titleJa": "パンどろぼう",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000149010.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "新銳動畫",
+    "agency": "",
+    "official": "https://pandorobo-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-149010",
+   "acgSn": "149010",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149010",
+   "title": "麵包小偷",
+   "titleJa": "パンどろぼう",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000149010.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-02",
+   "studio": "新銳動畫",
+   "agency": "",
+   "official": "https://pandorobo-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 5,
+   "anilistId": 194207,
+   "anilistUrl": "https://anilist.co/anime/194207",
+   "totalEpisodes": 26,
+   "nextAiring": {
+    "airingAt": 1797586800,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194207-7n4M6jOwLdcF.jpg",
+   "anilistLinks": [],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "152125",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152125",
+    "title": "裝備仔",
+    "titleJa": "テムパル～アイテムの力～",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000152125.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "J.C.STAFF",
+    "agency": "Crunchyroll",
+    "official": "https://tempal-anime.net/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-152125",
+   "acgSn": "152125",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152125",
+   "title": "裝備仔",
+   "titleJa": "テムパル～アイテムの力～",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000152125.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-02",
+   "studio": "J.C.STAFF",
+   "agency": "Crunchyroll",
+   "official": "https://tempal-anime.net/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 24,
+   "anilistId": 212888,
+   "anilistUrl": "https://anilist.co/anime/212888",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384004"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E8%A3%9D%E5%82%99%E4%BB%94",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "154970",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154970",
+    "title": "蒼之傳承 - Welsh & Shedar",
+    "titleJa": "蒼き伝承 ウェルシュ＆シェダー",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000154970.WEBP",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "スタジオマスケット",
+    "agency": "",
+    "official": "https://welshandshedar-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-154970",
+   "acgSn": "154970",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154970",
+   "title": "蒼之傳承 - Welsh & Shedar",
+   "titleJa": "蒼き伝承 ウェルシュ＆シェダー",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000154970.WEBP",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-02",
+   "studio": "スタジオマスケット",
+   "agency": "",
+   "official": "https://welshandshedar-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 1,
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-02"
+  },
+  {
+   "detail": {
+    "acgSn": "150697",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150697",
+    "title": "桃源暗鬼：日光·華嚴瀑布篇",
+    "titleJa": "桃源暗鬼～日光・華厳の滝編～",
+    "titleEn": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000150697.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-02",
+    "premiereTW": "2026-10-03",
+    "episodes": "",
+    "studio": "雲雀工作室",
+    "agency": "REMOW",
+    "official": "https://tougenanki-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114199",
+   "id": "acg-150697",
+   "acgSn": "150697",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150697",
+   "title": "桃源暗鬼：日光·華嚴瀑布篇",
+   "titleJa": "桃源暗鬼～日光・華厳の滝編～",
+   "titleEn": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000150697.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-02",
+   "studio": "雲雀工作室",
+   "agency": "REMOW",
+   "official": "https://tougenanki-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.6,
+   "popularity": 17517,
+   "anilistId": 204650,
+   "anilistUrl": "https://anilist.co/anime/204650",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797604200,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@tougen_anki"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GP5HJ84D2/tougen-anki"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2431878"
+    },
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/dp/B0FCM3YGCQ"
+    },
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81969861"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@tougen_anki",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2431878",
+     "kind": "official"
+    },
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/dp/B0FCM3YGCQ",
+     "kind": "official"
+    },
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81969861",
+     "kind": "official"
+    },
+    {
+     "name": "REMOW（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=REMOW%20%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC%EF%BC%9A%E6%97%A5%E5%85%89%C2%B7%E8%8F%AF%E5%9A%B4%E7%80%91%E5%B8%83%E7%AF%87",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "141345",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141345",
+    "title": "羅梅莉亞戰記",
+    "titleJa": "ロメリア戦記 ～魔王を倒した後も人類やばそうだから軍隊組織した～",
+    "titleEn": "Romelia War Chronicle",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000141345.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "24",
+    "studio": "Atra",
+    "agency": "Crunchyroll",
+    "official": "https://romelia-senki.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-141345",
+   "acgSn": "141345",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141345",
+   "title": "羅梅莉亞戰記",
+   "titleJa": "ロメリア戦記 ～魔王を倒した後も人類やばそうだから軍隊組織した～",
+   "titleEn": "Romelia War Chronicle",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000141345.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "Atra",
+   "agency": "Crunchyroll",
+   "official": "https://romelia-senki.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 58,
+   "anilistId": 180894,
+   "anilistUrl": "https://anilist.co/anime/180894",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797681600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@anime.romeliasenki"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle"
+    }
+   ],
+   "sites": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@anime.romeliasenki",
+     "kind": "official"
+    },
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E7%BE%85%E6%A2%85%E8%8E%89%E4%BA%9E%E6%88%B0%E8%A8%98",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "144043",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
+    "title": "The Anime「幻想水滸傳」",
+    "titleJa": "幻想水滸伝",
+    "titleEn": "Suikoden: The Anime",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "",
+    "studio": "KONAMI animation",
+    "agency": "羚邦",
+    "official": "https://suikoden-anime.com",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114204",
+   "id": "acg-144043",
+   "acgSn": "144043",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144043",
+   "title": "The Anime「幻想水滸傳」",
+   "titleJa": "幻想水滸伝",
+   "titleEn": "Suikoden: The Anime",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "KONAMI animation",
+   "agency": "羚邦",
+   "official": "https://suikoden-anime.com",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53174",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.2,
+   "popularity": 8595,
+   "anilistId": 187316,
+   "anilistUrl": "https://anilist.co/anime/187316",
+   "totalEpisodes": 23,
+   "nextAiring": {
+    "airingAt": 1797345000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@SuikodenTheAnime-EN/videos"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00393473/suikoden"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLe-9lGJEv2i4"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53174",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20The%20Anime%E3%80%8C%E5%B9%BB%E6%83%B3%E6%B0%B4%E6%BB%B8%E5%82%B3%E3%80%8D",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "144110",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144110",
+    "title": "轉生後的大聖女，極力隱瞞聖女的身分",
+    "titleJa": "転生した大聖女は、聖女であることをひた隠す",
+    "titleEn": "A Tale of the Secret Saint",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000144110.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "",
+    "studio": "FelixFilm",
+    "agency": "木棉花",
+    "official": "https://daiseijo-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
+    "aniEpisodes": 12
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114205",
+   "id": "acg-144110",
+   "acgSn": "144110",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144110",
+   "title": "轉生後的大聖女，極力隱瞞聖女的身分",
+   "titleJa": "転生した大聖女は、聖女であることをひた隠す",
+   "titleEn": "A Tale of the Secret Saint",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000144110.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "FelixFilm",
+   "agency": "木棉花",
+   "official": "https://daiseijo-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
+   "latestEpisode": "第12集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 43653,
+   "anilistId": 187402,
+   "anilistUrl": "https://anilist.co/anime/187402",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797685200,
+    "episode": 13
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371633"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2431959"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1tnlbxdm3vt"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2431959",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E8%BD%89%E7%94%9F%E5%BE%8C%E7%9A%84%E5%A4%A7%E8%81%96%E5%A5%B3%EF%BC%8C%E6%A5%B5%E5%8A%9B%E9%9A%B1%E7%9E%9E%E8%81%96%E5%A5%B3%E7%9A%84%E8%BA%AB%E5%88%86",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "146146",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+    "title": "黑色五葉草 Season 2",
+    "titleJa": "ブラッククローバー  2nd Season",
+    "titleEn": "Black Clover Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "",
+    "studio": "Studio Pierrot",
+    "agency": "曼迪",
+    "official": "https://bclover.jp/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114206",
+   "id": "acg-146146",
+   "acgSn": "146146",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146146",
+   "title": "黑色五葉草 Season 2",
+   "titleJa": "ブラッククローバー  2nd Season",
+   "titleEn": "Black Clover Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "Studio Pierrot",
+   "agency": "曼迪",
+   "official": "https://bclover.jp/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
+   "latestEpisode": "第181集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 5,
+   "popularity": 45876,
+   "anilistId": 195604,
+   "anilistUrl": "https://anilist.co/anime/195604",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797688800,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432940"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/qchxviq611"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432940",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89%20Season%202",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "147353",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147353",
+    "title": "#尋找殭屍中",
+    "titleJa": "#ゾンビさがしてます",
+    "titleEn": "#I'M LOOKING FOR ZOMBIE",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147353.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "12",
+    "studio": "STUDIO COMET",
+    "agency": "Crunchyroll",
+    "official": "https://zommasu.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-147353",
+   "acgSn": "147353",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147353",
+   "title": "#尋找殭屍中",
+   "titleJa": "#ゾンビさがしてます",
+   "titleEn": "#I'M LOOKING FOR ZOMBIE",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147353.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "STUDIO COMET",
+   "agency": "Crunchyroll",
+   "official": "https://zommasu.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 14,
+   "anilistId": 199007,
+   "anilistUrl": "https://anilist.co/anime/199007",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797690600,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%23%E5%B0%8B%E6%89%BE%E6%AE%AD%E5%B1%8D%E4%B8%AD",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "149012",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149012",
+    "title": "KERORO 軍曹☆",
+    "titleJa": "ケロロ軍曹 ☆",
+    "titleEn": "Sgt. Frog☆",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
+    "genre": "幽默搞笑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-03",
+    "episodes": "",
+    "studio": "BN Pictures",
+    "agency": "曼迪",
+    "official": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114201",
+   "id": "acg-149012",
+   "acgSn": "149012",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149012",
+   "title": "KERORO 軍曹☆",
+   "titleJa": "ケロロ軍曹 ☆",
+   "titleEn": "Sgt. Frog☆",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
+   "genre": "幽默搞笑",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-03",
+   "premiereJP": "2026-10-03",
+   "studio": "BN Pictures",
+   "agency": "曼迪",
+   "official": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 21151,
+   "anilistId": 216557,
+   "anilistUrl": "https://anilist.co/anime/216557",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797640200,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-b72dAqbVEDO7.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@keroro"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383995/"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@keroro",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20KERORO%20%E8%BB%8D%E6%9B%B9%E2%98%86",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "150518",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150518",
+    "title": "海豹小白 2026",
+    "titleJa": "しろたん",
+    "titleEn": "Sirotan",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000150518.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "朝日電視台、新銳動畫",
+    "agency": "",
+    "official": "https://sirotan.fun/topic/tvanime_sirotan/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-150518",
+   "acgSn": "150518",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150518",
+   "title": "海豹小白 2026",
+   "titleJa": "しろたん",
+   "titleEn": "Sirotan",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000150518.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-03",
+   "studio": "朝日電視台、新銳動畫",
+   "agency": "",
+   "official": "https://sirotan.fun/topic/tvanime_sirotan/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 3,
+   "anilistId": 209709,
+   "anilistUrl": "https://anilist.co/anime/209709",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797665340,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@AnimeSirotan_off"
+    }
+   ],
+   "sites": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@AnimeSirotan_off",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "150608",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150608",
+    "title": "亂馬 1/2 新作動畫 第三季",
+    "titleJa": "らんま1/2 第3期",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/08/0000150608.JPG",
+    "genre": "運動競技",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "MAPPA",
+    "agency": "Netflix",
+    "official": "https://ranma-pr.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-150608",
+   "acgSn": "150608",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150608",
+   "title": "亂馬 1/2 新作動畫 第三季",
+   "titleJa": "らんま1/2 第3期",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/08/0000150608.JPG",
+   "genre": "運動競技",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-03",
+   "studio": "MAPPA",
+   "agency": "Netflix",
+   "official": "https://ranma-pr.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 10,
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/search?q=%E4%BA%82%E9%A6%AC%201%2F2%20%E6%96%B0%E4%BD%9C%E5%8B%95%E7%95%AB%20%E7%AC%AC%E4%B8%89%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "152041",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152041",
+    "title": "七葉樹王國的七名騎士",
+    "titleJa": "マロニエ王国の七人の騎士",
+    "titleEn": "The Seven Knights of the Marronnier Kingdom",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000152041.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "",
+    "episodes": "20",
+    "studio": "J.C.STAFF",
+    "agency": "Amazon Prime Video",
+    "official": "https://www.nhk-character.com/chara/marronnier/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-152041",
+   "acgSn": "152041",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152041",
+   "title": "七葉樹王國的七名騎士",
+   "titleJa": "マロニエ王国の七人の騎士",
+   "titleEn": "The Seven Knights of the Marronnier Kingdom",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000152041.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-03",
+   "studio": "J.C.STAFF",
+   "agency": "Amazon Prime Video",
+   "official": "https://www.nhk-character.com/chara/marronnier/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 5,
+   "anilistId": 212799,
+   "anilistUrl": "https://anilist.co/anime/212799",
+   "totalEpisodes": 20,
+   "nextAiring": {
+    "airingAt": 1797672300,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+   "anilistLinks": [
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/dp/B0HG6N5R36"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/dp/B0HG6N5R36",
+     "kind": "official"
+    },
+    {
+     "name": "Amazon Prime Video（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Amazon%20Prime%20Video%20%E4%B8%83%E8%91%89%E6%A8%B9%E7%8E%8B%E5%9C%8B%E7%9A%84%E4%B8%83%E5%90%8D%E9%A8%8E%E5%A3%AB",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-03"
+  },
+  {
+   "detail": {
+    "acgSn": "135738",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=135738",
+    "title": "魔法★探險家",
+    "titleJa": "マジカル★エクスプローラー",
+    "titleEn": "Magical Explorer",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000135738.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "WHITE FOX",
+    "agency": "回歸線娛樂",
+    "official": "https://majieku.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
+    "aniEpisodes": 12
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114208",
+   "id": "acg-135738",
+   "acgSn": "135738",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=135738",
+   "title": "魔法★探險家",
+   "titleJa": "マジカル★エクスプローラー",
+   "titleEn": "Magical Explorer",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000135738.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-03",
+   "studio": "WHITE FOX",
+   "agency": "回歸線娛樂",
+   "official": "https://majieku.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
+   "latestEpisode": "第12集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 43538,
+   "anilistId": 169581,
+   "anilistUrl": "https://anilist.co/anime/169581",
+   "totalEpisodes": 13,
+   "nextAiring": {
+    "airingAt": 1797692400,
+    "episode": 13
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169581-UlAviVH36Hxi.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384003/magical-explorer"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
+     "kind": "official"
+    },
+    {
+     "name": "回歸線娛樂（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E9%AD%94%E6%B3%95%E2%98%85%E6%8E%A2%E9%9A%AA%E5%AE%B6",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "148164",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148164",
+    "title": "用【循環利息】強制收回借出的魔力",
+    "titleJa": "貸した魔力は【リボ払い】で強制徴収",
+    "titleEn": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "SynergySP",
+    "agency": "木棉花",
+    "official": "https://revo-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114210",
+   "id": "acg-148164",
+   "acgSn": "148164",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148164",
+   "title": "用【循環利息】強制收回借出的魔力",
+   "titleJa": "貸した魔力は【リボ払い】で強制徴収",
+   "titleEn": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-03",
+   "studio": "SynergySP",
+   "agency": "木棉花",
+   "official": "https://revo-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 3.7,
+   "popularity": 49136,
+   "anilistId": 202250,
+   "anilistUrl": "https://anilist.co/anime/202250",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797697800,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385867/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432615"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432615",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E7%94%A8%E3%80%90%E5%BE%AA%E7%92%B0%E5%88%A9%E6%81%AF%E3%80%91%E5%BC%B7%E5%88%B6%E6%94%B6%E5%9B%9E%E5%80%9F%E5%87%BA%E7%9A%84%E9%AD%94%E5%8A%9B",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "150486",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150486",
+    "title": "至高之力",
+    "titleJa": "バーテックスフォース",
+    "titleEn": "VERTEX FORCE",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "SMDE",
+    "agency": "羚邦",
+    "official": "https://vertexforce.jp/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114207",
+   "id": "acg-150486",
+   "acgSn": "150486",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150486",
+   "title": "至高之力",
+   "titleJa": "バーテックスフォース",
+   "titleEn": "VERTEX FORCE",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-03",
+   "studio": "SMDE",
+   "agency": "羚邦",
+   "official": "https://vertexforce.jp/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.1,
+   "popularity": 12985,
+   "anilistId": 209562,
+   "anilistUrl": "https://anilist.co/anime/209562",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797690600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00365619/vertex-force"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%87%B3%E9%AB%98%E4%B9%8B%E5%8A%9B",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "143583",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143583",
+    "title": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
+    "titleJa": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "titleEn": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "studio A-CAT",
+    "agency": "羚邦",
+    "official": "https://saikyosoubi.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114212",
+   "id": "acg-143583",
+   "acgSn": "143583",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143583",
+   "title": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
+   "titleJa": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+   "titleEn": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-04",
+   "studio": "studio A-CAT",
+   "agency": "羚邦",
+   "official": "https://saikyosoubi.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 46057,
+   "anilistId": 186541,
+   "anilistUrl": "https://anilist.co/anime/186541",
+   "totalEpisodes": 13,
+   "nextAiring": {
+    "airingAt": 1797769800,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E4%B8%80%E8%A6%BA%E9%86%92%E4%BE%86%E5%B0%B1%E6%9C%89%E4%BA%86%E6%9C%80%E5%BC%B7%E8%A3%9D%E5%82%99%E8%B7%9F%E5%A4%AA%E7%A9%BA%E8%88%B9%20%E6%B1%BA%E5%AE%9A%E4%BB%A5%E8%87%AA%E5%AE%B6%E7%8D%A8%E6%A3%9F%E5%BB%BA%E7%AF%89%E7%82%BA%E7%9B%AE%E6%A8%99%E7%95%B6%E5%82%AD%E5%85%B5%E8%87%AA%E7%94%B1%E9%81%8E%E6%B4%BB",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "144500",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144500",
+    "title": "青春之箱 第二季",
+    "titleJa": "アオのハコ 第2期",
+    "titleEn": "Ao no Hako Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000144500.JPG",
+    "genre": "青春校園",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "ELECTRIC CIRCUS",
+    "agency": "Netflix",
+    "official": "https://aonohako-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-144500",
+   "acgSn": "144500",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144500",
+   "title": "青春之箱 第二季",
+   "titleJa": "アオのハコ 第2期",
+   "titleEn": "Ao no Hako Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000144500.JPG",
+   "genre": "青春校園",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "ELECTRIC CIRCUS",
+   "agency": "Netflix",
+   "official": "https://aonohako-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 27,
+   "anilistId": 189123,
+   "anilistUrl": "https://anilist.co/anime/189123",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797751800,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+   "anilistLinks": [
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81663323"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81663323",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "145035",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=145035",
+    "title": "青之蘆葦 第二季",
+    "titleJa": "アオアシ Season 2",
+    "titleEn": "Aoashi Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
+    "genre": "運動競技",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2025-10-05",
+    "episodes": "",
+    "studio": "TMS Entertainment",
+    "agency": "羚邦",
+    "official": "https://aoashi-pr.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114179",
+   "id": "acg-145035",
+   "acgSn": "145035",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=145035",
+   "title": "青之蘆葦 第二季",
+   "titleJa": "アオアシ Season 2",
+   "titleEn": "Aoashi Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
+   "genre": "運動競技",
+   "broadcast": "電視",
+   "premiereTW": "2025-10-05",
+   "premiereJP": "2026-10-04",
+   "studio": "TMS Entertainment",
+   "agency": "羚邦",
+   "official": "https://aoashi-pr.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 8226,
+   "anilistId": 191788,
+   "anilistUrl": "https://anilist.co/anime/191788",
+   "totalEpisodes": 24,
+   "nextAiring": {
+    "airingAt": 1797753600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/aoashi"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/1627dg47zxl"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%9D%92%E4%B9%8B%E8%98%86%E8%91%A6%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "147781",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147781",
+    "title": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+    "titleJa": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+    "titleEn": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "壽門堂",
+    "agency": "Crunchyroll",
+    "official": "https://yowaki-max-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114214",
+   "id": "acg-147781",
+   "acgSn": "147781",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147781",
+   "title": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+   "titleJa": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+   "titleEn": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-04",
+   "studio": "壽門堂",
+   "agency": "Crunchyroll",
+   "official": "https://yowaki-max-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.7,
+   "popularity": 19701,
+   "anilistId": 200455,
+   "anilistUrl": "https://anilist.co/anime/200455",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797777000,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00365562"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
+     "kind": "official"
+    },
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E6%A5%B5%E8%87%B4%E8%BB%9F%E5%BC%B1%E5%8D%83%E9%87%91%E5%B0%8F%E5%A7%90%EF%BC%8C%E4%B8%8D%E5%B0%8F%E5%BF%83%E7%AD%94%E6%87%89%E4%BA%86%E7%B2%BE%E6%98%8E%E6%9C%AA%E5%A9%9A%E5%A4%AB%E7%9A%84%E8%B3%AD%E5%B1%80",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "148138",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148138",
+    "title": "大叔喜歡可愛小玩意",
+    "titleJa": "おじさんはカワイイものがお好き。",
+    "titleEn": "Uncle’s Obsession with Cute Things",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+    "genre": "幽默搞笑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "LIDENFILMS",
+    "agency": "羚邦",
+    "official": "https://ojikawa.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114211",
+   "id": "acg-148138",
+   "acgSn": "148138",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148138",
+   "title": "大叔喜歡可愛小玩意",
+   "titleJa": "おじさんはカワイイものがお好き。",
+   "titleEn": "Uncle’s Obsession with Cute Things",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
+   "genre": "幽默搞笑",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-04",
+   "studio": "LIDENFILMS",
+   "agency": "羚邦",
+   "official": "https://ojikawa.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 12633,
+   "anilistId": 202079,
+   "anilistUrl": "https://anilist.co/anime/202079",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797771600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202079-nwBpDUms0Bab.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385445/uncles-obsession-with-cute-things"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%A4%A7%E5%8F%94%E5%96%9C%E6%AD%A1%E5%8F%AF%E6%84%9B%E5%B0%8F%E7%8E%A9%E6%84%8F",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "149911",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149911",
+    "title": "與暗黑召喚師秘密戀愛中",
+    "titleJa": "ダークサモナーとデキている",
+    "titleEn": "I'm dating a Dark Summoner",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/11/0000149911.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "AtoriE、Nyan Pollution-ω-",
+    "agency": "",
+    "official": "https://darksummoner.deregula.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-149911",
+   "acgSn": "149911",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149911",
+   "title": "與暗黑召喚師秘密戀愛中",
+   "titleJa": "ダークサモナーとデキている",
+   "titleEn": "I'm dating a Dark Summoner",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/11/0000149911.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "AtoriE、Nyan Pollution-ω-",
+   "agency": "",
+   "official": "https://darksummoner.deregula.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 15,
+   "anilistId": 208025,
+   "anilistUrl": "https://anilist.co/anime/208025",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797783600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
+   "anilistLinks": [
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39541"
+    }
+   ],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "150417",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150417",
+    "title": "戰車椅子 -TANK CHAIR-",
+    "titleJa": "TANK CHAIR-戦車椅子-",
+    "titleEn": "TANK CHAIR",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000150417.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2026-10-04",
+    "episodes": "12",
+    "studio": "Polygon Pictures",
+    "agency": "Amazon Prime Video",
+    "official": "https://www.tankchair-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-150417",
+   "acgSn": "150417",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150417",
+   "title": "戰車椅子 -TANK CHAIR-",
+   "titleJa": "TANK CHAIR-戦車椅子-",
+   "titleEn": "TANK CHAIR",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000150417.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-04",
+   "studio": "Polygon Pictures",
+   "agency": "Amazon Prime Video",
+   "official": "https://www.tankchair-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 5,
+   "anilistId": 209499,
+   "anilistUrl": "https://anilist.co/anime/209499",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797775200,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
+   "anilistLinks": [
+    {
+     "site": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0FYBTVJ1JB731K9U0XDE7U20F1"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0FYBTVJ1JB731K9U0XDE7U20F1",
+     "kind": "official"
+    },
+    {
+     "name": "Amazon Prime Video（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Amazon%20Prime%20Video%20%E6%88%B0%E8%BB%8A%E6%A4%85%E5%AD%90%20-TANK%20CHAIR-",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "150424",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150424",
+    "title": "來自遠方",
+    "titleJa": "彼方から",
+    "titleEn": "From Far Away",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2025-10-05",
+    "episodes": "",
+    "studio": "Studio DEEN",
+    "agency": "曼迪",
+    "official": "https://kanatakara-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114216",
+   "id": "acg-150424",
+   "acgSn": "150424",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150424",
+   "title": "來自遠方",
+   "titleJa": "彼方から",
+   "titleEn": "From Far Away",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2025-10-05",
+   "premiereJP": "2026-10-04",
+   "studio": "Studio DEEN",
+   "agency": "曼迪",
+   "official": "https://kanatakara-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4,
+   "popularity": 6227,
+   "anilistId": 209463,
+   "anilistUrl": "https://anilist.co/anime/209463",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797778800,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/vbssu42k2p"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E4%BE%86%E8%87%AA%E9%81%A0%E6%96%B9",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "151393",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151393",
+    "title": "女友的朋友",
+    "titleJa": "彼女の友達",
+    "titleEn": "My Girlfriend's Friend",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000151393.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Quad",
+    "agency": "",
+    "official": "https://kanojo-no-tomodachi.deregula.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-151393",
+   "acgSn": "151393",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151393",
+   "title": "女友的朋友",
+   "titleJa": "彼女の友達",
+   "titleEn": "My Girlfriend's Friend",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000151393.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "Quad",
+   "agency": "",
+   "official": "https://kanojo-no-tomodachi.deregula.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 13,
+   "anilistId": 211877,
+   "anilistUrl": "https://anilist.co/anime/211877",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797782700,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg",
+   "anilistLinks": [
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/anime_titles/537"
+    }
+   ],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "153578",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153578",
+    "title": "軟軟噗尼寵物小精靈 4",
+    "titleJa": "ぷにるんず ぷに4",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000153578.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "OLM Digital",
+    "agency": "",
+    "official": "https://www.tv-tokyo.co.jp/anime/punirunes/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-153578",
+   "acgSn": "153578",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153578",
+   "title": "軟軟噗尼寵物小精靈 4",
+   "titleJa": "ぷにるんず ぷに4",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000153578.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "OLM Digital",
+   "agency": "",
+   "official": "https://www.tv-tokyo.co.jp/anime/punirunes/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 216860,
+   "anilistUrl": "https://anilist.co/anime/216860",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797725760,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216860-ghfSopHbPVNa.png",
+   "anilistLinks": [],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "153870",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
+    "title": "小狸貓和小狐狸",
+    "titleJa": "タヌキとキツネ",
+    "titleEn": "Raccoon Dog & Fox",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "2026-10-04",
+    "episodes": "",
+    "studio": "Akatsuki Media Studio",
+    "agency": "ANIPLUS",
+    "official": "https://www.fwinc.co.jp/tanukitsu/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114219",
+   "id": "acg-153870",
+   "acgSn": "153870",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153870",
+   "title": "小狸貓和小狐狸",
+   "titleJa": "タヌキとキツネ",
+   "titleEn": "Raccoon Dog & Fox",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-04",
+   "premiereJP": "2026-10-04",
+   "studio": "Akatsuki Media Studio",
+   "agency": "ANIPLUS",
+   "official": "https://www.fwinc.co.jp/tanukitsu/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 6568,
+   "anilistId": 218011,
+   "anilistUrl": "https://anilist.co/anime/218011",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797717600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg",
+   "anilistLinks": [],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
+     "kind": "official"
+    },
+    {
+     "name": "ANIPLUS（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=ANIPLUS%20%E5%B0%8F%E7%8B%B8%E8%B2%93%E5%92%8C%E5%B0%8F%E7%8B%90%E7%8B%B8",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "154204",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154204",
+    "title": "不擅交際的未亡人雪女與詛咒戒指",
+    "titleJa": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000154204.JPG",
+    "genre": "靈異神怪",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "studio HōKIBOSHI",
+    "agency": "",
+    "official": "https://anime-yukionna.af-original.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-154204",
+   "acgSn": "154204",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154204",
+   "title": "不擅交際的未亡人雪女與詛咒戒指",
+   "titleJa": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000154204.JPG",
+   "genre": "靈異神怪",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "studio HōKIBOSHI",
+   "agency": "",
+   "official": "https://anime-yukionna.af-original.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 0,
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "154205",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154205",
+    "title": "滑鼠游標好像變得能操控現實，那我要點瘋狂點擊女孩子",
+    "titleJa": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/05/0000154205.JPG",
+    "genre": "青春校園",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "studio HōKIBOSHI",
+    "agency": "",
+    "official": "https://maukuri.af-original.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-154205",
+   "acgSn": "154205",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154205",
+   "title": "滑鼠游標好像變得能操控現實，那我要點瘋狂點擊女孩子",
+   "titleJa": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/05/0000154205.JPG",
+   "genre": "青春校園",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "studio HōKIBOSHI",
+   "agency": "",
+   "official": "https://maukuri.af-original.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 0,
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "154206",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154206",
+    "title": "悠哉悠哉圖鑑",
+    "titleJa": "ゆるゆる図鑑",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000154206.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Imagica Infos / Imageworks Studio",
+    "agency": "",
+    "official": "https://animationid.com/yuruyuruzukan/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-154206",
+   "acgSn": "154206",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154206",
+   "title": "悠哉悠哉圖鑑",
+   "titleJa": "ゆるゆる図鑑",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000154206.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "Imagica Infos / Imageworks Studio",
+   "agency": "",
+   "official": "https://animationid.com/yuruyuruzukan/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 213298,
+   "anilistUrl": "https://anilist.co/anime/213298",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797717600,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213298-ymB1Sw0yDZ0Y.jpg",
+   "anilistLinks": [],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "154207",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154207",
+    "title": "Pop Pap Polters",
+    "titleJa": "ポップパップポルターズ",
+    "titleEn": "Pop Pap Polters",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000154207.JPG",
+    "genre": "靈異神怪",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-04",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "MOZU STUDIOS",
+    "agency": "",
+    "official": "https://ppp-anime.jp/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-154207",
+   "acgSn": "154207",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154207",
+   "title": "Pop Pap Polters",
+   "titleJa": "ポップパップポルターズ",
+   "titleEn": "Pop Pap Polters",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000154207.JPG",
+   "genre": "靈異神怪",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-04",
+   "studio": "MOZU STUDIOS",
+   "agency": "",
+   "official": "https://ppp-anime.jp/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 0,
+   "anilistId": 217787,
+   "anilistUrl": "https://anilist.co/anime/217787",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797728400,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
+   "anilistLinks": [],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-04"
+  },
+  {
+   "detail": {
+    "acgSn": "144986",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144986",
+    "title": "學生會也有洞！",
+    "titleJa": "生徒会にも穴はある！",
+    "titleEn": "Even the Student Council Has Its Holes!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+    "genre": "青春校園",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-03",
+    "premiereTW": "2026-10-05",
+    "episodes": "",
+    "studio": "Passione",
+    "agency": "曼迪",
+    "official": "https://nama-anaru.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114209",
+   "id": "acg-144986",
+   "acgSn": "144986",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144986",
+   "title": "學生會也有洞！",
+   "titleJa": "生徒会にも穴はある！",
+   "titleEn": "Even the Student Council Has Its Holes!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
+   "genre": "青春校園",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-05",
+   "premiereJP": "2026-10-03",
+   "studio": "Passione",
+   "agency": "曼迪",
+   "official": "https://nama-anaru.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 5,
+   "popularity": 108567,
+   "anilistId": 191656,
+   "anilistUrl": "https://anilist.co/anime/191656",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797694200,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+   "anilistLinks": [
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/anime_titles/542"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433041"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/28ki6pjn6a1"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2433041",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E5%AD%B8%E7%94%9F%E6%9C%83%E4%B9%9F%E6%9C%89%E6%B4%9E%EF%BC%81",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-05"
+  },
+  {
+   "detail": {
+    "acgSn": "148848",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148848",
+    "title": "PSYREN ～決戰遊戲～",
+    "titleJa": "PSYREN -サイレン-",
+    "titleEn": "PSYREN",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000148848.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-05",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Satelight",
+    "agency": "REMOW",
+    "official": "https://psyren-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-148848",
+   "acgSn": "148848",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148848",
+   "title": "PSYREN ～決戰遊戲～",
+   "titleJa": "PSYREN -サイレン-",
+   "titleEn": "PSYREN",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000148848.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-05",
+   "studio": "Satelight",
+   "agency": "REMOW",
+   "official": "https://psyren-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 9,
+   "anilistId": 204011,
+   "anilistUrl": "https://anilist.co/anime/204011",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797861600,
+    "episode": 9
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
+    }
+   ],
+   "sites": [
+    {
+     "name": "REMOW（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=REMOW%20PSYREN%20%EF%BD%9E%E6%B1%BA%E6%88%B0%E9%81%8A%E6%88%B2%EF%BD%9E",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-05"
+  },
+  {
+   "detail": {
+    "acgSn": "150292",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150292",
+    "title": "轉生哥布林有問題嗎？",
+    "titleJa": "転生ゴブリンだけど質問ある？",
+    "titleEn": "So What's Wrong with Getting Reborn as a Goblin?",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-05",
+    "premiereTW": "2026-10-05",
+    "episodes": "",
+    "studio": "BAKKKA",
+    "agency": "羚邦",
+    "official": "https://tengobu-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114181",
+   "id": "acg-150292",
+   "acgSn": "150292",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150292",
+   "title": "轉生哥布林有問題嗎？",
+   "titleJa": "転生ゴブリンだけど質問ある？",
+   "titleEn": "So What's Wrong with Getting Reborn as a Goblin?",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-05",
+   "premiereJP": "2026-10-05",
+   "studio": "BAKKKA",
+   "agency": "羚邦",
+   "official": "https://tengobu-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.3,
+   "popularity": 34055,
+   "anilistId": 209219,
+   "anilistUrl": "https://anilist.co/anime/209219",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797858000,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433441"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/ffeb3x9fd5"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2433441",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%BD%89%E7%94%9F%E5%93%A5%E5%B8%83%E6%9E%97%E6%9C%89%E5%95%8F%E9%A1%8C%E5%97%8E%EF%BC%9F",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-05"
+  },
+  {
+   "detail": {
+    "acgSn": "150359",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150359",
+    "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
+    "titleJa": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "titleEn": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-05",
+    "premiereTW": "2026-10-05",
+    "episodes": "",
+    "studio": "diomedéa",
+    "agency": "Crunchyroll",
+    "official": "https://horemajo-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114180",
+   "id": "acg-150359",
+   "acgSn": "150359",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150359",
+   "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
+   "titleJa": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+   "titleEn": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-05",
+   "premiereJP": "2026-10-05",
+   "studio": "diomedéa",
+   "agency": "Crunchyroll",
+   "official": "https://horemajo-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 43321,
+   "anilistId": 207191,
+   "anilistUrl": "https://anilist.co/anime/207191",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797856200,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
+     "kind": "official"
+    },
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E4%BD%A0%E5%A5%BD%EF%BC%8C%E8%BA%AB%E7%82%BA%E9%AD%94%E5%A5%B3%E7%9A%84%E6%88%91%EF%BC%8C%E8%A2%AB%E5%BF%83%E4%B8%8A%E4%BA%BA%E5%A7%94%E8%A8%97%E8%A3%BD%E4%BD%9C%E8%BF%B7%E6%83%85%E8%97%A5",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-05"
+  },
+  {
+   "detail": {
+    "acgSn": "142896",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142896",
+    "title": "魔法少女育成計畫 restart",
+    "titleJa": "魔法少女育成計画 restart",
+    "titleEn": "Magical Girl Raising Project: Restart",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-05",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "SynergySP",
+    "agency": "羚邦",
+    "official": "https://mahoiku.com/anime/restart",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114218",
+   "id": "acg-142896",
+   "acgSn": "142896",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142896",
+   "title": "魔法少女育成計畫 restart",
+   "titleJa": "魔法少女育成計画 restart",
+   "titleEn": "Magical Girl Raising Project: Restart",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-05",
+   "studio": "SynergySP",
+   "agency": "羚邦",
+   "official": "https://mahoiku.com/anime/restart",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.7,
+   "popularity": 16933,
+   "anilistId": 160803,
+   "anilistUrl": "https://anilist.co/anime/160803",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797872400,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@mahoiku2official"
+    },
+    {
+     "site": "OceanVeil",
+     "url": "https://oceanveil.net/anime_titles/544"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTPDFXU5mBC8"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@mahoiku2official",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E8%82%B2%E6%88%90%E8%A8%88%E7%95%AB%20restart",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "147753",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147753",
+    "title": "超巡！超條前輩",
+    "titleJa": "超巡！超条先輩",
+    "titleEn": "Super Psychic Policeman Chojo",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
+    "genre": "幽默搞笑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-06",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "ARVO ANIMATION",
+    "agency": "羚邦",
+    "official": "https://chojun-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114182",
+   "id": "acg-147753",
+   "acgSn": "147753",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147753",
+   "title": "超巡！超條前輩",
+   "titleJa": "超巡！超条先輩",
+   "titleEn": "Super Psychic Policeman Chojo",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
+   "genre": "幽默搞笑",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-06",
+   "studio": "ARVO ANIMATION",
+   "agency": "羚邦",
+   "official": "https://chojun-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53179",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 15107,
+   "anilistId": 200294,
+   "anilistUrl": "https://anilist.co/anime/200294",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797343200,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384013/super-psychic-policeman-chojo"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53179",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%B6%85%E5%B7%A1%EF%BC%81%E8%B6%85%E6%A2%9D%E5%89%8D%E8%BC%A9",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "149516",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149516",
+    "title": "亂世千金倪亞‧利斯頓轉生為嬌弱千金的弒神武人華麗無雙錄",
+    "titleJa": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+    "titleEn": "Nia Liston: The Merciless Maiden",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000149516.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-06",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "KONAMI animation",
+    "agency": "曼迪",
+    "official": "https://kyoranreijo-pr.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114186",
+   "id": "acg-149516",
+   "acgSn": "149516",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149516",
+   "title": "亂世千金倪亞‧利斯頓轉生為嬌弱千金的弒神武人華麗無雙錄",
+   "titleJa": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+   "titleEn": "Nia Liston: The Merciless Maiden",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000149516.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-06",
+   "studio": "KONAMI animation",
+   "agency": "曼迪",
+   "official": "https://kyoranreijo-pr.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53185",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 67539,
+   "anilistId": 206949,
+   "anilistUrl": "https://anilist.co/anime/206949",
+   "totalEpisodes": 25,
+   "nextAiring": {
+    "airingAt": 1797337500,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+   "anilistLinks": [
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39540"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433665"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/tvod2397yt"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53185",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2433665",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E4%BA%82%E4%B8%96%E5%8D%83%E9%87%91%E5%80%AA%E4%BA%9E%E2%80%A7%E5%88%A9%E6%96%AF%E9%A0%93%E8%BD%89%E7%94%9F%E7%82%BA%E5%AC%8C%E5%BC%B1%E5%8D%83%E9%87%91%E7%9A%84%E5%BC%92%E7%A5%9E%E6%AD%A6%E4%BA%BA%E8%8F%AF%E9%BA%97%E7%84%A1%E9%9B%99%E9%8C%84",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "149687",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149687",
+    "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+    "titleJa": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+    "titleEn": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-06",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "P.A.WORKS",
+    "agency": "羚邦",
+    "official": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114184",
+   "id": "acg-149687",
+   "acgSn": "149687",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149687",
+   "title": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+   "titleJa": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+   "titleEn": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-06",
+   "studio": "P.A.WORKS",
+   "agency": "羚邦",
+   "official": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52921",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 86059,
+   "anilistId": 207329,
+   "anilistUrl": "https://anilist.co/anime/207329",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797346800,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384016/"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432178"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52921",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432178",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%A2%AB%E6%94%BE%E9%80%90%E7%9A%84%E4%BD%9C%E5%BC%8A%E8%B3%A6%E4%BA%88%E9%AD%94%E8%A1%93%E5%B8%AB%E4%BA%AB%E5%8F%97%E9%9A%A8%E5%BF%83%E6%89%80%E6%AC%B2%E7%9A%84%E7%AC%AC%E4%BA%8C%E4%BA%BA%E7%94%9F%E3%80%82",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "150438",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150438",
+    "title": "冷淡的佐藤同學只對我撒嬌",
+    "titleJa": "塩対応の佐藤さんが俺にだけ甘い",
+    "titleEn": "The Cold Sato-san is Only Sweet to Me",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-06",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "手塚製作公司",
+    "agency": "ANIPLUS",
+    "official": "https://shioama-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114187",
+   "id": "acg-150438",
+   "acgSn": "150438",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150438",
+   "title": "冷淡的佐藤同學只對我撒嬌",
+   "titleJa": "塩対応の佐藤さんが俺にだけ甘い",
+   "titleEn": "The Cold Sato-san is Only Sweet to Me",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-06",
+   "studio": "手塚製作公司",
+   "agency": "ANIPLUS",
+   "official": "https://shioama-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53182",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.6,
+   "popularity": 34155,
+   "anilistId": 209502,
+   "anilistUrl": "https://anilist.co/anime/209502",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797339600,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384014/the-cold-sato-san-is-only-sweet-to-me"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2433556"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53182",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2433556",
+     "kind": "official"
+    },
+    {
+     "name": "ANIPLUS（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=ANIPLUS%20%E5%86%B7%E6%B7%A1%E7%9A%84%E4%BD%90%E8%97%A4%E5%90%8C%E5%AD%B8%E5%8F%AA%E5%B0%8D%E6%88%91%E6%92%92%E5%AC%8C",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "153887",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153887",
+    "title": "Battle Spirits [Re] 絕界之空",
+    "titleJa": "Battle Spirits [Re] 絶界の空",
+    "titleEn": "Battle Spirits [Re] ZEKKAI NO KU",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
+    "genre": "其他",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-06",
+    "premiereTW": "2026-10-06",
+    "episodes": "",
+    "studio": "BN Pictures",
+    "agency": "羚邦",
+    "official": "https://www.bn-pictures.co.jp/battlespirits/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
+    "aniEpisodes": 9
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114183",
+   "id": "acg-153887",
+   "acgSn": "153887",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153887",
+   "title": "Battle Spirits [Re] 絕界之空",
+   "titleJa": "Battle Spirits [Re] 絶界の空",
+   "titleEn": "Battle Spirits [Re] ZEKKAI NO KU",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
+   "genre": "其他",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-06",
+   "premiereJP": "2026-10-06",
+   "studio": "BN Pictures",
+   "agency": "羚邦",
+   "official": "https://www.bn-pictures.co.jp/battlespirits/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52925",
+   "latestEpisode": "第9集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 3.5,
+   "popularity": 5349,
+   "anilistId": 187990,
+   "anilistUrl": "https://anilist.co/anime/187990",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797343200,
+    "episode": 10
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385703/battle-spirits-re-zekkai-no-ku"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52925",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20Battle%20Spirits%20%5BRe%5D%20%E7%B5%95%E7%95%8C%E4%B9%8B%E7%A9%BA",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-06"
+  },
+  {
+   "detail": {
+    "acgSn": "125975",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125975",
+    "title": "偵探已經，死了。Season 2",
+    "titleJa": "探偵はもう、死んでいる。 Season 2",
+    "titleEn": "The Detective Is Already Dead Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-07",
+    "episodes": "",
+    "studio": "ENGI",
+    "agency": "木棉花",
+    "official": "https://tanmoshi-anime.jp/Season2/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114189",
+   "id": "acg-125975",
+   "acgSn": "125975",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125975",
+   "title": "偵探已經，死了。Season 2",
+   "titleJa": "探偵はもう、死んでいる。 Season 2",
+   "titleEn": "The Detective Is Already Dead Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-07",
+   "premiereJP": "2026-10-07",
+   "studio": "ENGI",
+   "agency": "木棉花",
+   "official": "https://tanmoshi-anime.jp/Season2/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.7,
+   "popularity": 28726,
+   "anilistId": 152677,
+   "anilistUrl": "https://anilist.co/anime/152677",
+   "totalEpisodes": 13,
+   "nextAiring": {
+    "airingAt": 1797424200,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%81%B5%E6%8E%A2%E5%B7%B2%E7%B6%93%EF%BC%8C%E6%AD%BB%E4%BA%86%E3%80%82Season%202",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "138501",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
+    "title": "佐佐木與文鳥小嗶 Season 2",
+    "titleJa": "佐々木とピーちゃん シーズン 2",
+    "titleEn": "Sasaki and Peeps Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-07",
+    "episodes": "",
+    "studio": "SILVER LINK.",
+    "agency": "木棉花",
+    "official": "https://sasapi-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114194",
+   "id": "acg-138501",
+   "acgSn": "138501",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
+   "title": "佐佐木與文鳥小嗶 Season 2",
+   "titleJa": "佐々木とピーちゃん シーズン 2",
+   "titleEn": "Sasaki and Peeps Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-07",
+   "premiereJP": "2026-10-07",
+   "studio": "SILVER LINK.",
+   "agency": "木棉花",
+   "official": "https://sasapi-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 34546,
+   "anilistId": 176314,
+   "anilistUrl": "https://anilist.co/anime/176314",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797426000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2412591"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2412591",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E4%BD%90%E4%BD%90%E6%9C%A8%E8%88%87%E6%96%87%E9%B3%A5%E5%B0%8F%E5%97%B6%20Season%202",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "140275",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
+    "title": "魔法騎士雷阿斯",
+    "titleJa": "魔法騎士レイアース",
+    "titleEn": "Magic Knight Rayearth",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-07",
+    "episodes": "",
+    "studio": "E&H production",
+    "agency": "羚邦",
+    "official": "https://rayearth-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114191",
+   "id": "acg-140275",
+   "acgSn": "140275",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
+   "title": "魔法騎士雷阿斯",
+   "titleJa": "魔法騎士レイアース",
+   "titleEn": "Magic Knight Rayearth",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-07",
+   "premiereJP": "2026-10-07",
+   "studio": "E&H production",
+   "agency": "羚邦",
+   "official": "https://rayearth-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 14235,
+   "anilistId": 435,
+   "anilistUrl": "https://anilist.co/anime/435",
+   "totalEpisodes": 20,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx435-WO3USrR2jB5u.png",
+   "anilistLinks": [
+    {
+     "site": "Amazon Prime Video",
+     "url": "https://www.amazon.com/dp/B08MPW6Q2Y/"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/magic-knight-rayearth"
+    },
+    {
+     "site": "Crackle",
+     "url": "https://www.crackle.com/details/6b813297-6c09-4699-a4bb-e1a3bc250b5b/magic-knight-rayearth-(english-dub)"
+    },
+    {
+     "site": "Tubi TV",
+     "url": "https://tubitv.com/series/300009547/magic-knight-rayearth"
+    },
+    {
+     "site": "RetroCrush",
+     "url": "https://www.retrocrush.tv/details/1000000025640/Magic-Knight-Rayearth-(English-Dubbed)"
+    },
+    {
+     "site": "RetroCrush",
+     "url": "https://www.retrocrush.tv/details/1000000025741/Magic-Knight-Rayearth-(Original-Japanese)"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLhLIuhReJ4ccJf7m1w3ClOWylJ0rUugcK"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
+     "kind": "official"
+    },
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/dp/B08MPW6Q2Y/",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLhLIuhReJ4ccJf7m1w3ClOWylJ0rUugcK",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E9%A8%8E%E5%A3%AB%E9%9B%B7%E9%98%BF%E6%96%AF",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "151278",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151278",
+    "title": "世界最強的魔女，就此開始",
+    "titleJa": "世界最強の魔女、始めました",
+    "titleEn": "The World's Strongest Witch",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-07",
+    "episodes": "",
+    "studio": "Bridge、AISLE",
+    "agency": "木棉花",
+    "official": "https://sekamajo-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114190",
+   "id": "acg-151278",
+   "acgSn": "151278",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151278",
+   "title": "世界最強的魔女，就此開始",
+   "titleJa": "世界最強の魔女、始めました",
+   "titleEn": "The World's Strongest Witch",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-07",
+   "premiereJP": "2026-10-07",
+   "studio": "Bridge、AISLE",
+   "agency": "木棉花",
+   "official": "https://sekamajo-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 49186,
+   "anilistId": 211778,
+   "anilistUrl": "https://anilist.co/anime/211778",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797426000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432827"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432827",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%B7%E7%9A%84%E9%AD%94%E5%A5%B3%EF%BC%8C%E5%B0%B1%E6%AD%A4%E9%96%8B%E5%A7%8B",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "147362",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147362",
+    "title": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
+    "titleJa": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
+    "genre": "運動競技",
+    "broadcast": "電視",
+    "premiereJP": "2026-09-30",
+    "premiereTW": "2026-10-08",
+    "episodes": "",
+    "studio": "M.S.C",
+    "agency": "曼迪",
+    "official": "http://tenipuri.jp/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
+    "aniEpisodes": 11
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114220",
+   "id": "acg-147362",
+   "acgSn": "147362",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147362",
+   "title": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
+   "titleJa": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
+   "genre": "運動競技",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-08",
+   "premiereJP": "2026-09-30",
+   "studio": "M.S.C",
+   "agency": "曼迪",
+   "official": "http://tenipuri.jp/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
+   "latestEpisode": "第11集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.2,
+   "popularity": 6627,
+   "anilistId": 199068,
+   "anilistUrl": "https://anilist.co/anime/199068",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797433200,
+    "episode": 12
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/G65VP3106/the-prince-of-tennis-ii"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ",
+     "kind": "official"
+    },
+    {
+     "name": "曼迪傳播 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E6%96%B0%E7%B6%B2%E7%90%83%E7%8E%8B%E5%AD%90%20U-17%20WORLD%20CUP%20%E4%B8%96%E7%95%8C%E7%9B%83%E6%B1%BA%E8%B3%BD%E6%88%90%E5%93%A1%E6%B1%BA%E5%AE%9A%E6%88%B0",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-08"
+  },
+  {
+   "detail": {
+    "acgSn": "137069",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137069",
+    "title": "重生者的魔法一定要特別 第二季",
+    "titleJa": "帰還者の魔法は特別です 第2期",
+    "titleEn": "A Returner's Magic Should Be Special Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-08",
+    "episodes": "",
+    "studio": "ARVO ANIMATION",
+    "agency": "木棉花",
+    "official": "https://returners-magic.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114193",
+   "id": "acg-137069",
+   "acgSn": "137069",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137069",
+   "title": "重生者的魔法一定要特別 第二季",
+   "titleJa": "帰還者の魔法は特別です 第2期",
+   "titleEn": "A Returner's Magic Should Be Special Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-08",
+   "premiereJP": "2026-10-07",
+   "studio": "ARVO ANIMATION",
+   "agency": "木棉花",
+   "official": "https://returners-magic.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
+   "latestEpisode": "第22集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.6,
+   "popularity": 31980,
+   "anilistId": 172192,
+   "anilistUrl": "https://anilist.co/anime/172192",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797435900,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432495"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432495",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%87%8D%E7%94%9F%E8%80%85%E7%9A%84%E9%AD%94%E6%B3%95%E4%B8%80%E5%AE%9A%E8%A6%81%E7%89%B9%E5%88%A5%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-08"
+  },
+  {
+   "detail": {
+    "acgSn": "152136",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152136",
+    "title": "獸王武神丹帝拜恩",
+    "titleJa": "獣王武神ダンデヴァイン",
+    "titleEn": "DANDIVINE",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-07",
+    "premiereTW": "2026-10-08",
+    "episodes": "",
+    "studio": "LIDENFILMS、KAYAC ANIMATION",
+    "agency": "木棉花",
+    "official": "https://gattaishin.com/dandivine/zh/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114192",
+   "id": "acg-152136",
+   "acgSn": "152136",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152136",
+   "title": "獸王武神丹帝拜恩",
+   "titleJa": "獣王武神ダンデヴァイン",
+   "titleEn": "DANDIVINE",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-08",
+   "premiereJP": "2026-10-07",
+   "studio": "LIDENFILMS、KAYAC ANIMATION",
+   "agency": "木棉花",
+   "official": "https://gattaishin.com/dandivine/zh/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 3,
+   "popularity": 6897,
+   "anilistId": 213068,
+   "anilistUrl": "https://anilist.co/anime/213068",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797435000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00385792/dandivine"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E7%8D%B8%E7%8E%8B%E6%AD%A6%E7%A5%9E%E4%B8%B9%E5%B8%9D%E6%8B%9C%E6%81%A9",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-08"
+  },
+  {
+   "detail": {
+    "acgSn": "148486",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148486",
+    "title": "鐵旅！meet with 鐵道少女",
+    "titleJa": "てつりょー！meet with 鉄道むすめ",
+    "titleEn": "TETSURYO! meet with Tetsudou Musume",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-08",
+    "premiereTW": "2026-10-09",
+    "episodes": "",
+    "studio": "東魚工作室",
+    "agency": "羚邦",
+    "official": "https://tetsuryo-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114227",
+   "id": "acg-148486",
+   "acgSn": "148486",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148486",
+   "title": "鐵旅！meet with 鐵道少女",
+   "titleJa": "てつりょー！meet with 鉄道むすめ",
+   "titleEn": "TETSURYO! meet with Tetsudou Musume",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-09",
+   "premiereJP": "2026-10-08",
+   "studio": "東魚工作室",
+   "agency": "羚邦",
+   "official": "https://tetsuryo-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 13202,
+   "anilistId": 199594,
+   "anilistUrl": "https://anilist.co/anime/199594",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797519600,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
+   "anilistLinks": [
+    {
+     "site": "HIDIVE",
+     "url": "https://www.hidive.com/season/39542"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%90%B5%E6%97%85%EF%BC%81meet%20with%20%E9%90%B5%E9%81%93%E5%B0%91%E5%A5%B3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-09"
+  },
+  {
+   "detail": {
+    "acgSn": "151823",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151823",
+    "title": "冰劍的魔術師將要統一世界 2",
+    "titleJa": "冰剣の魔術師が世界を統べるⅡ",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-08",
+    "premiereTW": "2026-10-09",
+    "episodes": "",
+    "studio": "ZERO-G",
+    "agency": "羚邦",
+    "official": "https://hyouken-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114197",
+   "id": "acg-151823",
+   "acgSn": "151823",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151823",
+   "title": "冰劍的魔術師將要統一世界 2",
+   "titleJa": "冰剣の魔術師が世界を統べるⅡ",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-09",
+   "premiereJP": "2026-10-08",
+   "studio": "ZERO-G",
+   "agency": "羚邦",
+   "official": "https://hyouken-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.2,
+   "popularity": 25205,
+   "anilistId": 212503,
+   "anilistUrl": "https://anilist.co/anime/212503",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797524880,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432333"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432333",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%86%B0%E5%8A%8D%E7%9A%84%E9%AD%94%E8%A1%93%E5%B8%AB%E5%B0%87%E8%A6%81%E7%B5%B1%E4%B8%80%E4%B8%96%E7%95%8C%202",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-09"
+  },
+  {
+   "detail": {
+    "acgSn": "143816",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143816",
+    "title": "暗部共生少女",
+    "titleJa": "とある暗部の少女共棲",
+    "titleEn": "A Certain Item of Dark Side",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000143816.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-09",
+    "premiereTW": "2026-10-09",
+    "episodes": "",
+    "studio": "J.C.STAFF",
+    "agency": "木棉花",
+    "official": "https://toaru-project.com/item/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
+    "aniEpisodes": 9
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114202",
+   "id": "acg-143816",
+   "acgSn": "143816",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143816",
+   "title": "暗部共生少女",
+   "titleJa": "とある暗部の少女共棲",
+   "titleEn": "A Certain Item of Dark Side",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000143816.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-09",
+   "premiereJP": "2026-10-09",
+   "studio": "J.C.STAFF",
+   "agency": "木棉花",
+   "official": "https://toaru-project.com/item/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
+   "latestEpisode": "第9集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.9,
+   "popularity": 38727,
+   "anilistId": 186742,
+   "anilistUrl": "https://anilist.co/anime/186742",
+   "totalEpisodes": 11,
+   "nextAiring": {
+    "airingAt": 1797600600,
+    "episode": 10
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E6%9A%97%E9%83%A8%E5%85%B1%E7%94%9F%E5%B0%91%E5%A5%B3",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-09"
+  },
+  {
+   "detail": {
+    "acgSn": "149241",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149241",
+    "title": "螢火蟲的出嫁",
+    "titleJa": "ホタルの嫁入り",
+    "titleEn": "Firefly Wedding",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000149241.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-09",
+    "premiereTW": "2026-10-10",
+    "episodes": "",
+    "studio": "david production",
+    "agency": "木棉花",
+    "official": "https://hotaru-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114200",
+   "id": "acg-149241",
+   "acgSn": "149241",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149241",
+   "title": "螢火蟲的出嫁",
+   "titleJa": "ホタルの嫁入り",
+   "titleEn": "Firefly Wedding",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000149241.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-10",
+   "premiereJP": "2026-10-09",
+   "studio": "david production",
+   "agency": "木棉花",
+   "official": "https://hotaru-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.8,
+   "popularity": 46909,
+   "anilistId": 205909,
+   "anilistUrl": "https://anilist.co/anime/205909",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797604200,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383999"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E8%9E%A2%E7%81%AB%E8%9F%B2%E7%9A%84%E5%87%BA%E5%AB%81",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-10"
+  },
+  {
+   "detail": {
+    "acgSn": "146157",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
+    "title": "朱色假面",
+    "titleJa": "朱色の仮面",
+    "titleEn": "THE VERMILION MASK",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-10",
+    "premiereTW": "2026-10-10",
+    "episodes": "",
+    "studio": "100studio",
+    "agency": "羚邦",
+    "official": "https://the-vermilion-mask.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114203",
+   "id": "acg-146157",
+   "acgSn": "146157",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
+   "title": "朱色假面",
+   "titleJa": "朱色の仮面",
+   "titleEn": "THE VERMILION MASK",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-10",
+   "premiereJP": "2026-10-10",
+   "studio": "100studio",
+   "agency": "羚邦",
+   "official": "https://the-vermilion-mask.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.3,
+   "popularity": 12394,
+   "anilistId": 195571,
+   "anilistUrl": "https://anilist.co/anime/195571",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797669000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384015"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%9C%B1%E8%89%B2%E5%81%87%E9%9D%A2",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-10"
+  },
+  {
+   "detail": {
+    "acgSn": "148578",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148578",
+    "title": "恐怖收集者",
+    "titleJa": "恐怖コレクター",
+    "titleEn": "Horror Collector",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
+    "genre": "靈異神怪",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-10",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Studio Palette",
+    "agency": "Crunchyroll",
+    "official": "https://www.nhk-character.com/chara/kyoufucollector/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-148578",
+   "acgSn": "148578",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148578",
+   "title": "恐怖收集者",
+   "titleJa": "恐怖コレクター",
+   "titleEn": "Horror Collector",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
+   "genre": "靈異神怪",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-10",
+   "studio": "Studio Palette",
+   "agency": "Crunchyroll",
+   "official": "https://www.nhk-character.com/chara/kyoufucollector/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 7,
+   "anilistId": 203473,
+   "anilistUrl": "https://anilist.co/anime/203473",
+   "totalEpisodes": 12,
+   "nextAiring": {
+    "airingAt": 1797691500,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383993"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E6%81%90%E6%80%96%E6%94%B6%E9%9B%86%E8%80%85",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-10"
+  },
+  {
+   "detail": {
+    "acgSn": "149262",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149262",
+    "title": "和沒有信徒的女神大人一起攻略異世界",
+    "titleJa": "信者ゼロの女神サマと始める異世界攻略",
+    "titleEn": "Full Clearing Another World under a Goddess with Zero Belivers",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-11",
+    "premiereTW": "2026-10-11",
+    "episodes": "",
+    "studio": "HORNETS",
+    "agency": "ANIPLUS",
+    "official": "https://zero-believers-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114217",
+   "id": "acg-149262",
+   "acgSn": "149262",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149262",
+   "title": "和沒有信徒的女神大人一起攻略異世界",
+   "titleJa": "信者ゼロの女神サマと始める異世界攻略",
+   "titleEn": "Full Clearing Another World under a Goddess with Zero Belivers",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-11",
+   "premiereJP": "2026-10-11",
+   "studio": "HORNETS",
+   "agency": "ANIPLUS",
+   "official": "https://zero-believers-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 4.7,
+   "popularity": 40865,
+   "anilistId": 205896,
+   "anilistUrl": "https://anilist.co/anime/205896",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797777000,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
+     "kind": "official"
+    },
+    {
+     "name": "ANIPLUS（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=ANIPLUS%20%E5%92%8C%E6%B2%92%E6%9C%89%E4%BF%A1%E5%BE%92%E7%9A%84%E5%A5%B3%E7%A5%9E%E5%A4%A7%E4%BA%BA%E4%B8%80%E8%B5%B7%E6%94%BB%E7%95%A5%E7%95%B0%E4%B8%96%E7%95%8C",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-11"
+  },
+  {
+   "detail": {
+    "acgSn": "149492",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149492",
+    "title": "七龍珠超：比魯斯",
+    "titleJa": "ドラゴンボール超 ビルス",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-11",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "",
+    "agency": "Netflix",
+    "official": "https://dragonball-super.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-149492",
+   "acgSn": "149492",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149492",
+   "title": "七龍珠超：比魯斯",
+   "titleJa": "ドラゴンボール超 ビルス",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-11",
+   "studio": "Toei Animation",
+   "agency": "Netflix",
+   "official": "https://dragonball-super.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 15,
+   "anilistId": 206814,
+   "anilistUrl": "https://anilist.co/anime/206814",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797776100,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+   "anilistLinks": [
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/83189604"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/83189604",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-11"
+  },
+  {
+   "detail": {
+    "acgSn": "153051",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153051",
+    "title": "彈珠汽水瓶裡的千歲同學 第二季",
+    "titleJa": "千歳くんはラムネ瓶のなか 第2クール",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000153051.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-13",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "feel.",
+    "agency": "",
+    "official": "https://chiramune.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-153051",
+   "acgSn": "153051",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153051",
+   "title": "彈珠汽水瓶裡的千歲同學 第二季",
+   "titleJa": "千歳くんはラムネ瓶のなか 第2クール",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000153051.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-13",
+   "studio": "feel.",
+   "agency": "",
+   "official": "https://chiramune.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 14,
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-10-13"
+  },
+  {
+   "detail": {
+    "acgSn": "148362",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148362",
+    "title": "闇機 DARK MACHINE",
+    "titleJa": "",
+    "titleEn": "DARK MACHINE THE ANIMATION",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000148362.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-14",
+    "premiereTW": "2026-10-14",
+    "episodes": "",
+    "studio": "Production +h.",
+    "agency": "羚邦",
+    "official": "https://www.fujitv.co.jp/darkmachine_anime/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
+    "aniEpisodes": 9
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "114188",
+   "id": "acg-148362",
+   "acgSn": "148362",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148362",
+   "title": "闇機 DARK MACHINE",
+   "titleJa": "",
+   "titleEn": "DARK MACHINE THE ANIMATION",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000148362.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-14",
+   "premiereJP": "2026-10-14",
+   "studio": "Production +h.",
+   "agency": "羚邦",
+   "official": "https://www.fujitv.co.jp/darkmachine_anime/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52981",
+   "latestEpisode": "第9集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": 3.5,
+   "popularity": 6147,
+   "anilistId": 179876,
+   "anilistUrl": "https://anilist.co/anime/179876",
+   "totalEpisodes": 11,
+   "nextAiring": {
+    "airingAt": 1797353100,
+    "episode": 10
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/@DarkMachineGame"
+    },
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00383997/dark-machine-the-animation"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52981",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/@DarkMachineGame",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%97%87%E6%A9%9F%20DARK%20MACHINE",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-14"
+  },
+  {
+   "detail": {
+    "acgSn": "155759",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155759",
+    "title": "歡迎光臨遊之家！ from YU-HACHi",
+    "titleJa": "ゆうさんち！from 遊ハち",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000155759.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-05",
+    "premiereTW": "2026-10-16",
+    "episodes": "",
+    "studio": "Fanworks",
+    "agency": "羚邦",
+    "official": "",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53246",
+    "aniEpisodes": 9
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-155759",
+   "acgSn": "155759",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155759",
+   "title": "歡迎光臨遊之家！ from YU-HACHi",
+   "titleJa": "ゆうさんち！from 遊ハち",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000155759.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "premiereTW": "2026-10-16",
+   "premiereJP": "2026-10-05",
+   "studio": "Fanworks",
+   "agency": "羚邦",
+   "official": "",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53246",
+   "latestEpisode": "第9集",
+   "onAniGamer": true,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 195,
+   "anilistId": 214593,
+   "anilistUrl": "https://anilist.co/anime/214593",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797519600,
+    "episode": 22
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214593-WZ0HaPSRae2E.png",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLM-g5N9G62Yk"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53246",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLM-g5N9G62Yk",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%AD%A1%E8%BF%8E%E5%85%89%E8%87%A8%E9%81%8A%E4%B9%8B%E5%AE%B6%EF%BC%81%20from%20YU-HACHi",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-16"
+  },
+  {
+   "detail": {
+    "acgSn": "153107",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153107",
+    "title": "夢境世界",
+    "titleJa": "ドリームランド",
+    "titleEn": "Dreamland",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000153107.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-17",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Ellipse & La Chouette Compagnie（法國）",
+    "agency": "Crunchyroll",
+    "official": "https://www.dreamland-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-153107",
+   "acgSn": "153107",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153107",
+   "title": "夢境世界",
+   "titleJa": "ドリームランド",
+   "titleEn": "Dreamland",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000153107.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-17",
+   "studio": "Ellipse & La Chouette Compagnie（法國）",
+   "agency": "Crunchyroll",
+   "official": "https://www.dreamland-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 7,
+   "sites": [
+    {
+     "name": "Crunchyroll（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E5%A4%A2%E5%A2%83%E4%B8%96%E7%95%8C",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-17"
+  },
+  {
+   "detail": {
+    "acgSn": "144706",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144706",
+    "title": "我的幸福婚約 特別篇",
+    "titleJa": "「わたしの幸せな結婚」特別篇",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000144706.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "premiereJP": "2026-10-25",
+    "premiereTW": "",
+    "episodes": "3",
+    "studio": "Kinema Citrus",
+    "agency": "Netflix",
+    "official": "https://watakon-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-144706",
+   "acgSn": "144706",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144706",
+   "title": "我的幸福婚約 特別篇",
+   "titleJa": "「わたしの幸せな結婚」特別篇",
+   "titleEn": "",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000144706.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-10-25",
+   "studio": "Kinema Citrus",
+   "agency": "Netflix",
+   "official": "https://watakon-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 5,
+   "anilistId": 190054,
+   "anilistUrl": "https://anilist.co/anime/190054",
+   "totalEpisodes": 3,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190054-8h0AuqQjwcCL.png",
+   "anilistLinks": [
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81564905"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81564905",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-10-25"
+  },
+  {
+   "detail": {
+    "acgSn": "148521",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148521",
+    "title": "惡魔紋章",
+    "titleJa": "デモンズ・クレスト",
+    "titleEn": "Devils' Crest",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000148521.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-11-06",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "Production I.G",
+    "agency": "Amazon Prime Video",
+    "official": "https://demonscrest-anime.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-148521",
+   "acgSn": "148521",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148521",
+   "title": "惡魔紋章",
+   "titleJa": "デモンズ・クレスト",
+   "titleEn": "Devils' Crest",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000148521.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-11-06",
+   "studio": "Production I.G",
+   "agency": "Amazon Prime Video",
+   "official": "https://demonscrest-anime.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 17,
+   "anilistId": 203275,
+   "anilistUrl": "https://anilist.co/anime/203275",
+   "totalEpisodes": null,
+   "nextAiring": {
+    "airingAt": 1797595200,
+    "episode": 8
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+   "anilistLinks": [
+    {
+     "site": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+     "kind": "official"
+    },
+    {
+     "name": "Amazon Prime Video（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=Amazon%20Prime%20Video%20%E6%83%A1%E9%AD%94%E7%B4%8B%E7%AB%A0",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-11-06"
+  },
+  {
+   "detail": {
+    "acgSn": "149304",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149304",
+    "title": "裝甲騎兵波德姆茲 灰色的魔女",
+    "titleJa": "装甲騎兵ボトムズ 灰色の魔女",
+    "titleEn": "ARMORED TROPPER VOTOMS Die Graue Hexe",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000149304.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-11-20",
+    "premiereTW": "",
+    "episodes": "2",
+    "studio": "Sunrise X Production I.G",
+    "agency": "",
+    "official": "https://www.votoms-gh.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-149304",
+   "acgSn": "149304",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149304",
+   "title": "裝甲騎兵波德姆茲 灰色的魔女",
+   "titleJa": "装甲騎兵ボトムズ 灰色の魔女",
+   "titleEn": "ARMORED TROPPER VOTOMS Die Graue Hexe",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000149304.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-11-20",
+   "studio": "Sunrise X Production I.G",
+   "agency": "",
+   "official": "https://www.votoms-gh.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 6,
+   "anilistId": 206163,
+   "anilistUrl": "https://anilist.co/anime/206163",
+   "totalEpisodes": 1,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206163-mX4zuFtmeDFE.jpg",
+   "anilistLinks": [],
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-11-20"
+  },
+  {
+   "detail": {
+    "acgSn": "152678",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152678",
+    "title": "愚者之夜",
+    "titleJa": "フールナイト",
+    "titleEn": "Fool Night",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000152678.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "premiereJP": "2026-11-26",
+    "premiereTW": "",
+    "episodes": "12",
+    "studio": "Sunrise X Shaft",
+    "agency": "Netflix",
+    "official": "https://www.foolnight.com/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-152678",
+   "acgSn": "152678",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152678",
+   "title": "愚者之夜",
+   "titleJa": "フールナイト",
+   "titleEn": "Fool Night",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000152678.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "premiereTW": "",
+   "premiereJP": "2026-11-26",
+   "studio": "Sunrise X Shaft",
+   "agency": "Netflix",
+   "official": "https://www.foolnight.com/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 13,
+   "anilistId": 213457,
+   "anilistUrl": "https://anilist.co/anime/213457",
+   "totalEpisodes": 12,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+   "anilistLinks": [
+    {
+     "site": "Netflix",
+     "url": "https://www.netflix.com/title/81991076"
+    }
+   ],
+   "sites": [
+    {
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81991076",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-11-26"
+  },
+  {
+   "detail": {
+    "acgSn": "152868",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152868",
+    "title": "劇場版 藥師少女的獨語 亡妃的祕寶",
+    "titleJa": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+    "titleEn": "Kusuriya no Hitorigoto BOUHI NO HIHOU",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000152868.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "premiereJP": "2026-12-11",
+    "premiereTW": "2027-01-29",
+    "episodes": "",
+    "studio": "Toho Animation Studio",
+    "agency": "木棉花",
+    "official": "https://kusuriyanohitorigoto.jp/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "aniAnimeSn": "",
+   "id": "acg-152868",
+   "acgSn": "152868",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152868",
+   "title": "劇場版 藥師少女的獨語 亡妃的祕寶",
+   "titleJa": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+   "titleEn": "Kusuriya no Hitorigoto BOUHI NO HIHOU",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000152868.JPG",
+   "genre": "推理懸疑",
+   "broadcast": "電視",
+   "premiereTW": "2027-01-29",
+   "premiereJP": "2026-12-11",
+   "studio": "Toho Animation Studio",
+   "agency": "木棉花",
+   "official": "https://kusuriyanohitorigoto.jp/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "inQuarterly": true,
+   "rating": null,
+   "popularity": 11,
+   "anilistId": 200929,
+   "anilistUrl": "https://anilist.co/anime/200929",
+   "totalEpisodes": 1,
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
+   "anilistLinks": [],
+   "sites": [
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%8A%87%E5%A0%B4%E7%89%88%20%E8%97%A5%E5%B8%AB%E5%B0%91%E5%A5%B3%E7%9A%84%E7%8D%A8%E8%AA%9E%20%E4%BA%A1%E5%A6%83%E7%9A%84%E7%A5%95%E5%AF%B6",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2027-01-29"
+  }
+ ]
+}

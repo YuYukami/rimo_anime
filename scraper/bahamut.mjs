@@ -1,0 +1,122 @@
+// 巴哈姆特爬蟲：ACG 資料庫「本季新作」、作品詳細頁、動畫瘋首頁「本季新番」
+import * as cheerio from 'cheerio';
+import { fetchText, absUrl, log } from './util.mjs';
+
+const ACG = 'https://acg.gamer.com.tw/';
+const ANI = 'https://ani.gamer.com.tw/';
+
+/** ACG「本季新作」列表（自動翻頁），回傳 [{ acgSn, title, genre, date, cover, rating, popularity }] */
+export async function fetchQuarterly({ maxPages = 15 } = {}) {
+  const out = new Map();
+  for (let page = 1; page <= maxPages; page++) {
+    const html = await fetchText(`${ACG}quarterly.php?page=${page}&d=0`);
+    const $ = cheerio.load(html);
+    let added = 0;
+    $('.ACG-mainbox1').each((_, box) => {
+      const $b = $(box);
+      const link = $b.find('h1.ACG-maintitle a[href*="acgDetail.php"]').first();
+      const sn = (link.attr('href') || '').match(/s=(\d+)/)?.[1];
+      if (!sn || out.has(sn)) return;
+      const meta = $b.find('.ACG-mainbox2 > ul').first().find('li').first().text().trim();
+      const [genre, date] = meta.split('/').map((s) => s.trim());
+      out.set(sn, {
+        acgSn: sn,
+        title: link.text().trim(),
+        genre: genre || '',
+        date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '',
+        cover: absUrl($b.find('.ACG-mainbox2B img').attr('src'), ACG),
+        rating: parseFloat($b.find('.ACG-mainboxpoint span').text()) || null,
+        popularity: parseInt($b.find('.ACG-mainplay span').text(), 10) || 0,
+      });
+      added++;
+    });
+    log(`ACG 本季新作 第 ${page} 頁：${added} 部`);
+    const hasNext = $('#BH-pagebtn a.next').attr('href');
+    if (!added || !hasNext) break;
+  }
+  return [...out.values()];
+}
+
+function liValue($, $li) {
+  const links = $li.find('a');
+  if (links.length) {
+    return links
+      .map((_, a) => $(a).text().trim())
+      .get()
+      .filter(Boolean)
+      .join(' / ');
+  }
+  return $li.text().split(/[：:]/).slice(1).join('：').trim();
+}
+
+/** ACG 作品詳細頁：中日英名、首播日、製作廠商、台灣代理、官網、動畫瘋連結 */
+export async function fetchAcgDetail(sn) {
+  const url = `${ACG}acgDetail.php?s=${sn}`;
+  const $ = cheerio.load(await fetchText(url));
+  const info = {};
+  $('.ACG-box1listA li, .ACG-box1listB li').each((_, li) => {
+    const $li = $(li);
+    const key = $li.text().split(/[：:]/)[0].trim();
+    if (!key) return;
+    if (key === '官方網站') {
+      const href = $li.find('a').attr('href') || '';
+      const redir = href.match(/[?&]url=([^&]+)/)?.[1];
+      info[key] = redir ? decodeURIComponent(redir) : $li.find('a').text().trim();
+    } else {
+      info[key] = liValue($, $li);
+    }
+  });
+  const $info = $('.ACG-info-container');
+  const h2 = $info.find('h2').map((_, el) => $(el).text().trim()).get();
+  const aniLinks = $('.seasonACG a[href*="animeVideo.php"]')
+    .map((_, a) => absUrl($(a).attr('href'), ANI))
+    .get();
+  const date = (v) => (/^\d{4}-\d{2}-\d{2}$/.test(v || '') ? v : '');
+  return {
+    acgSn: String(sn),
+    acgUrl: url,
+    title: $info.find('h1').first().text().trim(),
+    titleJa: h2[0] || '',
+    titleEn: h2[1] || '',
+    cover: absUrl($('#ACG-box1pic img').attr('src'), ACG),
+    genre: info['作品類型'] || '',
+    broadcast: info['播映方式'] || '',
+    premiereJP: date(info['當地首播']),
+    premiereTW: date(info['台灣首播']),
+    episodes: info['播出集數'] || '',
+    studio: info['製作廠商'] || '',
+    agency: info['台灣代理'] || '',
+    official: info['官方網站'] || '',
+    aniUrl: aniLinks[0] || '',
+    aniEpisodes: aniLinks.length,
+  };
+}
+
+/** 動畫瘋首頁「本季新番」卡片 */
+export async function fetchAniGamerNew() {
+  const $ = cheerio.load(await fetchText(ANI));
+  const out = new Map();
+  $('.newanime-date-area').each((_, el) => {
+    const $el = $(el);
+    const animeSn = $el.attr('data-animesn');
+    const $a = $el.find('a.anime-card-block').first();
+    const href = $a.attr('href');
+    if (!animeSn || !href || out.has(animeSn)) return;
+    out.set(animeSn, {
+      animeSn,
+      videoUrl: absUrl(href, ANI),
+      title: $el.find('.anime-name').first().text().trim(),
+      cover: $el.find('.anime-blocker img').attr('data-src') || '',
+      latestEpisode: $el.find('.anime-episode p').first().text().trim(),
+      time: $el.find('.anime-hours').first().text().trim(),
+    });
+  });
+  log(`動畫瘋本季新番：${out.size} 部`);
+  return [...out.values()];
+}
+
+/** 從動畫瘋影片頁找出對應的 ACG 作品編號 */
+export async function resolveAcgSnFromVideo(videoUrl) {
+  const html = await fetchText(videoUrl);
+  return html.match(/acgDetail\.php\?s=(\d+)/)?.[1] || null;
+}

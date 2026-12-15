@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="dark">
+  <title>Rimo Anime｜我的新番清單</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Rimo <span>Anime</span></div>
+    <nav class="tabs" role="tablist" aria-label="清單">
+      <button role="tab" data-tab="season" aria-selected="true">本季新番 <b id="count-season">0</b></button>
+      <button role="tab" data-tab="towatch" aria-selected="false">待看 <b id="count-towatch">0</b></button>
+      <button role="tab" data-tab="watched" aria-selected="false">已看過 <b id="count-watched">0</b></button>
+    </nav>
+    <button class="icon-btn" id="btn-settings" type="button" title="同步與備份">
+      <span id="sync-dot" class="dot" aria-hidden="true"></span> 同步
+    </button>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="搜尋動畫名稱、製作公司、代理商…" autocomplete="off" aria-label="搜尋">
+      <div class="filters" id="season-filters">
+        <label class="chip"><input type="checkbox" id="f-taiwan" checked> 只看台灣有播</label>
+        <label class="chip"><input type="checkbox" id="f-ani"> 只看動畫瘋</label>
+        <label class="chip"><input type="checkbox" id="f-hide-listed"> 隱藏已加入清單</label>
+      </div>
+      <select id="sort" aria-label="排序">
+        <option value="date">依開播日期</option>
+        <option value="weekday">依播出星期</option>
+        <option value="popular">依人氣</option>
+        <option value="title">依名稱</option>
+        <option value="added">依加入時間</option>
+      </select>
+      <button class="btn" id="btn-add" type="button">＋ 搜尋 / 手動新增</button>
+    </section>
+    <p class="meta" id="meta"></p>
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="empty" class="empty" hidden></p>
+  </main>
+
+  <footer class="foot">
+    資料來源：巴哈姆特 ACG 資料庫、巴哈姆特動畫瘋、AniList。僅供個人追番使用。
+  </footer>
+
+  <!-- 編輯 -->
+  <dialog id="dlg-edit" closedby="any" aria-labelledby="dlg-edit-title">
+    <form method="dialog" id="form-edit">
+      <h2 id="dlg-edit-title">編輯</h2>
+      <label>動畫名稱<input name="title" required></label>
+      <label>原文名稱<input name="titleJa"></label>
+      <div class="row">
+        <label>開播日期<input name="premiere" type="date"></label>
+        <label>製作公司<input name="studio"></label>
+      </div>
+      <label>觀看網站（每行一個：名稱 | 網址）
+        <textarea name="customSites" rows="4" placeholder="動畫瘋 | https://ani.gamer.com.tw/animeVideo.php?sn=..."></textarea>
+      </label>
+      <p class="hint" id="edit-auto-sites"></p>
+      <label>備註<textarea name="note" rows="2" placeholder="看到第幾集、心得…"></textarea></label>
+      <div class="dlg-actions">
+        <button class="btn ghost" value="cancel" formnovalidate>取消</button>
+        <button class="btn primary" value="save">儲存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 搜尋 / 手動新增 -->
+  <dialog id="dlg-add" closedby="any" aria-labelledby="dlg-add-title" class="wide">
+    <div class="dlg-head">
+      <h2 id="dlg-add-title">搜尋動畫加入待看</h2>
+      <button class="icon-btn" type="button" data-close aria-label="關閉">✕</button>
+    </div>
+    <form id="form-search" class="search-row">
+      <input name="q" type="search" placeholder="輸入日文、英文或羅馬拼音名稱（AniList 搜尋）" required>
+      <button class="btn primary">搜尋</button>
+    </form>
+    <p class="hint">AniList 沒有中文名，加入後可按「編輯」改成中文名稱。也可以 <button type="button" class="link" id="btn-manual">直接手動新增</button>。</p>
+    <div id="search-results" class="results"></div>
+  </dialog>
+
+  <!-- 同步設定 -->
+  <dialog id="dlg-sync" closedby="any" aria-labelledby="dlg-sync-title">
+    <div class="dlg-head">
+      <h2 id="dlg-sync-title">同步與備份</h2>
+      <button class="icon-btn" type="button" data-close aria-label="關閉">✕</button>
+    </div>
+    <p class="hint">
+      清單預設存在這台裝置的瀏覽器裡。若要在手機、電腦間同步，填入 GitHub Token（只需要 <code>gist</code> 權限），
+      清單會存到你帳號下的<strong>私人 Gist</strong>。Token 只存在本機瀏覽器。
+    </p>
+    <form id="form-sync">
+      <label>GitHub Token<input name="token" type="password" autocomplete="off" placeholder="ghp_… 或 github_pat_…"></label>
+      <label>Gist ID（留空會自動建立）<input name="gistId" autocomplete="off"></label>
+      <p class="hint" id="sync-status"></p>
+      <div class="dlg-actions">
+        <button class="btn ghost" type="button" id="btn-sync-off">停用同步</button>
+        <button class="btn primary">儲存並同步</button>
+      </div>
+    </form>
+    <hr>
+    <div class="dlg-actions start">
+      <button class="btn" type="button" id="btn-export">匯出備份 JSON</button>
+      <label class="btn">匯入備份 JSON<input type="file" id="file-import" accept="application/json,.json" hidden></label>
+    </div>
+  </dialog>
+
+  <template id="tpl-toast"><div class="toast" role="status"></div></template>
+</body>
+</html>
