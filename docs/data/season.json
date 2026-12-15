@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:30:55.453Z",
+ "generatedAt": "2026-12-15T08:58:36.344Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,977 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "142294",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
-    "title": "殺手旅店",
-    "titleJa": "ホテル・インヒューマンズ",
-    "titleEn": "HOTEL INHUMANS",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
-    "genre": "社會寫實",
-    "broadcast": "電視",
-    "premiereJP": "2025-07-06",
-    "premiereTW": "2025-07-06",
-    "episodes": "",
-    "studio": "Bridge、AISLE",
-    "agency": "羚邦",
-    "official": "https://hotel-inhumans.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=44034",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "113845",
-   "id": "acg-142294",
-   "acgSn": "142294",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
-   "title": "殺手旅店",
-   "titleJa": "ホテル・インヒューマンズ",
-   "titleEn": "HOTEL INHUMANS",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
-   "genre": "社會寫實",
-   "broadcast": "電視",
-   "premiereTW": "2025-07-06",
-   "premiereJP": "2025-07-06",
-   "studio": "Bridge、AISLE",
-   "agency": "羚邦",
-   "official": "https://hotel-inhumans.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
-   "latestEpisode": "第24集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 184034,
-   "anilistUrl": "https://anilist.co/anime/184034",
-   "totalEpisodes": 13,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184034-gjIi5TIHJpZv.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%AE%BA%E6%89%8B%E6%97%85%E5%BA%97",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2025-07-06"
-  },
-  {
-   "detail": {
-    "acgSn": "141062",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
-    "title": "野生的大魔王出現了！",
-    "titleJa": "野生のラスボスが現れた！",
-    "titleEn": "A wild last boss appeared!",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "premiereJP": "2025-09-27",
-    "premiereTW": "2025-09-27",
-    "episodes": "",
-    "studio": "WAO World",
-    "agency": "回歸線娛樂",
-    "official": "https://www.lastboss-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45568",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "113895",
-   "id": "acg-141062",
-   "acgSn": "141062",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
-   "title": "野生的大魔王出現了！",
-   "titleJa": "野生のラスボスが現れた！",
-   "titleEn": "A wild last boss appeared!",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "premiereTW": "2025-09-27",
-   "premiereJP": "2025-09-27",
-   "studio": "WAO World",
-   "agency": "回歸線娛樂",
-   "official": "https://www.lastboss-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
-   "latestEpisode": "第24集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 180523,
-   "anilistUrl": "https://anilist.co/anime/180523",
-   "totalEpisodes": 12,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180523-FjvW1XByUNMK.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-",
-     "kind": "official"
-    },
-    {
-     "name": "回歸線娛樂（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8F%BE%E4%BA%86%EF%BC%81",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2025-09-27"
-  },
-  {
-   "detail": {
-    "acgSn": "140852",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
-    "title": "彈珠汽水瓶裡的千歲同學",
-    "titleJa": "千歳くんはラムネ瓶のなか",
-    "titleEn": "Chitose Is in the Ramune Bottle",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
-    "genre": "戀愛",
-    "broadcast": "電視",
-    "premiereJP": "2025-10-07",
-    "premiereTW": "2025-10-07",
-    "episodes": "",
-    "studio": "feel.",
-    "agency": "羚邦",
-    "official": "https://chiramune.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45591",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "113878",
-   "id": "acg-140852",
-   "acgSn": "140852",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
-   "title": "彈珠汽水瓶裡的千歲同學",
-   "titleJa": "千歳くんはラムネ瓶のなか",
-   "titleEn": "Chitose Is in the Ramune Bottle",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
-   "genre": "戀愛",
-   "broadcast": "電視",
-   "premiereTW": "2025-10-07",
-   "premiereJP": "2025-10-07",
-   "studio": "feel.",
-   "agency": "羚邦",
-   "official": "https://chiramune.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53169",
-   "latestEpisode": "第22集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 180082,
-   "anilistUrl": "https://anilist.co/anime/180082",
-   "totalEpisodes": 13,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180082-IZAlf06G2VVm.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2247268"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53169",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2247268",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%BD%88%E7%8F%A0%E6%B1%BD%E6%B0%B4%E7%93%B6%E8%A3%A1%E7%9A%84%E5%8D%83%E6%AD%B2%E5%90%8C%E5%AD%B8",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2025-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "141989",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
-    "title": "拉拉熊",
-    "titleJa": "リラックマ",
-    "titleEn": "Rilakkuma",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
-    "genre": "溫馨",
-    "broadcast": "電視",
-    "premiereJP": "2026-04-04",
-    "premiereTW": "2026-04-04",
-    "episodes": "",
-    "studio": "Production I.G",
-    "agency": "木棉花",
-    "official": "https://rilakkuma-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48430",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114053",
-   "id": "acg-141989",
-   "acgSn": "141989",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
-   "title": "拉拉熊",
-   "titleJa": "リラックマ",
-   "titleEn": "Rilakkuma",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
-   "genre": "溫馨",
-   "broadcast": "電視",
-   "premiereTW": "2026-04-04",
-   "premiereJP": "2026-04-04",
-   "studio": "Production I.G",
-   "agency": "木棉花",
-   "official": "https://rilakkuma-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
-   "latestEpisode": "第36集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 183231,
-   "anilistUrl": "https://anilist.co/anime/183231",
-   "totalEpisodes": null,
-   "nextAiring": {
-    "airingAt": 1797639960,
-    "episode": 37
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00374493/rilakkuma"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLrNN1YufWexxShPaboLMvvD7uZdqFGFDm"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E6%8B%89%E6%8B%89%E7%86%8A",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-04-04"
-  },
-  {
-   "detail": {
-    "acgSn": "144286",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
-    "title": "魔法姊妹露露特莉莉",
-    "titleJa": "魔法の姉妹ルルットリリィ",
-    "titleEn": "Magical Sisters LuluttoLilly",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
-    "genre": "其他",
-    "broadcast": "電視",
-    "premiereJP": "2026-04-05",
-    "premiereTW": "2026-04-05",
-    "episodes": "",
-    "studio": "Studio Pierrot",
-    "agency": "羚邦",
-    "official": "https://www.luluttolilly.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48445",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114028",
-   "id": "acg-144286",
-   "acgSn": "144286",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
-   "title": "魔法姊妹露露特莉莉",
-   "titleJa": "魔法の姉妹ルルットリリィ",
-   "titleEn": "Magical Sisters LuluttoLilly",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
-   "genre": "其他",
-   "broadcast": "電視",
-   "premiereTW": "2026-04-05",
-   "premiereJP": "2026-04-05",
-   "studio": "Studio Pierrot",
-   "agency": "羚邦",
-   "official": "https://www.luluttolilly.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
-   "latestEpisode": "第23集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 178749,
-   "anilistUrl": "https://anilist.co/anime/178749",
-   "totalEpisodes": 12,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178749-2TRwfr1T7jzI.jpg",
-   "anilistLinks": [
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E5%A7%8A%E5%A6%B9%E9%9C%B2%E9%9C%B2%E7%89%B9%E8%8E%89%E8%8E%89",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-04-05"
-  },
-  {
-   "detail": {
-    "acgSn": "139432",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
-    "title": "鑽石王牌 act2 第二季",
-    "titleJa": "ダイヤのA actⅡ -Second Season-",
-    "titleEn": "Ace of the Diamond actII -Second Season-",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
-    "genre": "運動競技",
-    "broadcast": "電視",
-    "premiereJP": "2026-04-05",
-    "premiereTW": "2026-04-05",
-    "episodes": "",
-    "studio": "OLM Team Yoshioka",
-    "agency": "木棉花",
-    "official": "https://diaace.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48442",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114047",
-   "id": "acg-139432",
-   "acgSn": "139432",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
-   "title": "鑽石王牌 act2 第二季",
-   "titleJa": "ダイヤのA actⅡ -Second Season-",
-   "titleEn": "Ace of the Diamond actII -Second Season-",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
-   "genre": "運動競技",
-   "broadcast": "電視",
-   "premiereTW": "2026-04-05",
-   "premiereJP": "2026-04-05",
-   "studio": "OLM Team Yoshioka",
-   "agency": "木棉花",
-   "official": "https://diaace.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
-   "latestEpisode": "第23集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 213658,
-   "anilistUrl": "https://anilist.co/anime/213658",
-   "totalEpisodes": null,
-   "nextAiring": {
-    "airingAt": 1797755400,
-    "episode": 11
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%91%BD%E7%9F%B3%E7%8E%8B%E7%89%8C%20act2%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-04-05"
-  },
-  {
-   "detail": {
-    "acgSn": "141776",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
-    "title": "夜櫻家大作戰 第二季",
-    "titleJa": "夜桜さんちの大作戦 第2期",
-    "titleEn": "Mission: Yozakura Family Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
-    "genre": "社會寫實",
-    "broadcast": "電視",
-    "premiereJP": "2026-04-12",
-    "premiereTW": "2026-04-12",
-    "episodes": "",
-    "studio": "SILVER LINK.",
-    "agency": "木棉花",
-    "official": "https://mission-yozakura-family.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48566",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114050",
-   "id": "acg-141776",
-   "acgSn": "141776",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
-   "title": "夜櫻家大作戰 第二季",
-   "titleJa": "夜桜さんちの大作戦 第2期",
-   "titleEn": "Mission: Yozakura Family Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
-   "genre": "社會寫實",
-   "broadcast": "電視",
-   "premiereTW": "2026-04-12",
-   "premiereJP": "2026-04-12",
-   "studio": "SILVER LINK.",
-   "agency": "木棉花",
-   "official": "https://mission-yozakura-family.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
-   "latestEpisode": "第49集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 182578,
-   "anilistUrl": "https://anilist.co/anime/182578",
-   "totalEpisodes": 12,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182578-Te8W0EwesgrS.jpg",
-   "anilistLinks": [
-    {
-     "site": "Disney Plus",
-     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
-    },
-    {
-     "site": "Hulu",
-     "url": "https://www.hulu.com/series/mission-yozakura-family-ac689bea-f955-4d95-8693-7b87b5a309cb"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
-     "kind": "official"
-    },
-    {
-     "name": "Disney+",
-     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%A4%9C%E6%AB%BB%E5%AE%B6%E5%A4%A7%E4%BD%9C%E6%88%B0%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-04-12"
-  },
-  {
-   "detail": {
-    "acgSn": "141262",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
-    "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-    "titleJa": "追放された転生重騎士はゲーム知識で無双する",
-    "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "premiereJP": "2026-07-02",
-    "premiereTW": "2026-07-02",
-    "episodes": "",
-    "studio": "GoHands",
-    "agency": "木棉花",
-    "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49963",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114118",
-   "id": "acg-141262",
-   "acgSn": "141262",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
-   "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-   "titleJa": "追放された転生重騎士はゲーム知識で無双する",
-   "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "premiereTW": "2026-07-02",
-   "premiereJP": "2026-07-02",
-   "studio": "GoHands",
-   "agency": "木棉花",
-   "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
-   "latestEpisode": "第24集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 180136,
-   "anilistUrl": "https://anilist.co/anime/180136",
-   "totalEpisodes": 26,
-   "nextAiring": {
-    "airingAt": 1797521160,
-    "episode": 25
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/media/2411725"
-    },
-    {
-     "site": "iQ",
-     "url": "https://www.iq.com/album/a5a0t3nwm1"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/media/2411725",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%81%AD%E5%88%B0%E6%B5%81%E6%94%BE%E7%9A%84%E8%BD%89%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E6%86%91%E8%97%89%E9%81%8A%E6%88%B2%E7%9F%A5%E8%AD%98%E5%A4%A7%E9%96%8B%E7%84%A1%E9%9B%99",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-07-02"
-  },
-  {
-   "detail": {
-    "acgSn": "148591",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
-    "title": "我家的弟弟們真是讓您費心了",
-    "titleJa": "うちの弟どもがすみません",
-    "titleEn": "Please Excuse My Younger Brothers",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
-    "genre": "溫馨",
-    "broadcast": "電視",
-    "premiereJP": "2026-07-03",
-    "premiereTW": "2026-07-04",
-    "episodes": "",
-    "studio": "Lay-duce",
-    "agency": "羚邦",
-    "official": "https://uchioto-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49951",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114133",
-   "id": "acg-148591",
-   "acgSn": "148591",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
-   "title": "我家的弟弟們真是讓您費心了",
-   "titleJa": "うちの弟どもがすみません",
-   "titleEn": "Please Excuse My Younger Brothers",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
-   "genre": "溫馨",
-   "broadcast": "電視",
-   "premiereTW": "2026-07-04",
-   "premiereJP": "2026-07-03",
-   "studio": "Lay-duce",
-   "agency": "羚邦",
-   "official": "https://uchioto-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
-   "latestEpisode": "第23集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 203490,
-   "anilistUrl": "https://anilist.co/anime/203490",
-   "totalEpisodes": 24,
-   "nextAiring": {
-    "airingAt": 1797606000,
-    "episode": 24
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00371926/"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%88%91%E5%AE%B6%E7%9A%84%E5%BC%9F%E5%BC%9F%E5%80%91%E7%9C%9F%E6%98%AF%E8%AE%93%E6%82%A8%E8%B2%BB%E5%BF%83%E4%BA%86",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-07-04"
-  },
-  {
-   "detail": {
-    "acgSn": "150959",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
-    "title": "超人力霸王狄奧",
-    "titleJa": "ウルトラマンテオ",
-    "titleEn": "ULTRAMAN TEO",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
-    "genre": "科幻未來",
-    "broadcast": "電視",
-    "premiereJP": "2026-07-04",
-    "premiereTW": "2026-07-05",
-    "episodes": "",
-    "studio": "圓谷製作",
-    "agency": "野獸國",
-    "official": "https://m-78.jp/videoworks/ultraman-teo/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49860",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114111",
-   "id": "acg-150959",
-   "acgSn": "150959",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
-   "title": "超人力霸王狄奧",
-   "titleJa": "ウルトラマンテオ",
-   "titleEn": "ULTRAMAN TEO",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
-   "genre": "科幻未來",
-   "broadcast": "電視",
-   "premiereTW": "2026-07-05",
-   "premiereJP": "2026-07-04",
-   "studio": "圓谷製作",
-   "agency": "野獸國",
-   "official": "https://m-78.jp/videoworks/ultraman-teo/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
-   "latestEpisode": "第22集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
-     "kind": "official"
-    },
-    {
-     "name": "野獸國（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=%E9%87%8E%E7%8D%B8%E5%9C%8B%20%E8%B6%85%E4%BA%BA%E5%8A%9B%E9%9C%B8%E7%8E%8B%E7%8B%84%E5%A5%A7",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-07-05"
-  },
-  {
-   "detail": {
-    "acgSn": "149879",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
-    "title": "赤河戀影",
-    "titleJa": "天は赤い河のほとり",
-    "titleEn": "Red River",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
-    "genre": "戀愛",
-    "broadcast": "電視",
-    "premiereJP": "2026-07-07",
-    "premiereTW": "",
-    "episodes": "",
-    "studio": "龍之子",
-    "agency": "回歸線娛樂",
-    "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52124",
-    "aniEpisodes": 13
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114236",
-   "id": "acg-149879",
-   "acgSn": "149879",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
-   "title": "赤河戀影",
-   "titleJa": "天は赤い河のほとり",
-   "titleEn": "Red River",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
-   "genre": "戀愛",
-   "broadcast": "電視",
-   "premiereTW": "",
-   "premiereJP": "2026-07-07",
-   "studio": "龍之子",
-   "agency": "回歸線娛樂",
-   "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53167",
-   "latestEpisode": "第23集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 207809,
-   "anilistUrl": "https://anilist.co/anime/207809",
-   "totalEpisodes": 24,
-   "nextAiring": {
-    "airingAt": 1797352500,
-    "episode": 24
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00378099/red-river"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53167",
-     "kind": "official"
-    },
-    {
-     "name": "回歸線娛樂（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E8%B5%A4%E6%B2%B3%E6%88%80%E5%BD%B1",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-07-07"
-  },
-  {
-   "detail": {
-    "acgSn": "152891",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
-    "title": "假面騎士 MY-TH",
-    "titleJa": "仮面ライダーマイス",
-    "titleEn": "Kamen Rider MY-TH",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
-    "genre": "其他",
-    "broadcast": "電視",
-    "premiereJP": "2026-09-06",
-    "premiereTW": "",
-    "episodes": "",
-    "studio": "テレビ朝日・東映・ADKエモーションズ",
-    "agency": "木棉花",
-    "official": "https://www.kamen-rider-official.com/my-th/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51859",
-    "aniEpisodes": 9
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114185",
-   "id": "acg-152891",
-   "acgSn": "152891",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
-   "title": "假面騎士 MY-TH",
-   "titleJa": "仮面ライダーマイス",
-   "titleEn": "Kamen Rider MY-TH",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
-   "genre": "其他",
-   "broadcast": "電視",
-   "premiereTW": "",
-   "premiereJP": "2026-09-06",
-   "studio": "テレビ朝日・東映・ADKエモーションズ",
-   "agency": "木棉花",
-   "official": "https://www.kamen-rider-official.com/my-th/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53188",
-   "latestEpisode": "第9集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53188",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%81%87%E9%9D%A2%E9%A8%8E%E5%A3%AB%20MY-TH",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-09-06"
-  },
-  {
-   "detail": {
-    "acgSn": "143064",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
-    "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
-    "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
-    "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "premiereJP": "2026-09-27",
-    "premiereTW": "2026-09-27",
-    "episodes": "",
-    "studio": "GeyeG Pictures",
-    "agency": "羚邦",
-    "official": "https://kanteiskill.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51574",
-    "aniEpisodes": 12
-   },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
-   "aniAnimeSn": "114215",
-   "id": "acg-143064",
-   "acgSn": "143064",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
-   "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
-   "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
-   "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "premiereTW": "2026-09-27",
-   "premiereJP": "2026-09-27",
-   "studio": "GeyeG Pictures",
-   "agency": "羚邦",
-   "official": "https://kanteiskill.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
-   "latestEpisode": "第36集",
-   "onAniGamer": true,
-   "inQuarterly": false,
-   "rating": null,
-   "popularity": 0,
-   "anilistId": 185756,
-   "anilistUrl": "https://anilist.co/anime/185756",
-   "totalEpisodes": 12,
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world"
-    },
-    {
-     "site": "iQ",
-     "url": "https://www.iq.com/album/onlibp0le1"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2432255"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2432255",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%BD%89%E7%94%9F%E8%B2%B4%E6%97%8F%E6%86%91%E9%91%91%E5%AE%9A%E6%8A%80%E8%83%BD%E6%89%AD%E8%BD%89%E4%BA%BA%E7%94%9F%20%E7%AC%AC%E4%B8%89%E5%AD%A3",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-09-27"
-  },
   {
    "detail": {
     "acgSn": "129331",
@@ -1017,7 +46,7 @@
    "studio": "C2C",
    "agency": "羚邦",
    "official": "https://tenken-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1056,7 +85,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
      "kind": "official"
     },
     {
@@ -1118,7 +147,7 @@
    "studio": "Passione",
    "agency": "羚邦",
    "official": "https://fxkurumi-info.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1145,18 +174,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTLb2byRtEek",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20FX%20%E6%88%B0%E5%A3%AB%E4%B9%85%E7%95%99%E7%BE%8E",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -1262,7 +291,7 @@
    "studio": "Imagica Infos、Imageworks Studio",
    "agency": "羚邦",
    "official": "https://animationid.com/kizudarakeseijo2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1285,7 +314,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
      "kind": "official"
     },
     {
@@ -1528,13 +557,7 @@
      "url": "https://www.crunchyroll.com/series/GT00384004"
     }
    ],
-   "sites": [
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E8%A3%9D%E5%82%99%E4%BB%94",
-     "kind": "search"
-    }
-   ],
+   "sites": [],
    "taiwan": true,
    "premiere": "2026-10-02"
   },
@@ -1618,7 +641,7 @@
    "studio": "雲雀工作室",
    "agency": "REMOW",
    "official": "https://tougenanki-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1657,7 +680,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
      "kind": "official"
     },
     {
@@ -1753,11 +776,6 @@
      "name": "YouTube",
      "url": "https://www.youtube.com/@anime.romeliasenki",
      "kind": "official"
-    },
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E7%BE%85%E6%A2%85%E8%8E%89%E4%BA%9E%E6%88%B0%E8%A8%98",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -1798,7 +816,7 @@
    "studio": "KONAMI animation",
    "agency": "羚邦",
    "official": "https://suikoden-anime.com",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53174",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1833,18 +851,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53174",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20The%20Anime%E3%80%8C%E5%B9%BB%E6%83%B3%E6%B0%B4%E6%BB%B8%E5%82%B3%E3%80%8D",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -1885,7 +903,7 @@
    "studio": "FelixFilm",
    "agency": "木棉花",
    "official": "https://daiseijo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -1920,7 +938,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJRnp4cBC7uk",
      "kind": "official"
     },
     {
@@ -1932,11 +955,6 @@
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw",
      "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E8%BD%89%E7%94%9F%E5%BE%8C%E7%9A%84%E5%A4%A7%E8%81%96%E5%A5%B3%EF%BC%8C%E6%A5%B5%E5%8A%9B%E9%9A%B1%E7%9E%9E%E8%81%96%E5%A5%B3%E7%9A%84%E8%BA%AB%E5%88%86",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -1977,8 +995,8 @@
    "studio": "Studio Pierrot",
    "agency": "曼迪",
    "official": "https://bclover.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
-   "latestEpisode": "第181集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
    "rating": 5,
@@ -2008,7 +1026,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
      "kind": "official"
     },
     {
@@ -2080,13 +1098,7 @@
      "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie"
     }
    ],
-   "sites": [
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%23%E5%B0%8B%E6%89%BE%E6%AE%AD%E5%B1%8D%E4%B8%AD",
-     "kind": "search"
-    }
-   ],
+   "sites": [],
    "taiwan": true,
    "premiere": "2026-10-03"
   },
@@ -2125,7 +1137,7 @@
    "studio": "BN Pictures",
    "agency": "曼迪",
    "official": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2152,7 +1164,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
      "kind": "official"
     },
     {
@@ -2390,7 +1402,7 @@
    "studio": "WHITE FOX",
    "agency": "回歸線娛樂",
    "official": "https://majieku.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2413,7 +1425,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
      "kind": "official"
     },
     {
@@ -2460,7 +1472,7 @@
    "studio": "SynergySP",
    "agency": "木棉花",
    "official": "https://revo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2491,7 +1503,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLSnSbibtZlYw",
      "kind": "official"
     },
     {
@@ -2503,11 +1520,6 @@
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw",
      "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E7%94%A8%E3%80%90%E5%BE%AA%E7%92%B0%E5%88%A9%E6%81%AF%E3%80%91%E5%BC%B7%E5%88%B6%E6%94%B6%E5%9B%9E%E5%80%9F%E5%87%BA%E7%9A%84%E9%AD%94%E5%8A%9B",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -2548,7 +1560,7 @@
    "studio": "SMDE",
    "agency": "羚邦",
    "official": "https://vertexforce.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2571,7 +1583,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
      "kind": "official"
     },
     {
@@ -2618,7 +1630,7 @@
    "studio": "studio A-CAT",
    "agency": "羚邦",
    "official": "https://saikyosoubi.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2641,7 +1653,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
      "kind": "official"
     },
     {
@@ -2753,7 +1765,7 @@
    "studio": "TMS Entertainment",
    "agency": "羚邦",
    "official": "https://aoashi-pr.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2784,7 +1796,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
      "kind": "official"
     },
     {
@@ -2836,7 +1848,7 @@
    "studio": "壽門堂",
    "agency": "Crunchyroll",
    "official": "https://yowaki-max-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2859,13 +1871,8 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
      "kind": "official"
-    },
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E6%A5%B5%E8%87%B4%E8%BB%9F%E5%BC%B1%E5%8D%83%E9%87%91%E5%B0%8F%E5%A7%90%EF%BC%8C%E4%B8%8D%E5%B0%8F%E5%BF%83%E7%AD%94%E6%87%89%E4%BA%86%E7%B2%BE%E6%98%8E%E6%9C%AA%E5%A9%9A%E5%A4%AB%E7%9A%84%E8%B3%AD%E5%B1%80",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -2906,7 +1913,7 @@
    "studio": "LIDENFILMS",
    "agency": "羚邦",
    "official": "https://ojikawa.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -2933,18 +1940,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%A4%A7%E5%8F%94%E5%96%9C%E6%AD%A1%E5%8F%AF%E6%84%9B%E5%B0%8F%E7%8E%A9%E6%84%8F",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -3114,7 +2121,7 @@
    "studio": "Studio DEEN",
    "agency": "曼迪",
    "official": "https://kanatakara-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3141,7 +2148,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
      "kind": "official"
     },
     {
@@ -3301,7 +2308,7 @@
    "studio": "Akatsuki Media Studio",
    "agency": "ANIPLUS",
    "official": "https://www.fwinc.co.jp/tanukitsu/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3319,7 +2326,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
      "kind": "official"
     },
     {
@@ -3564,7 +2571,7 @@
    "studio": "Passione",
    "agency": "曼迪",
    "official": "https://nama-anaru.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3595,7 +2602,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
      "kind": "official"
     },
     {
@@ -3712,7 +2719,7 @@
    "studio": "BAKKKA",
    "agency": "羚邦",
    "official": "https://tengobu-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3747,7 +2754,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLMwbvpGwawSY",
      "kind": "official"
     },
     {
@@ -3759,11 +2771,6 @@
      "name": "bilibili",
      "url": "https://www.bilibili.tv/en/media/2433441",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%BD%89%E7%94%9F%E5%93%A5%E5%B8%83%E6%9E%97%E6%9C%89%E5%95%8F%E9%A1%8C%E5%97%8E%EF%BC%9F",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -3804,7 +2811,7 @@
    "studio": "diomedéa",
    "agency": "Crunchyroll",
    "official": "https://horemajo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3827,13 +2834,8 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
      "kind": "official"
-    },
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E4%BD%A0%E5%A5%BD%EF%BC%8C%E8%BA%AB%E7%82%BA%E9%AD%94%E5%A5%B3%E7%9A%84%E6%88%91%EF%BC%8C%E8%A2%AB%E5%BF%83%E4%B8%8A%E4%BA%BA%E5%A7%94%E8%A8%97%E8%A3%BD%E4%BD%9C%E8%BF%B7%E6%83%85%E8%97%A5",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -3874,7 +2876,7 @@
    "studio": "SynergySP",
    "agency": "羚邦",
    "official": "https://mahoiku.com/anime/restart",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3905,18 +2907,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTPDFXU5mBC8",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/@mahoiku2official",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E8%82%B2%E6%88%90%E8%A8%88%E7%95%AB%20restart",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -3957,7 +2959,7 @@
    "studio": "ARVO ANIMATION",
    "agency": "羚邦",
    "official": "https://chojun-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53179",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -3984,18 +2986,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53179",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLCek0n9fSGOA",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%B6%85%E5%B7%A1%EF%BC%81%E8%B6%85%E6%A2%9D%E5%89%8D%E8%BC%A9",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4036,7 +3038,7 @@
    "studio": "KONAMI animation",
    "agency": "曼迪",
    "official": "https://kyoranreijo-pr.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53185",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4067,7 +3069,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53185",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
      "kind": "official"
     },
     {
@@ -4119,7 +3121,7 @@
    "studio": "P.A.WORKS",
    "agency": "羚邦",
    "official": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52921",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4150,7 +3152,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52921",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLTL7awZd0HCw",
      "kind": "official"
     },
     {
@@ -4162,11 +3169,6 @@
      "name": "bilibili",
      "url": "https://www.bilibili.tv/en/media/2432178",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%A2%AB%E6%94%BE%E9%80%90%E7%9A%84%E4%BD%9C%E5%BC%8A%E8%B3%A6%E4%BA%88%E9%AD%94%E8%A1%93%E5%B8%AB%E4%BA%AB%E5%8F%97%E9%9A%A8%E5%BF%83%E6%89%80%E6%AC%B2%E7%9A%84%E7%AC%AC%E4%BA%8C%E4%BA%BA%E7%94%9F%E3%80%82",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4207,7 +3209,7 @@
    "studio": "手塚製作公司",
    "agency": "ANIPLUS",
    "official": "https://shioama-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53182",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4234,7 +3236,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53182",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
      "kind": "official"
     },
     {
@@ -4286,7 +3288,7 @@
    "studio": "BN Pictures",
    "agency": "羚邦",
    "official": "https://www.bn-pictures.co.jp/battlespirits/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52925",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4313,18 +3315,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52925",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20Battle%20Spirits%20%5BRe%5D%20%E7%B5%95%E7%95%8C%E4%B9%8B%E7%A9%BA",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4365,7 +3367,7 @@
    "studio": "ENGI",
    "agency": "木棉花",
    "official": "https://tanmoshi-anime.jp/Season2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4388,13 +3390,13 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
      "kind": "official"
     },
     {
      "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%81%B5%E6%8E%A2%E5%B7%B2%E7%B6%93%EF%BC%8C%E6%AD%BB%E4%BA%86%E3%80%82Season%202",
-     "kind": "search"
+     "url": "https://www.youtube.com/playlist?list=PLHuZZOeCIsd0",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -4435,7 +3437,7 @@
    "studio": "SILVER LINK.",
    "agency": "木棉花",
    "official": "https://sasapi-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4462,18 +3464,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKfpXGXJdV4Y",
      "kind": "official"
     },
     {
      "name": "bilibili",
      "url": "https://www.bilibili.tv/en/media/2412591",
      "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E4%BD%90%E4%BD%90%E6%9C%A8%E8%88%87%E6%96%87%E9%B3%A5%E5%B0%8F%E5%97%B6%20Season%202",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4514,7 +3516,7 @@
    "studio": "E&H production",
    "agency": "羚邦",
    "official": "https://rayearth-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4558,7 +3560,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLNSkiFi7V55g",
      "kind": "official"
     },
     {
@@ -4570,11 +3577,6 @@
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLhLIuhReJ4ccJf7m1w3ClOWylJ0rUugcK",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E9%A8%8E%E5%A3%AB%E9%9B%B7%E9%98%BF%E6%96%AF",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4615,7 +3617,7 @@
    "studio": "Bridge、AISLE",
    "agency": "木棉花",
    "official": "https://sekamajo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4646,7 +3648,12 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLAZ-ROApuBlI",
      "kind": "official"
     },
     {
@@ -4658,11 +3665,6 @@
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
      "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%B7%E7%9A%84%E9%AD%94%E5%A5%B3%EF%BC%8C%E5%B0%B1%E6%AD%A4%E9%96%8B%E5%A7%8B",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -4703,7 +3705,7 @@
    "studio": "M.S.C",
    "agency": "曼迪",
    "official": "http://tenipuri.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4730,7 +3732,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
      "kind": "official"
     },
     {
@@ -4782,8 +3784,8 @@
    "studio": "ARVO ANIMATION",
    "agency": "木棉花",
    "official": "https://returners-magic.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
-   "latestEpisode": "第22集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
+   "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
    "rating": 4.6,
@@ -4809,7 +3811,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
      "kind": "official"
     },
     {
@@ -4861,7 +3863,7 @@
    "studio": "LIDENFILMS、KAYAC ANIMATION",
    "agency": "木棉花",
    "official": "https://gattaishin.com/dandivine/zh/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4884,13 +3886,13 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
      "kind": "official"
     },
     {
      "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E7%8D%B8%E7%8E%8B%E6%AD%A6%E7%A5%9E%E4%B8%B9%E5%B8%9D%E6%8B%9C%E6%81%A9",
-     "kind": "search"
+     "url": "https://www.youtube.com/playlist?list=PLHAiR2_HNQdc",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -4931,7 +3933,7 @@
    "studio": "東魚工作室",
    "agency": "羚邦",
    "official": "https://tetsuryo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -4958,18 +3960,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%90%B5%E6%97%85%EF%BC%81meet%20with%20%E9%90%B5%E9%81%93%E5%B0%91%E5%A5%B3",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -5010,7 +4012,7 @@
    "studio": "ZERO-G",
    "agency": "羚邦",
    "official": "https://hyouken-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5037,18 +4039,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLQiLNj2ze11o",
      "kind": "official"
     },
     {
      "name": "bilibili",
      "url": "https://www.bilibili.tv/en/media/2432333",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%86%B0%E5%8A%8D%E7%9A%84%E9%AD%94%E8%A1%93%E5%B8%AB%E5%B0%87%E8%A6%81%E7%B5%B1%E4%B8%80%E4%B8%96%E7%95%8C%202",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -5089,7 +4091,7 @@
    "studio": "J.C.STAFF",
    "agency": "木棉花",
    "official": "https://toaru-project.com/item/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5112,13 +4114,13 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
      "kind": "official"
     },
     {
      "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E6%9A%97%E9%83%A8%E5%85%B1%E7%94%9F%E5%B0%91%E5%A5%B3",
-     "kind": "search"
+     "url": "https://www.youtube.com/playlist?list=PLP4U4b__C5Jg",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -5159,7 +4161,7 @@
    "studio": "david production",
    "agency": "木棉花",
    "official": "https://hotaru-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5182,13 +4184,13 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
      "kind": "official"
     },
     {
      "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E8%9E%A2%E7%81%AB%E8%9F%B2%E7%9A%84%E5%87%BA%E5%AB%81",
-     "kind": "search"
+     "url": "https://www.youtube.com/playlist?list=PLCnI4WmC0nmY",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -5229,7 +4231,7 @@
    "studio": "100studio",
    "agency": "羚邦",
    "official": "https://the-vermilion-mask.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5252,13 +4254,13 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
      "kind": "official"
     },
     {
      "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%9C%B1%E8%89%B2%E5%81%87%E9%9D%A2",
-     "kind": "search"
+     "url": "https://www.youtube.com/playlist?list=PLB_KS-c7Tg50",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -5319,13 +4321,7 @@
      "url": "https://www.crunchyroll.com/series/GT00383993"
     }
    ],
-   "sites": [
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E6%81%90%E6%80%96%E6%94%B6%E9%9B%86%E8%80%85",
-     "kind": "search"
-    }
-   ],
+   "sites": [],
    "taiwan": true,
    "premiere": "2026-10-10"
   },
@@ -5364,7 +4360,7 @@
    "studio": "HORNETS",
    "agency": "ANIPLUS",
    "official": "https://zero-believers-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5387,7 +4383,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
      "kind": "official"
     },
     {
@@ -5509,8 +4505,14 @@
    "inQuarterly": true,
    "rating": null,
    "popularity": 14,
-   "sites": [],
-   "taiwan": false,
+   "sites": [
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLW0aFoL0sxYY",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
    "premiere": "2026-10-13"
   },
   {
@@ -5548,7 +4550,7 @@
    "studio": "Production +h.",
    "agency": "羚邦",
    "official": "https://www.fujitv.co.jp/darkmachine_anime/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52981",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "inQuarterly": true,
@@ -5575,18 +4577,18 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52981",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfJRa647ejKU",
      "kind": "official"
     },
     {
      "name": "YouTube",
      "url": "https://www.youtube.com/@DarkMachineGame",
      "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%97%87%E6%A9%9F%20DARK%20MACHINE",
-     "kind": "search"
     }
    ],
    "taiwan": true,
@@ -5654,14 +4656,14 @@
      "kind": "official"
     },
     {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLM-g5N9G62Yk",
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLQiyLDdFRBTE",
      "kind": "official"
     },
     {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%AD%A1%E8%BF%8E%E5%85%89%E8%87%A8%E9%81%8A%E4%B9%8B%E5%AE%B6%EF%BC%81%20from%20YU-HACHi",
-     "kind": "search"
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLM-g5N9G62Yk",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -5708,13 +4710,7 @@
    "inQuarterly": true,
    "rating": null,
    "popularity": 7,
-   "sites": [
-    {
-     "name": "Crunchyroll（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=Crunchyroll%20%E5%A4%A2%E5%A2%83%E4%B8%96%E7%95%8C",
-     "kind": "search"
-    }
-   ],
+   "sites": [],
    "taiwan": true,
    "premiere": "2026-10-17"
   },
