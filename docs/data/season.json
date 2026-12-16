@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T09:40:22.835Z",
+ "generatedAt": "2026-12-16T19:51:05.667Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,115 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "129331",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129331",
-    "title": "轉生就是劍 第二季",
-    "titleJa": "転生したら剣でした II",
-    "titleEn": "Reincarnated as a Sword Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-09-30",
-    "premiereTW": "2026-09-30",
-    "episodes": "",
-    "studio": "C2C",
-    "agency": "羚邦",
-    "official": "https://tenken-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114195",
-   "id": "acg-129331",
-   "acgSn": "129331",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129331",
-   "title": "轉生就是劍 第二季",
-   "titleJa": "転生したら剣でした II",
-   "titleEn": "Reincarnated as a Sword Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-09-30",
-   "premiereJP": "2026-09-30",
-   "studio": "C2C",
-   "agency": "羚邦",
-   "official": "https://tenken-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4.9,
-   "popularity": 61957,
-   "inQuarterly": true,
-   "anilistId": 159042,
-   "anilistUrl": "https://anilist.co/anime/159042",
-   "totalEpisodes": 12,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "format": "ONA",
-   "nextAiring": {
-    "airingAt": 1797435000,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-   "anilistLinks": [
-    {
-     "site": "HIDIVE",
-     "url": "https://www.hidive.com/season/39506"
-    },
-    {
-     "site": "Amazon Prime Video",
-     "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T"
-    },
-    {
-     "site": "iQ",
-     "url": "https://www.iq.com/album/1v4ebkyoz21"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2432099"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLRzBwIlFg8MA",
-     "kind": "official"
-    },
-    {
-     "name": "Prime Video",
-     "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2432099",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-09-30"
-  },
   {
    "detail": {
     "acgSn": "149355",
@@ -3717,8 +3608,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797424200,
-    "episode": 11
+    "airingAt": 1798029000,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
    "anilistLinks": [
@@ -3795,8 +3686,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797426000,
-    "episode": 11
+    "airingAt": 1798030800,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
    "anilistLinks": [
@@ -3995,8 +3886,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797426000,
-    "episode": 11
+    "airingAt": 1798030800,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
    "anilistLinks": [
@@ -4037,93 +3928,6 @@
    ],
    "taiwan": true,
    "premiere": "2026-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "147362",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147362",
-    "title": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
-    "titleJa": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-    "titleEn": "",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
-    "genre": "運動競技",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-09-30",
-    "premiereTW": "2026-10-08",
-    "episodes": "",
-    "studio": "M.S.C",
-    "agency": "曼迪",
-    "official": "http://tenipuri.jp/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114220",
-   "id": "acg-147362",
-   "acgSn": "147362",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147362",
-   "title": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
-   "titleJa": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
-   "titleEn": "",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
-   "genre": "運動競技",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-08",
-   "premiereJP": "2026-09-30",
-   "studio": "M.S.C",
-   "agency": "曼迪",
-   "official": "http://tenipuri.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4.2,
-   "popularity": 6634,
-   "inQuarterly": true,
-   "anilistId": 199068,
-   "anilistUrl": "https://anilist.co/anime/199068",
-   "totalEpisodes": null,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Sports"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1797433200,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
-   "anilistLinks": [
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ"
-    },
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/G65VP3106/the-prince-of-tennis-ii"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ",
-     "kind": "official"
-    },
-    {
-     "name": "曼迪傳播 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9B%BC%E8%BF%AA%20%E6%96%B0%E7%B6%B2%E7%90%83%E7%8E%8B%E5%AD%90%20U-17%20WORLD%20CUP%20%E4%B8%96%E7%95%8C%E7%9B%83%E6%B1%BA%E8%B3%BD%E6%88%90%E5%93%A1%E6%B1%BA%E5%AE%9A%E6%88%B0",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-08"
   },
   {
    "detail": {
@@ -4178,8 +3982,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797435900,
-    "episode": 11
+    "airingAt": 1798040700,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
    "anilistLinks": [
@@ -4264,8 +4068,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797435000,
-    "episode": 11
+    "airingAt": 1798039800,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
    "anilistLinks": [
@@ -4414,7 +4218,7 @@
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
    "latestEpisode": "第10集",
    "onAniGamer": true,
-   "rating": 4.2,
+   "rating": 4.3,
    "popularity": 25233,
    "inQuarterly": true,
    "anilistId": 212503,
@@ -6343,8 +6147,13 @@
      "airingAt": 1799157600,
      "episode": 1
     },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-UNsERPORVGfJ.jpg",
-    "anilistLinks": [],
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-YfDpYySkg9ZM.jpg",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00371857/marriagetoxin"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-05"
@@ -6723,7 +6532,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-07"
@@ -6786,7 +6600,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-07"
@@ -6852,7 +6671,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-07"
@@ -8242,7 +8066,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-10"
@@ -8435,14 +8264,15 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1,
+    "popularity": 2,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 198728,
     "anilistUrl": "https://anilist.co/anime/198728",
     "totalEpisodes": 13,
     "genres": [
-     "Action"
+     "Action",
+     "Slice of Life"
     ],
     "format": "TV",
     "nextAiring": {
@@ -8450,7 +8280,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
     "sites": [
      {
       "name": "木棉花 YouTube",
@@ -8583,7 +8418,12 @@
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-CDL87KmAgfe8.png",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-10"

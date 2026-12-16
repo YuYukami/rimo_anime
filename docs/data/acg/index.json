@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-16T09:52:55.614Z",
- "nextPage": 205,
+ "updatedAt": "2026-12-16T20:03:11.132Z",
+ "nextPage": 255,
  "totalPages": 565,
  "complete": false,
- "oldest": "2018-04-02",
- "detailMissing": 1726,
+ "oldest": "1999-07-03",
+ "detailMissing": 2230,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -25,10 +25,19 @@
   "2022-FALL",
   "2022-SUMMER",
   "2022-SPRING",
-  "2022-WINTER"
+  "2022-WINTER",
+  "2021-FALL",
+  "2021-SUMMER",
+  "2021-SPRING",
+  "2021-WINTER",
+  "2020-FALL",
+  "2020-SUMMER"
  ],
  "years": {
-  "2018": 247,
+  "1999": 1,
+  "2016": 293,
+  "2017": 307,
+  "2018": 336,
   "2019": 314,
   "2020": 266,
   "2021": 336,
@@ -39,8 +48,12 @@
   "2026": 332
  },
  "seasons": {
-  "2019-SUMMER": 70,
+  "2018-FALL": 85,
+  "2018-SUMMER": 88,
+  "2018-SPRING": 85,
+  "2018-WINTER": 78,
   "2019-FALL": 84,
+  "2019-SUMMER": 70,
   "2019-SPRING": 79,
   "2019-WINTER": 81,
   "2020-FALL": 82,
@@ -71,8 +84,14 @@
   "2026-SUMMER": 91,
   "2026-SPRING": 80,
   "2026-WINTER": 76,
-  "2018-FALL": 85,
-  "2018-SUMMER": 88,
-  "2018-SPRING": 74
+  "2017-FALL": 77,
+  "2017-SUMMER": 80,
+  "2017-SPRING": 81,
+  "2017-WINTER": 69,
+  "2016-FALL": 94,
+  "2016-SUMMER": 76,
+  "2016-SPRING": 78,
+  "2016-WINTER": 45,
+  "1999-SUMMER": 1
  }
 }
