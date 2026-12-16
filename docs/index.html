@@ -41,6 +41,13 @@
       </select>
       <button class="btn" id="btn-add" type="button">＋ 搜尋 / 手動新增</button>
     </section>
+    <details class="tag-panel" id="tag-panel">
+      <summary>分類篩選 <span id="tag-summary" class="tag-summary"></span></summary>
+      <div class="tag-row"><span class="tag-label">屬性</span><div class="tag-chips" id="chips-tags" data-kind="tags"></div></div>
+      <div class="tag-row"><span class="tag-label">形式</span><div class="tag-chips" id="chips-format" data-kind="format"></div></div>
+      <div class="tag-row"><span class="tag-label">分級</span><div class="tag-chips" id="chips-rating" data-kind="rating"></div></div>
+      <p class="hint">屬性可以複選（要同時符合）。還沒有分類資料的作品，選了條件後就不會出現；資料會隨每天的更新陸續補齊。</p>
+    </details>
     <p class="meta" id="meta"></p>
     <div id="grid" class="grid" aria-live="polite"></div>
     <p id="empty" class="empty" hidden></p>

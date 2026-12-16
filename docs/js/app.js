@@ -1,6 +1,7 @@
 import * as store from './store.js';
 import { buildSites, netflixSearch, youtubePlaylistUrl, aniRefUrl } from './sites.js';
 import { normTitle, findPlaylists, sameTitle } from './match.js';
+import { TAGS, FORMATS, RATINGS, classify } from './classify.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -14,6 +15,7 @@ const state = {
   sort: { season: 'date', towatch: 'added', watched: 'added' },
   season: null, // season.json
   seasonById: new Map(),
+  cats: { tags: new Set(), format: '', rating: '' }, // 分類篩選
   seasonKey: 'current', // current＝本季、next＝下季預告、YYYY-SEASON＝往期（來自動畫瘋目錄）
   viewById: new Map(), // 目前新番頁顯示中的作品（加入待看時用）
   pastCache: new Map(),
@@ -385,6 +387,10 @@ function archiveToItem(r) {
     titleEn: r.e || '',
     cover: r.c,
     genre: r.g || '',
+    genres: r.gn || [],
+    format: r.fm || '',
+    broadcast: r.bc || '',
+    ageRating: r.rt || '',
     premiere: r.d,
     studio: r.st || cat?.s || '',
     agency,
@@ -506,6 +512,56 @@ function searchAll(q) {
   return [...out.values()];
 }
 
+// ---------- 分類篩選 ----------
+function passesCats(a) {
+  const { tags, format, rating } = state.cats;
+  if (!tags.size && !format && !rating) return true;
+  const c = classify(a);
+  for (const t of tags) if (!c.tags.has(t)) return false;
+  if (format && c.format !== format) return false;
+  if (rating && c.rating !== rating) return false;
+  return true;
+}
+
+/** 依目前的作品清單畫出各分類按鈕（含數量） */
+function renderCatChips(base) {
+  const count = { tags: new Map(), format: new Map(), rating: new Map() };
+  for (const a of base) {
+    const c = classify(a);
+    for (const t of c.tags) count.tags.set(t, (count.tags.get(t) || 0) + 1);
+    if (c.format) count.format.set(c.format, (count.format.get(c.format) || 0) + 1);
+    if (c.rating) count.rating.set(c.rating, (count.rating.get(c.rating) || 0) + 1);
+  }
+  const { tags, format, rating } = state.cats;
+  const chip = (kind, value, label, pressed, n) =>
+    `<button type="button" class="tag-chip" data-kind="${kind}" data-value="${esc(value)}" aria-pressed="${pressed}"${
+      !pressed && value && !n ? ' disabled' : ''
+    }>${esc(label)}${value ? `<small>${n || 0}</small>` : ''}</button>`;
+  $('#chips-tags').innerHTML =
+    chip('tags', '', '全部', !tags.size) + TAGS.map((t) => chip('tags', t, t, tags.has(t), count.tags.get(t))).join('');
+  $('#chips-format').innerHTML =
+    chip('format', '', '全部', !format) + FORMATS.map((f) => chip('format', f, f, format === f, count.format.get(f))).join('');
+  $('#chips-rating').innerHTML =
+    chip('rating', '', '全部', !rating) +
+    RATINGS.map((r) => chip('rating', r, r === '普遍' || r === '保護' ? `${r}級` : r, rating === r, count.rating.get(r))).join('');
+  const parts = [[...tags].join('＋'), format, rating && `${rating}${rating.length <= 2 ? '級' : ''}`].filter(Boolean);
+  $('#tag-summary').textContent = parts.length ? `（${parts.join('・')}）` : '';
+}
+
+$('#tag-panel').addEventListener('click', (e) => {
+  const btn = e.target.closest('button.tag-chip');
+  if (!btn || btn.disabled) return;
+  const { kind, value } = btn.dataset;
+  if (kind === 'tags') {
+    if (!value) state.cats.tags.clear();
+    else if (state.cats.tags.has(value)) state.cats.tags.delete(value);
+    else state.cats.tags.add(value);
+  } else {
+    state.cats[kind] = state.cats[kind] === value ? '' : value;
+  }
+  render();
+});
+
 /** 目前要顯示哪些作品 */
 function seasonView() {
   const s = state.season;
@@ -562,6 +618,7 @@ function render() {
   $('#count-watched').textContent = watched.length;
 
   $('#season-filters').hidden = state.tab !== 'season';
+  $('#tag-panel').hidden = state.tab !== 'season';
   $('#sort').value = state.sort[state.tab];
   $$('#sort option').forEach((o) => {
     o.hidden = state.tab === 'season' ? o.value === 'added' : o.value === 'popular';
@@ -576,6 +633,8 @@ function render() {
     list = seasonItems.filter(
       (a) => (!onlyTW || a.taiwan) && (!onlyAni || a.onAniGamer) && (!hideListed || !store.get(a.id)) && (view.search || matchesQuery(a, state.q))
     );
+    renderCatChips(list);
+    list = list.filter(passesCats);
     if (!view.search) list.sort(sorter(state.sort.season));
     const total = list.length;
     if (view.search && total > SEARCH_LIMIT) list = list.slice(0, SEARCH_LIMIT);

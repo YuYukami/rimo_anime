@@ -115,6 +115,7 @@ export async function fetchAcgDetail(sn) {
     cover: absUrl($('#ACG-box1pic img').attr('src'), ACG),
     genre: info['作品類型'] || '',
     broadcast: info['播映方式'] || '',
+    ageRating: info['作品分級'] || '',
     premiereJP: date(info['當地首播']),
     premiereTW: date(info['台灣首播']),
     episodes: info['播出集數'] || '',

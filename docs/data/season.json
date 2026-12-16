@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:54:38.285Z",
+ "generatedAt": "2026-12-16T01:58:51.501Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -13,6 +13,1060 @@
  "items": [
   {
    "detail": {
+    "acgSn": "142294",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
+    "title": "殺手旅店",
+    "titleJa": "ホテル・インヒューマンズ",
+    "titleEn": "HOTEL INHUMANS",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2025-07-06",
+    "premiereTW": "2025-07-06",
+    "episodes": "",
+    "studio": "Bridge、AISLE",
+    "agency": "羚邦",
+    "official": "https://hotel-inhumans.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=44034",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "113845",
+   "id": "acg-142294",
+   "acgSn": "142294",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=142294",
+   "title": "殺手旅店",
+   "titleJa": "ホテル・インヒューマンズ",
+   "titleEn": "HOTEL INHUMANS",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000142294.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2025-07-06",
+   "premiereJP": "2025-07-06",
+   "studio": "Bridge、AISLE",
+   "agency": "羚邦",
+   "official": "https://hotel-inhumans.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 184034,
+   "anilistUrl": "https://anilist.co/anime/184034",
+   "totalEpisodes": 13,
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184034-gjIi5TIHJpZv.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52983",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjWATZTieze6DkSUxWjo5dG",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-07-06"
+  },
+  {
+   "detail": {
+    "acgSn": "141062",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
+    "title": "野生的大魔王出現了！",
+    "titleJa": "野生のラスボスが現れた！",
+    "titleEn": "A wild last boss appeared!",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2025-09-27",
+    "premiereTW": "2025-09-27",
+    "episodes": "",
+    "studio": "WAO World",
+    "agency": "回歸線娛樂",
+    "official": "https://www.lastboss-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45568",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "113895",
+   "id": "acg-141062",
+   "acgSn": "141062",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141062",
+   "title": "野生的大魔王出現了！",
+   "titleJa": "野生のラスボスが現れた！",
+   "titleEn": "A wild last boss appeared!",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2025-09-27",
+   "premiereJP": "2025-09-27",
+   "studio": "WAO World",
+   "agency": "回歸線娛樂",
+   "official": "https://www.lastboss-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 180523,
+   "anilistUrl": "https://anilist.co/anime/180523",
+   "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "ONA",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180523-FjvW1XByUNMK.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53068",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-",
+     "kind": "official"
+    },
+    {
+     "name": "回歸線娛樂（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8F%BE%E4%BA%86%EF%BC%81",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-09-27"
+  },
+  {
+   "detail": {
+    "acgSn": "140852",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
+    "title": "彈珠汽水瓶裡的千歲同學",
+    "titleJa": "千歳くんはラムネ瓶のなか",
+    "titleEn": "Chitose Is in the Ramune Bottle",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2025-10-07",
+    "premiereTW": "2025-10-07",
+    "episodes": "",
+    "studio": "feel.",
+    "agency": "羚邦",
+    "official": "https://chiramune.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=45591",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "113878",
+   "id": "acg-140852",
+   "acgSn": "140852",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140852",
+   "title": "彈珠汽水瓶裡的千歲同學",
+   "titleJa": "千歳くんはラムネ瓶のなか",
+   "titleEn": "Chitose Is in the Ramune Bottle",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000140852.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2025-10-07",
+   "premiereJP": "2025-10-07",
+   "studio": "feel.",
+   "agency": "羚邦",
+   "official": "https://chiramune.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53170",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 180082,
+   "anilistUrl": "https://anilist.co/anime/180082",
+   "totalEpisodes": 13,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180082-IZAlf06G2VVm.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2247268"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53170",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2247268",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLxSscENEp7Jgz0nvNyM-z3UVzYpGY70Et",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2025-10-07"
+  },
+  {
+   "detail": {
+    "acgSn": "141989",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
+    "title": "拉拉熊",
+    "titleJa": "リラックマ",
+    "titleEn": "Rilakkuma",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "ageRating": "普遍級",
+    "premiereJP": "2026-04-04",
+    "premiereTW": "2026-04-04",
+    "episodes": "",
+    "studio": "Production I.G",
+    "agency": "木棉花",
+    "official": "https://rilakkuma-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48430",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114053",
+   "id": "acg-141989",
+   "acgSn": "141989",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141989",
+   "title": "拉拉熊",
+   "titleJa": "リラックマ",
+   "titleEn": "Rilakkuma",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/89/0000141989.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "ageRating": "普遍級",
+   "premiereTW": "2026-04-04",
+   "premiereJP": "2026-04-04",
+   "studio": "Production I.G",
+   "agency": "木棉花",
+   "official": "https://rilakkuma-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
+   "latestEpisode": "第36集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 183231,
+   "anilistUrl": "https://anilist.co/anime/183231",
+   "totalEpisodes": null,
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "format": "TV_SHORT",
+   "nextAiring": {
+    "airingAt": 1797639960,
+    "episode": 37
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00374493/rilakkuma"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLrNN1YufWexxShPaboLMvvD7uZdqFGFDm"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53014",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLVX7FeuKaWWI",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-04"
+  },
+  {
+   "detail": {
+    "acgSn": "144286",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
+    "title": "魔法姊妹露露特莉莉",
+    "titleJa": "魔法の姉妹ルルットリリィ",
+    "titleEn": "Magical Sisters LuluttoLilly",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+    "genre": "其他",
+    "broadcast": "電視",
+    "ageRating": "保護級",
+    "premiereJP": "2026-04-05",
+    "premiereTW": "2026-04-05",
+    "episodes": "",
+    "studio": "Studio Pierrot",
+    "agency": "羚邦",
+    "official": "https://www.luluttolilly.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48445",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114028",
+   "id": "acg-144286",
+   "acgSn": "144286",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144286",
+   "title": "魔法姊妹露露特莉莉",
+   "titleJa": "魔法の姉妹ルルットリリィ",
+   "titleEn": "Magical Sisters LuluttoLilly",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144286.JPG",
+   "genre": "其他",
+   "broadcast": "電視",
+   "ageRating": "保護級",
+   "premiereTW": "2026-04-05",
+   "premiereJP": "2026-04-05",
+   "studio": "Studio Pierrot",
+   "agency": "羚邦",
+   "official": "https://www.luluttolilly.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 178749,
+   "anilistUrl": "https://anilist.co/anime/178749",
+   "totalEpisodes": 12,
+   "genres": [
+    "Mahou Shoujo",
+    "Music"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178749-2TRwfr1T7jzI.jpg",
+   "anilistLinks": [
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53003",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%AD%94%E6%B3%95%E5%A7%8A%E5%A6%B9%E9%9C%B2%E9%9C%B2%E7%89%B9%E8%8E%89%E8%8E%89",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-05"
+  },
+  {
+   "detail": {
+    "acgSn": "139432",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
+    "title": "鑽石王牌 act2 第二季",
+    "titleJa": "ダイヤのA actⅡ -Second Season-",
+    "titleEn": "Ace of the Diamond actII -Second Season-",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
+    "genre": "運動競技",
+    "broadcast": "電視",
+    "ageRating": "普遍級",
+    "premiereJP": "2026-04-05",
+    "premiereTW": "2026-04-05",
+    "episodes": "",
+    "studio": "OLM Team Yoshioka",
+    "agency": "木棉花",
+    "official": "https://diaace.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48442",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114047",
+   "id": "acg-139432",
+   "acgSn": "139432",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=139432",
+   "title": "鑽石王牌 act2 第二季",
+   "titleJa": "ダイヤのA actⅡ -Second Season-",
+   "titleEn": "Ace of the Diamond actII -Second Season-",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/32/0000139432.JPG",
+   "genre": "運動競技",
+   "broadcast": "電視",
+   "ageRating": "普遍級",
+   "premiereTW": "2026-04-05",
+   "premiereJP": "2026-04-05",
+   "studio": "OLM Team Yoshioka",
+   "agency": "木棉花",
+   "official": "https://diaace.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 213658,
+   "anilistUrl": "https://anilist.co/anime/213658",
+   "totalEpisodes": null,
+   "genres": [
+    "Sports"
+   ],
+   "format": "TV",
+   "nextAiring": {
+    "airingAt": 1797755400,
+    "episode": 11
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53005",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfrEG6SwZldtQ0ji-61uhuOx",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-05"
+  },
+  {
+   "detail": {
+    "acgSn": "141776",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
+    "title": "夜櫻家大作戰 第二季",
+    "titleJa": "夜桜さんちの大作戦 第2期",
+    "titleEn": "Mission: Yozakura Family Season 2",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
+    "genre": "社會寫實",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2026-04-12",
+    "premiereTW": "2026-04-12",
+    "episodes": "",
+    "studio": "SILVER LINK.",
+    "agency": "木棉花",
+    "official": "https://mission-yozakura-family.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=48566",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114050",
+   "id": "acg-141776",
+   "acgSn": "141776",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141776",
+   "title": "夜櫻家大作戰 第二季",
+   "titleJa": "夜桜さんちの大作戦 第2期",
+   "titleEn": "Mission: Yozakura Family Season 2",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/76/0000141776.JPG",
+   "genre": "社會寫實",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2026-04-12",
+   "premiereJP": "2026-04-12",
+   "studio": "SILVER LINK.",
+   "agency": "木棉花",
+   "official": "https://mission-yozakura-family.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
+   "latestEpisode": "第49集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 182578,
+   "anilistUrl": "https://anilist.co/anime/182578",
+   "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182578-Te8W0EwesgrS.jpg",
+   "anilistLinks": [
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
+    },
+    {
+     "site": "Hulu",
+     "url": "https://www.hulu.com/series/mission-yozakura-family-ac689bea-f955-4d95-8693-7b87b5a309cb"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53007",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfrDTBsbdtPEx2tXf4QI6_yE",
+     "kind": "official"
+    },
+    {
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-04-12"
+  },
+  {
+   "detail": {
+    "acgSn": "141262",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
+    "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+    "titleJa": "追放された転生重騎士はゲーム知識で無双する",
+    "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2026-07-02",
+    "premiereTW": "2026-07-02",
+    "episodes": "",
+    "studio": "GoHands",
+    "agency": "木棉花",
+    "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49963",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114118",
+   "id": "acg-141262",
+   "acgSn": "141262",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=141262",
+   "title": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+   "titleJa": "追放された転生重騎士はゲーム知識で無双する",
+   "titleEn": "The Exiled Heavy Knight Knows How to Game the System",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141262.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2026-07-02",
+   "premiereJP": "2026-07-02",
+   "studio": "GoHands",
+   "agency": "木棉花",
+   "official": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 180136,
+   "anilistUrl": "https://anilist.co/anime/180136",
+   "totalEpisodes": 26,
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "format": "TV",
+   "nextAiring": {
+    "airingAt": 1797521160,
+    "episode": 25
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/media/2411725"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/a5a0t3nwm1"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52969",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLJXHK7jRKpvs",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/media/2411725",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-02"
+  },
+  {
+   "detail": {
+    "acgSn": "148591",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
+    "title": "我家的弟弟們真是讓您費心了",
+    "titleJa": "うちの弟どもがすみません",
+    "titleEn": "Please Excuse My Younger Brothers",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2026-07-03",
+    "premiereTW": "2026-07-04",
+    "episodes": "",
+    "studio": "Lay-duce",
+    "agency": "羚邦",
+    "official": "https://uchioto-anime.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49951",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114133",
+   "id": "acg-148591",
+   "acgSn": "148591",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148591",
+   "title": "我家的弟弟們真是讓您費心了",
+   "titleJa": "うちの弟どもがすみません",
+   "titleEn": "Please Excuse My Younger Brothers",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000148591.JPG",
+   "genre": "溫馨",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2026-07-04",
+   "premiereJP": "2026-07-03",
+   "studio": "Lay-duce",
+   "agency": "羚邦",
+   "official": "https://uchioto-anime.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
+   "latestEpisode": "第23集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 203490,
+   "anilistUrl": "https://anilist.co/anime/203490",
+   "totalEpisodes": 24,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "format": "TV",
+   "nextAiring": {
+    "airingAt": 1797606000,
+    "episode": 24
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00371926/"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53017",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%88%91%E5%AE%B6%E7%9A%84%E5%BC%9F%E5%BC%9F%E5%80%91%E7%9C%9F%E6%98%AF%E8%AE%93%E6%82%A8%E8%B2%BB%E5%BF%83%E4%BA%86",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-04"
+  },
+  {
+   "detail": {
+    "acgSn": "150959",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
+    "title": "超人力霸王狄奧",
+    "titleJa": "ウルトラマンテオ",
+    "titleEn": "ULTRAMAN TEO",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "ageRating": "保護級",
+    "premiereJP": "2026-07-04",
+    "premiereTW": "2026-07-05",
+    "episodes": "",
+    "studio": "圓谷製作",
+    "agency": "野獸國",
+    "official": "https://m-78.jp/videoworks/ultraman-teo/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=49860",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114111",
+   "id": "acg-150959",
+   "acgSn": "150959",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150959",
+   "title": "超人力霸王狄奧",
+   "titleJa": "ウルトラマンテオ",
+   "titleEn": "ULTRAMAN TEO",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150959.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "ageRating": "保護級",
+   "premiereTW": "2026-07-05",
+   "premiereJP": "2026-07-04",
+   "studio": "圓谷製作",
+   "agency": "野獸國",
+   "official": "https://m-78.jp/videoworks/ultraman-teo/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
+   "latestEpisode": "第22集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53009",
+     "kind": "official"
+    },
+    {
+     "name": "野獸國（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E9%87%8E%E7%8D%B8%E5%9C%8B%20%E8%B6%85%E4%BA%BA%E5%8A%9B%E9%9C%B8%E7%8E%8B%E7%8B%84%E5%A5%A7",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-05"
+  },
+  {
+   "detail": {
+    "acgSn": "149879",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
+    "title": "赤河戀影",
+    "titleJa": "天は赤い河のほとり",
+    "titleEn": "Red River",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2026-07-07",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "龍之子",
+    "agency": "回歸線娛樂",
+    "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52124",
+    "aniEpisodes": 13
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114236",
+   "id": "acg-149879",
+   "acgSn": "149879",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149879",
+   "title": "赤河戀影",
+   "titleJa": "天は赤い河のほとり",
+   "titleEn": "Red River",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000149879.JPG",
+   "genre": "戀愛",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "",
+   "premiereJP": "2026-07-07",
+   "studio": "龍之子",
+   "agency": "回歸線娛樂",
+   "official": "https://www.vap.co.jp/sorahaakaikawanohotori/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53168",
+   "latestEpisode": "第24集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 207809,
+   "anilistUrl": "https://anilist.co/anime/207809",
+   "totalEpisodes": 24,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00378099/red-river"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53168",
+     "kind": "official"
+    },
+    {
+     "name": "回歸線娛樂（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E8%B5%A4%E6%B2%B3%E6%88%80%E5%BD%B1",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-07-07"
+  },
+  {
+   "detail": {
+    "acgSn": "152891",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
+    "title": "假面騎士 MY-TH",
+    "titleJa": "仮面ライダーマイス",
+    "titleEn": "Kamen Rider MY-TH",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
+    "genre": "其他",
+    "broadcast": "電視",
+    "ageRating": "保護級",
+    "premiereJP": "2026-09-06",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "テレビ朝日・東映・ADKエモーションズ",
+    "agency": "木棉花",
+    "official": "https://www.kamen-rider-official.com/my-th/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51859",
+    "aniEpisodes": 10
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114185",
+   "id": "acg-152891",
+   "acgSn": "152891",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152891",
+   "title": "假面騎士 MY-TH",
+   "titleJa": "仮面ライダーマイス",
+   "titleEn": "Kamen Rider MY-TH",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000152891.JPG",
+   "genre": "其他",
+   "broadcast": "電視",
+   "ageRating": "保護級",
+   "premiereTW": "",
+   "premiereJP": "2026-09-06",
+   "studio": "テレビ朝日・東映・ADKエモーションズ",
+   "agency": "木棉花",
+   "official": "https://www.kamen-rider-official.com/my-th/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53189",
+   "latestEpisode": "第10集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53189",
+     "kind": "official"
+    },
+    {
+     "name": "木棉花 YouTube",
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%81%87%E9%9D%A2%E9%A8%8E%E5%A3%AB%20MY-TH",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-09-06"
+  },
+  {
+   "detail": {
+    "acgSn": "143064",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
+    "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
+    "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
+    "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereJP": "2026-09-27",
+    "premiereTW": "2026-09-27",
+    "episodes": "",
+    "studio": "GeyeG Pictures",
+    "agency": "羚邦",
+    "official": "https://kanteiskill.com/",
+    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51574",
+    "aniEpisodes": 12
+   },
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "aniAnimeSn": "114215",
+   "id": "acg-143064",
+   "acgSn": "143064",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=143064",
+   "title": "轉生貴族憑鑑定技能扭轉人生 第三季",
+   "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
+   "titleEn": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000143064.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "ageRating": "輔12級",
+   "premiereTW": "2026-09-27",
+   "premiereJP": "2026-09-27",
+   "studio": "GeyeG Pictures",
+   "agency": "羚邦",
+   "official": "https://kanteiskill.com/",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
+   "latestEpisode": "第36集",
+   "onAniGamer": true,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": false,
+   "anilistId": 185756,
+   "anilistUrl": "https://anilist.co/anime/185756",
+   "totalEpisodes": 12,
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
+   "nextAiring": null,
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world"
+    },
+    {
+     "site": "iQ",
+     "url": "https://www.iq.com/album/onlibp0le1"
+    },
+    {
+     "site": "Bilibili TV",
+     "url": "https://www.bilibili.tv/en/media/2432255"
+    },
+    {
+     "site": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY"
+    }
+   ],
+   "sites": [
+    {
+     "name": "巴哈姆特動畫瘋",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52993",
+     "kind": "official"
+    },
+    {
+     "name": "Ani-One YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
+     "kind": "official"
+    },
+    {
+     "name": "bilibili",
+     "url": "https://www.bilibili.tv/en/media/2432255",
+     "kind": "official"
+    },
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY",
+     "kind": "official"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-09-27"
+  },
+  {
+   "detail": {
     "acgSn": "129331",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=129331",
     "title": "轉生就是劍 第二季",
@@ -21,6 +1075,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-09-30",
     "premiereTW": "2026-09-30",
     "episodes": "",
@@ -30,7 +1085,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114195",
    "id": "acg-129331",
    "acgSn": "129331",
@@ -41,20 +1096,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000129331.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-09-30",
    "premiereJP": "2026-09-30",
    "studio": "C2C",
    "agency": "羚邦",
    "official": "https://tenken-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 61887,
+   "popularity": 61957,
    "inQuarterly": true,
    "anilistId": 159042,
    "anilistUrl": "https://anilist.co/anime/159042",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797435000,
     "episode": 12
@@ -85,7 +1147,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51689",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53049",
      "kind": "official"
     },
     {
@@ -122,6 +1184,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "輔15級",
     "premiereJP": "2026-10-01",
     "premiereTW": "2026-10-01",
     "episodes": "",
@@ -131,7 +1194,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114196",
    "id": "acg-149355",
    "acgSn": "149355",
@@ -142,12 +1205,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
    "genre": "社會寫實",
    "broadcast": "電視",
+   "ageRating": "輔15級",
    "premiereTW": "2026-10-01",
    "premiereJP": "2026-10-01",
    "studio": "Passione",
    "agency": "羚邦",
    "official": "https://fxkurumi-info.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -156,6 +1220,11 @@
    "anilistId": 206401,
    "anilistUrl": "https://anilist.co/anime/206401",
    "totalEpisodes": 12,
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797510600,
     "episode": 12
@@ -174,7 +1243,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52965",
      "kind": "official"
     },
     {
@@ -201,6 +1270,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-01",
     "premiereTW": "2026-10-01",
     "episodes": "",
@@ -210,7 +1280,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-152869",
    "acgSn": "152869",
@@ -221,6 +1291,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
    "genre": "青春校園",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "2026-10-01",
    "premiereJP": "2026-10-01",
    "studio": "Studio KAI",
@@ -235,6 +1306,13 @@
    "anilistId": 213805,
    "anilistUrl": "https://anilist.co/anime/213805",
    "totalEpisodes": 13,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797519360,
     "episode": 12
@@ -266,6 +1344,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-01",
     "premiereTW": "2026-10-02",
     "episodes": "",
@@ -275,7 +1354,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114198",
    "id": "acg-151577",
    "acgSn": "151577",
@@ -286,12 +1365,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-02",
    "premiereJP": "2026-10-01",
    "studio": "Imagica Infos、Imageworks Studio",
    "agency": "羚邦",
    "official": "https://animationid.com/kizudarakeseijo2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 3.9,
@@ -300,6 +1380,11 @@
    "anilistId": 212144,
    "anilistUrl": "https://anilist.co/anime/212144",
    "totalEpisodes": null,
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797519600,
     "episode": 12
@@ -314,7 +1399,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52975",
      "kind": "official"
     },
     {
@@ -341,6 +1426,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000139962.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-02",
     "premiereTW": "",
     "episodes": "",
@@ -350,7 +1436,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-139962",
    "acgSn": "139962",
@@ -361,6 +1447,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000139962.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-02",
    "studio": "LIDENFILMS",
@@ -392,6 +1479,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000147879.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-02",
     "premiereTW": "",
     "episodes": "",
@@ -401,7 +1489,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-147879",
    "acgSn": "147879",
@@ -412,6 +1500,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/79/0000147879.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-02",
    "studio": "OLM",
@@ -426,6 +1515,11 @@
    "anilistId": 195516,
    "anilistUrl": "https://anilist.co/anime/195516",
    "totalEpisodes": 12,
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797602400,
     "episode": 12
@@ -461,6 +1555,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000149010.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-02",
     "premiereTW": "",
     "episodes": "",
@@ -470,7 +1565,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-149010",
    "acgSn": "149010",
@@ -481,6 +1576,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000149010.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-02",
    "studio": "新銳動畫",
@@ -495,6 +1591,10 @@
    "anilistId": 194207,
    "anilistUrl": "https://anilist.co/anime/194207",
    "totalEpisodes": 26,
+   "genres": [
+    "Comedy"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797586800,
     "episode": 12
@@ -515,6 +1615,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000152125.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-02",
     "premiereTW": "",
     "episodes": "",
@@ -524,7 +1625,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-152125",
    "acgSn": "152125",
@@ -535,6 +1636,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000152125.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-02",
    "studio": "J.C.STAFF",
@@ -549,6 +1651,13 @@
    "anilistId": 212888,
    "anilistUrl": "https://anilist.co/anime/212888",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "format": "ONA",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
    "anilistLinks": [
@@ -571,6 +1680,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000154970.WEBP",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-02",
     "premiereTW": "",
     "episodes": "",
@@ -580,7 +1690,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-154970",
    "acgSn": "154970",
@@ -591,6 +1701,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000154970.WEBP",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-02",
    "studio": "スタジオマスケット",
@@ -616,6 +1727,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000150697.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-02",
     "premiereTW": "2026-10-03",
     "episodes": "",
@@ -625,7 +1737,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114199",
    "id": "acg-150697",
    "acgSn": "150697",
@@ -636,12 +1748,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/97/0000150697.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-02",
    "studio": "雲雀工作室",
    "agency": "REMOW",
    "official": "https://tougenanki-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.6,
@@ -650,6 +1763,12 @@
    "anilistId": 204650,
    "anilistUrl": "https://anilist.co/anime/204650",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Mystery",
+    "Supernatural"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797604200,
     "episode": 12
@@ -680,7 +1799,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51696",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53019",
      "kind": "official"
     },
     {
@@ -722,6 +1841,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000141345.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "24",
@@ -731,7 +1851,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-141345",
    "acgSn": "141345",
@@ -742,6 +1862,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000141345.JPG",
    "genre": "社會寫實",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "Atra",
@@ -756,6 +1877,12 @@
    "anilistId": 180894,
    "anilistUrl": "https://anilist.co/anime/180894",
    "totalEpisodes": 12,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797681600,
     "episode": 12
@@ -791,6 +1918,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "",
@@ -798,9 +1926,9 @@
     "agency": "羚邦",
     "official": "https://suikoden-anime.com",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114204",
    "id": "acg-144043",
    "acgSn": "144043",
@@ -811,23 +1939,30 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000144043.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "KONAMI animation",
    "agency": "羚邦",
    "official": "https://suikoden-anime.com",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53175",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.2,
-   "popularity": 8595,
+   "popularity": 8616,
    "inQuarterly": true,
    "anilistId": 187316,
    "anilistUrl": "https://anilist.co/anime/187316",
    "totalEpisodes": 23,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797345000,
-    "episode": 11
+    "airingAt": 1797949800,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
    "anilistLinks": [
@@ -851,7 +1986,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51775",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53175",
      "kind": "official"
     },
     {
@@ -878,6 +2013,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000144110.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "",
@@ -887,7 +2023,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
     "aniEpisodes": 12
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114205",
    "id": "acg-144110",
    "acgSn": "144110",
@@ -898,12 +2034,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/10/0000144110.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "FelixFilm",
    "agency": "木棉花",
    "official": "https://daiseijo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "rating": 4.8,
@@ -912,6 +2049,12 @@
    "anilistId": 187402,
    "anilistUrl": "https://anilist.co/anime/187402",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797685200,
     "episode": 13
@@ -938,7 +2081,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51772",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53065",
      "kind": "official"
     },
     {
@@ -970,6 +2113,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "",
@@ -979,7 +2123,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114206",
    "id": "acg-146146",
    "acgSn": "146146",
@@ -990,20 +2134,26 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/46/0000146146.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "Studio Pierrot",
    "agency": "曼迪",
    "official": "https://bclover.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
-   "latestEpisode": "第11集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
+   "latestEpisode": "第181集",
    "onAniGamer": true,
    "rating": 5,
-   "popularity": 45876,
+   "popularity": 45977,
    "inQuarterly": true,
    "anilistId": 195604,
    "anilistUrl": "https://anilist.co/anime/195604",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797688800,
     "episode": 12
@@ -1026,7 +2176,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51777",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53071",
      "kind": "official"
     },
     {
@@ -1053,6 +2203,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147353.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "12",
@@ -1062,7 +2213,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-147353",
    "acgSn": "147353",
@@ -1073,6 +2224,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147353.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "STUDIO COMET",
@@ -1087,6 +2239,14 @@
    "anilistId": 199007,
    "anilistUrl": "https://anilist.co/anime/199007",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror",
+    "Mystery",
+    "Supernatural"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797690600,
     "episode": 11
@@ -1112,6 +2272,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
     "genre": "幽默搞笑",
     "broadcast": "電視",
+    "ageRating": "保護級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-03",
     "episodes": "",
@@ -1121,7 +2282,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114201",
    "id": "acg-149012",
    "acgSn": "149012",
@@ -1132,12 +2293,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/12/0000149012.JPG",
    "genre": "幽默搞笑",
    "broadcast": "電視",
+   "ageRating": "保護級",
    "premiereTW": "2026-10-03",
    "premiereJP": "2026-10-03",
    "studio": "BN Pictures",
    "agency": "曼迪",
    "official": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
@@ -1146,6 +2308,11 @@
    "anilistId": 216557,
    "anilistUrl": "https://anilist.co/anime/216557",
    "totalEpisodes": null,
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797640200,
     "episode": 12
@@ -1164,7 +2331,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51764",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53011",
      "kind": "official"
     },
     {
@@ -1191,6 +2358,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000150518.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-03",
     "premiereTW": "",
     "episodes": "",
@@ -1200,7 +2368,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-150518",
    "acgSn": "150518",
@@ -1211,6 +2379,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000150518.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-03",
    "studio": "朝日電視台、新銳動畫",
@@ -1225,6 +2394,8 @@
    "anilistId": 209709,
    "anilistUrl": "https://anilist.co/anime/209709",
    "totalEpisodes": null,
+   "genres": [],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797665340,
     "episode": 12
@@ -1256,6 +2427,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/08/0000150608.JPG",
     "genre": "運動競技",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-03",
     "premiereTW": "",
     "episodes": "",
@@ -1265,7 +2437,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-150608",
    "acgSn": "150608",
@@ -1276,6 +2448,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/08/0000150608.JPG",
    "genre": "運動競技",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-03",
    "studio": "MAPPA",
@@ -1307,6 +2480,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000152041.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-03",
     "premiereTW": "",
     "episodes": "20",
@@ -1316,7 +2490,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-152041",
    "acgSn": "152041",
@@ -1327,6 +2501,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000152041.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-03",
    "studio": "J.C.STAFF",
@@ -1341,6 +2516,12 @@
    "anilistId": 212799,
    "anilistUrl": "https://anilist.co/anime/212799",
    "totalEpisodes": 20,
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797672300,
     "episode": 11
@@ -1377,6 +2558,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000135738.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1386,7 +2568,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
     "aniEpisodes": 12
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114208",
    "id": "acg-135738",
    "acgSn": "135738",
@@ -1397,20 +2579,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000135738.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-03",
    "studio": "WHITE FOX",
    "agency": "回歸線娛樂",
    "official": "https://majieku.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 43538,
+   "popularity": 43655,
    "inQuarterly": true,
    "anilistId": 169581,
    "anilistUrl": "https://anilist.co/anime/169581",
    "totalEpisodes": 13,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797692400,
     "episode": 13
@@ -1425,7 +2616,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51781",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53077",
      "kind": "official"
     },
     {
@@ -1447,6 +2638,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1456,7 +2648,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114210",
    "id": "acg-148164",
    "acgSn": "148164",
@@ -1467,12 +2659,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/64/0000148164.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-03",
    "studio": "SynergySP",
    "agency": "木棉花",
    "official": "https://revo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 3.7,
@@ -1481,6 +2674,12 @@
    "anilistId": 202250,
    "anilistUrl": "https://anilist.co/anime/202250",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797697800,
     "episode": 12
@@ -1503,7 +2702,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51787",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53083",
      "kind": "official"
     },
     {
@@ -1535,6 +2734,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1544,7 +2744,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114207",
    "id": "acg-150486",
    "acgSn": "150486",
@@ -1555,12 +2755,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000150486.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-03",
    "studio": "SMDE",
    "agency": "羚邦",
    "official": "https://vertexforce.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.1,
@@ -1569,6 +2770,11 @@
    "anilistId": 209562,
    "anilistUrl": "https://anilist.co/anime/209562",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797690600,
     "episode": 12
@@ -1583,7 +2789,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51779",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53074",
      "kind": "official"
     },
     {
@@ -1605,6 +2811,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1614,7 +2821,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114212",
    "id": "acg-143583",
    "acgSn": "143583",
@@ -1625,20 +2832,30 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000143583.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-04",
    "studio": "studio A-CAT",
    "agency": "羚邦",
    "official": "https://saikyosoubi.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 46057,
+   "popularity": 46168,
    "inQuarterly": true,
    "anilistId": 186541,
    "anilistUrl": "https://anilist.co/anime/186541",
    "totalEpisodes": 13,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Mecha",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797769800,
     "episode": 12
@@ -1653,7 +2870,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51797",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52999",
      "kind": "official"
     },
     {
@@ -1675,6 +2892,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000144500.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -1684,7 +2902,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-144500",
    "acgSn": "144500",
@@ -1695,6 +2913,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/00/0000144500.JPG",
    "genre": "青春校園",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "ELECTRIC CIRCUS",
@@ -1709,6 +2928,12 @@
    "anilistId": 189123,
    "anilistUrl": "https://anilist.co/anime/189123",
    "totalEpisodes": 12,
+   "genres": [
+    "Romance",
+    "Slice of Life",
+    "Sports"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797751800,
     "episode": 11
@@ -1740,6 +2965,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
     "genre": "運動競技",
     "broadcast": "電視",
+    "ageRating": "普遍級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2025-10-05",
     "episodes": "",
@@ -1749,7 +2975,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114179",
    "id": "acg-145035",
    "acgSn": "145035",
@@ -1760,12 +2986,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
    "genre": "運動競技",
    "broadcast": "電視",
+   "ageRating": "普遍級",
    "premiereTW": "2025-10-05",
    "premiereJP": "2026-10-04",
    "studio": "TMS Entertainment",
    "agency": "羚邦",
    "official": "https://aoashi-pr.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -1774,6 +3001,10 @@
    "anilistId": 191788,
    "anilistUrl": "https://anilist.co/anime/191788",
    "totalEpisodes": 24,
+   "genres": [
+    "Sports"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797753600,
     "episode": 12
@@ -1796,7 +3027,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51810",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53026",
      "kind": "official"
     },
     {
@@ -1823,6 +3054,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1832,7 +3064,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114214",
    "id": "acg-147781",
    "acgSn": "147781",
@@ -1843,12 +3075,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000147781.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-04",
    "studio": "壽門堂",
    "agency": "Crunchyroll",
    "official": "https://yowaki-max-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.7,
@@ -1857,6 +3090,12 @@
    "anilistId": 200455,
    "anilistUrl": "https://anilist.co/anime/200455",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797777000,
     "episode": 12
@@ -1871,7 +3110,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51800",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52995",
      "kind": "official"
     }
    ],
@@ -1888,6 +3127,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
     "genre": "幽默搞笑",
     "broadcast": "電視",
+    "ageRating": "保護級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -1897,7 +3137,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114211",
    "id": "acg-148138",
    "acgSn": "148138",
@@ -1908,12 +3148,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000148138.JPG",
    "genre": "幽默搞笑",
    "broadcast": "電視",
+   "ageRating": "保護級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-04",
    "studio": "LIDENFILMS",
    "agency": "羚邦",
    "official": "https://ojikawa.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
@@ -1922,6 +3163,11 @@
    "anilistId": 202079,
    "anilistUrl": "https://anilist.co/anime/202079",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797771600,
     "episode": 12
@@ -1940,7 +3186,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51790",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53001",
      "kind": "official"
     },
     {
@@ -1967,6 +3213,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/11/0000149911.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -1976,7 +3223,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-149911",
    "acgSn": "149911",
@@ -1987,6 +3234,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/11/0000149911.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "AtoriE、Nyan Pollution-ω-",
@@ -2001,6 +3249,13 @@
    "anilistId": 208025,
    "anilistUrl": "https://anilist.co/anime/208025",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797783600,
     "episode": 12
@@ -2026,6 +3281,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000150417.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "2026-10-04",
     "episodes": "12",
@@ -2035,7 +3291,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-150417",
    "acgSn": "150417",
@@ -2046,6 +3302,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/17/0000150417.JPG",
    "genre": "社會寫實",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-04",
    "studio": "Polygon Pictures",
@@ -2060,6 +3317,11 @@
    "anilistId": 209499,
    "anilistUrl": "https://anilist.co/anime/209499",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797775200,
     "episode": 12
@@ -2096,6 +3358,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2025-10-05",
     "episodes": "",
@@ -2105,7 +3368,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114216",
    "id": "acg-150424",
    "acgSn": "150424",
@@ -2116,20 +3379,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000150424.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2025-10-05",
    "premiereJP": "2026-10-04",
    "studio": "Studio DEEN",
    "agency": "曼迪",
    "official": "https://kanatakara-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4,
-   "popularity": 6227,
+   "popularity": 6235,
    "inQuarterly": true,
    "anilistId": 209463,
    "anilistUrl": "https://anilist.co/anime/209463",
    "totalEpisodes": null,
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797778800,
     "episode": 12
@@ -2148,7 +3418,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51806",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52991",
      "kind": "official"
     },
     {
@@ -2170,6 +3440,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000151393.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2179,7 +3450,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-151393",
    "acgSn": "151393",
@@ -2190,6 +3461,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/93/0000151393.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "Quad",
@@ -2204,6 +3476,12 @@
    "anilistId": 211877,
    "anilistUrl": "https://anilist.co/anime/211877",
    "totalEpisodes": 12,
+   "genres": [
+    "Drama",
+    "Ecchi",
+    "Romance"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797782700,
     "episode": 12
@@ -2229,6 +3507,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000153578.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2238,7 +3517,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-153578",
    "acgSn": "153578",
@@ -2249,6 +3528,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000153578.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "OLM Digital",
@@ -2263,6 +3543,10 @@
    "anilistId": 216860,
    "anilistUrl": "https://anilist.co/anime/216860",
    "totalEpisodes": null,
+   "genres": [
+    "Slice of Life"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797725760,
     "episode": 12
@@ -2283,6 +3567,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "普遍級",
     "premiereJP": "2026-10-04",
     "premiereTW": "2026-10-04",
     "episodes": "",
@@ -2292,7 +3577,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114219",
    "id": "acg-153870",
    "acgSn": "153870",
@@ -2303,20 +3588,25 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000153870.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "普遍級",
    "premiereTW": "2026-10-04",
    "premiereJP": "2026-10-04",
    "studio": "Akatsuki Media Studio",
    "agency": "ANIPLUS",
    "official": "https://www.fwinc.co.jp/tanukitsu/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 6568,
+   "popularity": 6583,
    "inQuarterly": true,
    "anilistId": 218011,
    "anilistUrl": "https://anilist.co/anime/218011",
    "totalEpisodes": null,
+   "genres": [
+    "Comedy"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797717600,
     "episode": 12
@@ -2326,7 +3616,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51826",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53086",
      "kind": "official"
     },
     {
@@ -2348,6 +3638,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000154204.JPG",
     "genre": "靈異神怪",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2357,7 +3648,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-154204",
    "acgSn": "154204",
@@ -2368,6 +3659,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000154204.JPG",
    "genre": "靈異神怪",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "studio HōKIBOSHI",
@@ -2393,6 +3685,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/05/0000154205.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2402,7 +3695,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-154205",
    "acgSn": "154205",
@@ -2413,6 +3706,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/05/0000154205.JPG",
    "genre": "青春校園",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "studio HōKIBOSHI",
@@ -2438,6 +3732,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000154206.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2447,7 +3742,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-154206",
    "acgSn": "154206",
@@ -2458,6 +3753,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000154206.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "Imagica Infos / Imageworks Studio",
@@ -2472,6 +3768,8 @@
    "anilistId": 213298,
    "anilistUrl": "https://anilist.co/anime/213298",
    "totalEpisodes": null,
+   "genres": [],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797717600,
     "episode": 12
@@ -2492,6 +3790,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000154207.JPG",
     "genre": "靈異神怪",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-04",
     "premiereTW": "",
     "episodes": "",
@@ -2501,7 +3800,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-154207",
    "acgSn": "154207",
@@ -2512,6 +3811,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000154207.JPG",
    "genre": "靈異神怪",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-04",
    "studio": "MOZU STUDIOS",
@@ -2526,6 +3826,10 @@
    "anilistId": 217787,
    "anilistUrl": "https://anilist.co/anime/217787",
    "totalEpisodes": null,
+   "genres": [
+    "Slice of Life"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797728400,
     "episode": 12
@@ -2546,6 +3850,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "限制級",
     "premiereJP": "2026-10-03",
     "premiereTW": "2026-10-05",
     "episodes": "",
@@ -2555,7 +3860,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114209",
    "id": "acg-144986",
    "acgSn": "144986",
@@ -2566,20 +3871,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000144986.JPG",
    "genre": "青春校園",
    "broadcast": "電視",
+   "ageRating": "限制級",
    "premiereTW": "2026-10-05",
    "premiereJP": "2026-10-03",
    "studio": "Passione",
    "agency": "曼迪",
    "official": "https://nama-anaru.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 5,
-   "popularity": 108567,
+   "popularity": 108814,
    "inQuarterly": true,
    "anilistId": 191656,
    "anilistUrl": "https://anilist.co/anime/191656",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797694200,
     "episode": 11
@@ -2602,7 +3914,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51813",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53079",
      "kind": "official"
     },
     {
@@ -2629,6 +3941,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000148848.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-05",
     "premiereTW": "",
     "episodes": "",
@@ -2638,7 +3951,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-148848",
    "acgSn": "148848",
@@ -2649,6 +3962,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000148848.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-05",
    "studio": "Satelight",
@@ -2663,6 +3977,12 @@
    "anilistId": 204011,
    "anilistUrl": "https://anilist.co/anime/204011",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797861600,
     "episode": 9
@@ -2694,6 +4014,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-05",
     "premiereTW": "2026-10-05",
     "episodes": "",
@@ -2703,7 +4024,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114181",
    "id": "acg-150292",
    "acgSn": "150292",
@@ -2714,20 +4035,30 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000150292.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-05",
    "premiereJP": "2026-10-05",
    "studio": "BAKKKA",
    "agency": "羚邦",
    "official": "https://tengobu-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.3,
-   "popularity": 34055,
+   "popularity": 34141,
    "inQuarterly": true,
    "anilistId": 209219,
    "anilistUrl": "https://anilist.co/anime/209219",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797858000,
     "episode": 12
@@ -2754,7 +4085,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51819",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53032",
      "kind": "official"
     },
     {
@@ -2786,6 +4117,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-05",
     "premiereTW": "2026-10-05",
     "episodes": "",
@@ -2795,7 +4127,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114180",
    "id": "acg-150359",
    "acgSn": "150359",
@@ -2806,12 +4138,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000150359.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-05",
    "premiereJP": "2026-10-05",
    "studio": "diomedéa",
    "agency": "Crunchyroll",
    "official": "https://horemajo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -2820,6 +4153,11 @@
    "anilistId": 207191,
    "anilistUrl": "https://anilist.co/anime/207191",
    "totalEpisodes": 12,
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797856200,
     "episode": 12
@@ -2834,7 +4172,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51816",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53029",
      "kind": "official"
     }
    ],
@@ -2851,6 +4189,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-05",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -2860,7 +4199,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114218",
    "id": "acg-142896",
    "acgSn": "142896",
@@ -2871,12 +4210,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000142896.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-05",
    "studio": "SynergySP",
    "agency": "羚邦",
    "official": "https://mahoiku.com/anime/restart",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.7,
@@ -2885,6 +4225,13 @@
    "anilistId": 160803,
    "anilistUrl": "https://anilist.co/anime/160803",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Thriller"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797872400,
     "episode": 12
@@ -2907,7 +4254,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51822",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53035",
      "kind": "official"
     },
     {
@@ -2934,6 +4281,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
     "genre": "幽默搞笑",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-06",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -2941,9 +4289,9 @@
     "agency": "羚邦",
     "official": "https://chojun-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114182",
    "id": "acg-147753",
    "acgSn": "147753",
@@ -2954,23 +4302,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000147753.JPG",
    "genre": "幽默搞笑",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-06",
    "studio": "ARVO ANIMATION",
    "agency": "羚邦",
    "official": "https://chojun-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53180",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 15107,
+   "popularity": 15162,
    "inQuarterly": true,
    "anilistId": 200294,
    "anilistUrl": "https://anilist.co/anime/200294",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797343200,
-    "episode": 11
+    "airingAt": 1797948000,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
    "anilistLinks": [
@@ -2986,7 +4340,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51850",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53180",
      "kind": "official"
     },
     {
@@ -3013,6 +4367,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000149516.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-06",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -3020,9 +4375,9 @@
     "agency": "曼迪",
     "official": "https://kyoranreijo-pr.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114186",
    "id": "acg-149516",
    "acgSn": "149516",
@@ -3033,23 +4388,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000149516.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-06",
    "studio": "KONAMI animation",
    "agency": "曼迪",
    "official": "https://kyoranreijo-pr.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53186",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 67539,
+   "popularity": 67796,
    "inQuarterly": true,
    "anilistId": 206949,
    "anilistUrl": "https://anilist.co/anime/206949",
    "totalEpisodes": 25,
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797337500,
-    "episode": 11
+    "airingAt": 1797942300,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
    "anilistLinks": [
@@ -3069,7 +4430,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51844",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53186",
      "kind": "official"
     },
     {
@@ -3096,6 +4457,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-06",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -3103,9 +4465,9 @@
     "agency": "羚邦",
     "official": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114184",
    "id": "acg-149687",
    "acgSn": "149687",
@@ -3116,23 +4478,31 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000149687.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-06",
    "studio": "P.A.WORKS",
    "agency": "羚邦",
    "official": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53172",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 86059,
+   "popularity": 86318,
    "inQuarterly": true,
    "anilistId": 207329,
    "anilistUrl": "https://anilist.co/anime/207329",
    "totalEpisodes": 12,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797346800,
-    "episode": 11
+    "airingAt": 1797951600,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
    "anilistLinks": [
@@ -3152,7 +4522,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51856",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53172",
      "kind": "official"
     },
     {
@@ -3184,6 +4554,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-06",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -3191,9 +4562,9 @@
     "agency": "ANIPLUS",
     "official": "https://shioama-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114187",
    "id": "acg-150438",
    "acgSn": "150438",
@@ -3204,23 +4575,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/38/0000150438.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-06",
    "studio": "手塚製作公司",
    "agency": "ANIPLUS",
    "official": "https://shioama-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53183",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.6,
-   "popularity": 34155,
+   "popularity": 34221,
    "inQuarterly": true,
    "anilistId": 209502,
    "anilistUrl": "https://anilist.co/anime/209502",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797339600,
-    "episode": 11
+    "airingAt": 1797944400,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
    "anilistLinks": [
@@ -3236,7 +4613,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51847",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53183",
      "kind": "official"
     },
     {
@@ -3263,6 +4640,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
     "genre": "其他",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-06",
     "premiereTW": "2026-10-06",
     "episodes": "",
@@ -3270,9 +4648,9 @@
     "agency": "羚邦",
     "official": "https://www.bn-pictures.co.jp/battlespirits/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
-    "aniEpisodes": 9
+    "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114183",
    "id": "acg-153887",
    "acgSn": "153887",
@@ -3283,23 +4661,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000153887.JPG",
    "genre": "其他",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-06",
    "premiereJP": "2026-10-06",
    "studio": "BN Pictures",
    "agency": "羚邦",
    "official": "https://www.bn-pictures.co.jp/battlespirits/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
-   "latestEpisode": "第9集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52926",
+   "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3.5,
-   "popularity": 5349,
+   "popularity": 5352,
    "inQuarterly": true,
    "anilistId": 187990,
    "anilistUrl": "https://anilist.co/anime/187990",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797343200,
-    "episode": 10
+    "airingAt": 1797948000,
+    "episode": 11
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
    "anilistLinks": [
@@ -3315,7 +4699,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51853",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52926",
      "kind": "official"
     },
     {
@@ -3342,6 +4726,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-07",
     "episodes": "",
@@ -3351,7 +4736,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114189",
    "id": "acg-125975",
    "acgSn": "125975",
@@ -3362,20 +4747,29 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-07",
    "premiereJP": "2026-10-07",
    "studio": "ENGI",
    "agency": "木棉花",
    "official": "https://tanmoshi-anime.jp/Season2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.7,
-   "popularity": 28726,
+   "popularity": 28771,
    "inQuarterly": true,
    "anilistId": 152677,
    "anilistUrl": "https://anilist.co/anime/152677",
    "totalEpisodes": 13,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Romance",
+    "Supernatural"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797424200,
     "episode": 11
@@ -3390,7 +4784,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53043",
      "kind": "official"
     },
     {
@@ -3412,6 +4806,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "保護級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-07",
     "episodes": "",
@@ -3421,7 +4816,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114194",
    "id": "acg-138501",
    "acgSn": "138501",
@@ -3432,12 +4827,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "保護級",
    "premiereTW": "2026-10-07",
    "premiereJP": "2026-10-07",
    "studio": "SILVER LINK.",
    "agency": "木棉花",
    "official": "https://sasapi-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -3446,6 +4842,12 @@
    "anilistId": 176314,
    "anilistUrl": "https://anilist.co/anime/176314",
    "totalEpisodes": 12,
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797426000,
     "episode": 11
@@ -3464,7 +4866,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53037",
      "kind": "official"
     },
     {
@@ -3491,6 +4893,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "保護級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-07",
     "episodes": "",
@@ -3500,7 +4903,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114191",
    "id": "acg-140275",
    "acgSn": "140275",
@@ -3511,12 +4914,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "保護級",
    "premiereTW": "2026-10-07",
    "premiereJP": "2026-10-07",
    "studio": "E&H production",
    "agency": "羚邦",
    "official": "https://rayearth-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -3525,6 +4929,16 @@
    "anilistId": 435,
    "anilistUrl": "https://anilist.co/anime/435",
    "totalEpisodes": 20,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mecha"
+   ],
+   "format": "TV",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx435-WO3USrR2jB5u.png",
    "anilistLinks": [
@@ -3560,7 +4974,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53046",
      "kind": "official"
     },
     {
@@ -3592,6 +5006,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-07",
     "episodes": "",
@@ -3601,7 +5016,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114190",
    "id": "acg-151278",
    "acgSn": "151278",
@@ -3612,20 +5027,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-07",
    "premiereJP": "2026-10-07",
    "studio": "Bridge、AISLE",
    "agency": "木棉花",
    "official": "https://sekamajo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 49186,
+   "popularity": 49283,
    "inQuarterly": true,
    "anilistId": 211778,
    "anilistUrl": "https://anilist.co/anime/211778",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797426000,
     "episode": 11
@@ -3648,7 +5070,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53040",
      "kind": "official"
     },
     {
@@ -3680,6 +5102,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
     "genre": "運動競技",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-09-30",
     "premiereTW": "2026-10-08",
     "episodes": "",
@@ -3689,7 +5112,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
     "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114220",
    "id": "acg-147362",
    "acgSn": "147362",
@@ -3700,12 +5123,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000147362.JPG",
    "genre": "運動競技",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-08",
    "premiereJP": "2026-09-30",
    "studio": "M.S.C",
    "agency": "曼迪",
    "official": "http://tenipuri.jp/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.2,
@@ -3714,6 +5138,12 @@
    "anilistId": 199068,
    "anilistUrl": "https://anilist.co/anime/199068",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sports"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797433200,
     "episode": 12
@@ -3732,7 +5162,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51868",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53052",
      "kind": "official"
     },
     {
@@ -3759,6 +5189,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-08",
     "episodes": "",
@@ -3768,7 +5199,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114193",
    "id": "acg-137069",
    "acgSn": "137069",
@@ -3779,20 +5210,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-08",
    "premiereJP": "2026-10-07",
    "studio": "ARVO ANIMATION",
    "agency": "木棉花",
    "official": "https://returners-magic.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
-   "latestEpisode": "第10集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
+   "latestEpisode": "第22集",
    "onAniGamer": true,
    "rating": 4.6,
-   "popularity": 31980,
+   "popularity": 32037,
    "inQuarterly": true,
    "anilistId": 172192,
    "anilistUrl": "https://anilist.co/anime/172192",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797435900,
     "episode": 11
@@ -3811,7 +5249,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53058",
      "kind": "official"
     },
     {
@@ -3838,6 +5276,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-07",
     "premiereTW": "2026-10-08",
     "episodes": "",
@@ -3847,7 +5286,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114192",
    "id": "acg-152136",
    "acgSn": "152136",
@@ -3858,20 +5297,26 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-08",
    "premiereJP": "2026-10-07",
    "studio": "LIDENFILMS、KAYAC ANIMATION",
    "agency": "木棉花",
    "official": "https://gattaishin.com/dandivine/zh/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3,
-   "popularity": 6897,
+   "popularity": 6904,
    "inQuarterly": true,
    "anilistId": 213068,
    "anilistUrl": "https://anilist.co/anime/213068",
    "totalEpisodes": 12,
+   "genres": [
+    "Action",
+    "Mecha"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797435000,
     "episode": 11
@@ -3886,7 +5331,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53055",
      "kind": "official"
     },
     {
@@ -3908,6 +5353,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "普遍級",
     "premiereJP": "2026-10-08",
     "premiereTW": "2026-10-09",
     "episodes": "",
@@ -3917,7 +5363,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114227",
    "id": "acg-148486",
    "acgSn": "148486",
@@ -3928,12 +5374,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/86/0000148486.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "普遍級",
    "premiereTW": "2026-10-09",
    "premiereJP": "2026-10-08",
    "studio": "東魚工作室",
    "agency": "羚邦",
    "official": "https://tetsuryo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.8,
@@ -3942,6 +5389,10 @@
    "anilistId": 199594,
    "anilistUrl": "https://anilist.co/anime/199594",
    "totalEpisodes": 12,
+   "genres": [
+    "Slice of Life"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797519600,
     "episode": 11
@@ -3960,7 +5411,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52972",
      "kind": "official"
     },
     {
@@ -3987,6 +5438,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-08",
     "premiereTW": "2026-10-09",
     "episodes": "",
@@ -3996,7 +5448,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114197",
    "id": "acg-151823",
    "acgSn": "151823",
@@ -4007,20 +5459,27 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000151823.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-09",
    "premiereJP": "2026-10-08",
    "studio": "ZERO-G",
    "agency": "羚邦",
    "official": "https://hyouken-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
    "latestEpisode": "第10集",
    "onAniGamer": true,
-   "rating": 4.2,
+   "rating": 4.3,
    "popularity": 25205,
    "inQuarterly": true,
    "anilistId": 212503,
    "anilistUrl": "https://anilist.co/anime/212503",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797524880,
     "episode": 11
@@ -4039,7 +5498,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52978",
      "kind": "official"
     },
     {
@@ -4066,6 +5525,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000143816.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-09",
     "premiereTW": "2026-10-09",
     "episodes": "",
@@ -4075,7 +5535,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
     "aniEpisodes": 9
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114202",
    "id": "acg-143816",
    "acgSn": "143816",
@@ -4086,12 +5546,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/16/0000143816.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-09",
    "premiereJP": "2026-10-09",
    "studio": "J.C.STAFF",
    "agency": "木棉花",
    "official": "https://toaru-project.com/item/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "rating": 4.9,
@@ -4100,6 +5561,11 @@
    "anilistId": 186742,
    "anilistUrl": "https://anilist.co/anime/186742",
    "totalEpisodes": 11,
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797600600,
     "episode": 10
@@ -4114,7 +5580,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
      "kind": "official"
     },
     {
@@ -4136,6 +5602,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000149241.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "輔15級",
     "premiereJP": "2026-10-09",
     "premiereTW": "2026-10-10",
     "episodes": "",
@@ -4145,7 +5612,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114200",
    "id": "acg-149241",
    "acgSn": "149241",
@@ -4156,20 +5623,26 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000149241.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "輔15級",
    "premiereTW": "2026-10-10",
    "premiereJP": "2026-10-09",
    "studio": "david production",
    "agency": "木棉花",
    "official": "https://hotaru-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 46909,
+   "popularity": 46992,
    "inQuarterly": true,
    "anilistId": 205909,
    "anilistUrl": "https://anilist.co/anime/205909",
    "totalEpisodes": 12,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797604200,
     "episode": 11
@@ -4184,7 +5657,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53021",
      "kind": "official"
     },
     {
@@ -4206,6 +5679,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-10",
     "premiereTW": "2026-10-10",
     "episodes": "",
@@ -4215,7 +5689,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114203",
    "id": "acg-146157",
    "acgSn": "146157",
@@ -4226,12 +5700,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-10",
    "premiereJP": "2026-10-10",
    "studio": "100studio",
    "agency": "羚邦",
    "official": "https://the-vermilion-mask.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.3,
@@ -4240,6 +5715,12 @@
    "anilistId": 195571,
    "anilistUrl": "https://anilist.co/anime/195571",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797669000,
     "episode": 11
@@ -4254,7 +5735,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53062",
      "kind": "official"
     },
     {
@@ -4276,6 +5757,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
     "genre": "靈異神怪",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-10",
     "premiereTW": "",
     "episodes": "",
@@ -4285,7 +5767,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-148578",
    "acgSn": "148578",
@@ -4296,6 +5778,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
    "genre": "靈異神怪",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-10",
    "studio": "Studio Palette",
@@ -4310,6 +5793,12 @@
    "anilistId": 203473,
    "anilistUrl": "https://anilist.co/anime/203473",
    "totalEpisodes": 12,
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Supernatural"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797691500,
     "episode": 11
@@ -4335,6 +5824,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-11",
     "premiereTW": "2026-10-11",
     "episodes": "",
@@ -4344,7 +5834,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
     "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114217",
    "id": "acg-149262",
    "acgSn": "149262",
@@ -4355,12 +5845,13 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-11",
    "premiereJP": "2026-10-11",
    "studio": "HORNETS",
    "agency": "ANIPLUS",
    "official": "https://zero-believers-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.7,
@@ -4369,6 +5860,11 @@
    "anilistId": 205896,
    "anilistUrl": "https://anilist.co/anime/205896",
    "totalEpisodes": null,
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797777000,
     "episode": 11
@@ -4383,7 +5879,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52997",
      "kind": "official"
     },
     {
@@ -4405,6 +5901,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-11",
     "premiereTW": "",
     "episodes": "",
@@ -4414,7 +5911,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-149492",
    "acgSn": "149492",
@@ -4425,6 +5922,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-11",
    "studio": "Toei Animation",
@@ -4439,6 +5937,12 @@
    "anilistId": 206814,
    "anilistUrl": "https://anilist.co/anime/206814",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
     "airingAt": 1797776100,
     "episode": 11
@@ -4474,6 +5978,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000153051.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-13",
     "premiereTW": "",
     "episodes": "",
@@ -4483,7 +5988,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-153051",
    "acgSn": "153051",
@@ -4494,6 +5999,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000153051.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-13",
    "studio": "feel.",
@@ -4525,6 +6031,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000148362.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "輔12級",
     "premiereJP": "2026-10-14",
     "premiereTW": "2026-10-14",
     "episodes": "",
@@ -4532,9 +6039,9 @@
     "agency": "羚邦",
     "official": "https://www.fujitv.co.jp/darkmachine_anime/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
-    "aniEpisodes": 9
+    "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "114188",
    "id": "acg-148362",
    "acgSn": "148362",
@@ -4545,13 +6052,14 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000148362.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "輔12級",
    "premiereTW": "2026-10-14",
    "premiereJP": "2026-10-14",
    "studio": "Production +h.",
    "agency": "羚邦",
    "official": "https://www.fujitv.co.jp/darkmachine_anime/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
-   "latestEpisode": "第9集",
+   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53164",
+   "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3.5,
    "popularity": 6147,
@@ -4559,9 +6067,14 @@
    "anilistId": 179876,
    "anilistUrl": "https://anilist.co/anime/179876",
    "totalEpisodes": 11,
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "format": "TV",
    "nextAiring": {
-    "airingAt": 1797353100,
-    "episode": 10
+    "airingAt": 1797957900,
+    "episode": 11
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
    "anilistLinks": [
@@ -4577,7 +6090,7 @@
    "sites": [
     {
      "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
+     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=53164",
      "kind": "official"
     },
     {
@@ -4604,6 +6117,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000155759.JPG",
     "genre": "溫馨",
     "broadcast": "電視",
+    "ageRating": "普遍級",
     "premiereJP": "2026-10-05",
     "premiereTW": "2026-10-16",
     "episodes": "",
@@ -4613,7 +6127,7 @@
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=53246",
     "aniEpisodes": 9
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-155759",
    "acgSn": "155759",
@@ -4624,6 +6138,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000155759.JPG",
    "genre": "溫馨",
    "broadcast": "電視",
+   "ageRating": "普遍級",
    "premiereTW": "2026-10-16",
    "premiereJP": "2026-10-05",
    "studio": "Fanworks",
@@ -4638,6 +6153,11 @@
    "anilistId": 214593,
    "anilistUrl": "https://anilist.co/anime/214593",
    "totalEpisodes": null,
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "format": "TV_SHORT",
    "nextAiring": {
     "airingAt": 1797519600,
     "episode": 22
@@ -4679,6 +6199,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000153107.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-17",
     "premiereTW": "",
     "episodes": "",
@@ -4688,7 +6209,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-153107",
    "acgSn": "153107",
@@ -4699,6 +6220,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000153107.JPG",
    "genre": "奇幻冒險",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-17",
    "studio": "Ellipse & La Chouette Compagnie（法國）",
@@ -4724,6 +6246,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000144706.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-10-25",
     "premiereTW": "",
     "episodes": "3",
@@ -4733,7 +6256,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-144706",
    "acgSn": "144706",
@@ -4744,6 +6267,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/06/0000144706.JPG",
    "genre": "戀愛",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-10-25",
    "studio": "Kinema Citrus",
@@ -4758,6 +6282,12 @@
    "anilistId": 190054,
    "anilistUrl": "https://anilist.co/anime/190054",
    "totalEpisodes": 3,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Supernatural"
+   ],
+   "format": "SPECIAL",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190054-8h0AuqQjwcCL.png",
    "anilistLinks": [
@@ -4786,6 +6316,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000148521.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-11-06",
     "premiereTW": "",
     "episodes": "",
@@ -4795,7 +6326,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-148521",
    "acgSn": "148521",
@@ -4806,6 +6337,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/21/0000148521.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-11-06",
    "studio": "Production I.G",
@@ -4820,6 +6352,12 @@
    "anilistId": 203275,
    "anilistUrl": "https://anilist.co/anime/203275",
    "totalEpisodes": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "ONA",
    "nextAiring": {
     "airingAt": 1797595200,
     "episode": 8
@@ -4856,6 +6394,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000149304.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-11-20",
     "premiereTW": "",
     "episodes": "2",
@@ -4865,7 +6404,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-149304",
    "acgSn": "149304",
@@ -4876,6 +6415,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/04/0000149304.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-11-20",
    "studio": "Sunrise X Production I.G",
@@ -4890,6 +6430,11 @@
    "anilistId": 206163,
    "anilistUrl": "https://anilist.co/anime/206163",
    "totalEpisodes": 1,
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "format": "MOVIE",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206163-mX4zuFtmeDFE.jpg",
    "anilistLinks": [],
@@ -4907,6 +6452,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000152678.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-11-26",
     "premiereTW": "",
     "episodes": "12",
@@ -4916,7 +6462,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-152678",
    "acgSn": "152678",
@@ -4927,6 +6473,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000152678.JPG",
    "genre": "科幻未來",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "",
    "premiereJP": "2026-11-26",
    "studio": "Sunrise X Shaft",
@@ -4941,6 +6488,13 @@
    "anilistId": 213457,
    "anilistUrl": "https://anilist.co/anime/213457",
    "totalEpisodes": 12,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "format": "ONA",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
    "anilistLinks": [
@@ -4969,6 +6523,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000152868.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereJP": "2026-12-11",
     "premiereTW": "2027-01-29",
     "episodes": "",
@@ -4978,7 +6533,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-15T06:58:46.321Z",
+   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
    "aniAnimeSn": "",
    "id": "acg-152868",
    "acgSn": "152868",
@@ -4989,6 +6544,7 @@
    "cover": "https://p2.bahamut.com.tw/B/ACG/c/68/0000152868.JPG",
    "genre": "推理懸疑",
    "broadcast": "電視",
+   "ageRating": "不明",
    "premiereTW": "2027-01-29",
    "premiereJP": "2026-12-11",
    "studio": "Toho Animation Studio",
@@ -5003,6 +6559,11 @@
    "anilistId": 200929,
    "anilistUrl": "https://anilist.co/anime/200929",
    "totalEpisodes": 1,
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "format": "MOVIE",
    "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
    "anilistLinks": [],
@@ -5032,6 +6593,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG?v=1797252211",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2026-12-27",
      "premiereTW": "",
      "episodes": "",
@@ -5041,7 +6603,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155461",
     "acgSn": "155461",
@@ -5052,6 +6614,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG?v=1797252211",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2026-12-27",
     "studio": "NAGOMI × EOTA",
@@ -5078,6 +6641,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/67/0000149867.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-01",
      "premiereTW": "",
      "episodes": "",
@@ -5087,7 +6651,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149867",
     "acgSn": "149867",
@@ -5098,6 +6662,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/67/0000149867.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-01",
     "studio": "STUDIO LINGS",
@@ -5113,6 +6678,11 @@
     "anilistId": 207782,
     "anilistUrl": "https://anilist.co/anime/207782",
     "totalEpisodes": null,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1798810200,
      "episode": 1
@@ -5133,6 +6703,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-02",
      "premiereTW": "",
      "episodes": "",
@@ -5142,7 +6713,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-154565",
     "acgSn": "154565",
@@ -5153,6 +6724,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-02",
     "studio": "OLM",
@@ -5168,6 +6740,11 @@
     "anilistId": 217011,
     "anilistUrl": "https://anilist.co/anime/217011",
     "totalEpisodes": null,
+    "genres": [
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "ONA",
     "nextAiring": {
      "airingAt": 1799496000,
      "episode": 1
@@ -5188,6 +6765,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000143807.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-03",
      "premiereTW": "",
      "episodes": "",
@@ -5197,7 +6775,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-143807",
     "acgSn": "143807",
@@ -5208,6 +6786,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000143807.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "BLADE",
@@ -5223,12 +6802,25 @@
     "anilistId": 186741,
     "anilistUrl": "https://anilist.co/anime/186741",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1798986600,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00385540"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-03"
@@ -5243,6 +6835,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/90/0000149690.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-03",
      "premiereTW": "",
      "episodes": "",
@@ -5252,7 +6845,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149690",
     "acgSn": "149690",
@@ -5263,6 +6856,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/90/0000149690.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "Studio Elle",
@@ -5278,6 +6872,13 @@
     "anilistId": 207328,
     "anilistUrl": "https://anilist.co/anime/207328",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Romance",
+     "Supernatural"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799499600,
      "episode": 1
@@ -5303,6 +6904,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000153543.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-03",
      "premiereTW": "",
      "episodes": "",
@@ -5312,7 +6914,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153543",
     "acgSn": "153543",
@@ -5323,6 +6925,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000153543.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "Wolfs Bane、Lightbox",
@@ -5338,6 +6941,13 @@
     "anilistId": 206798,
     "anilistUrl": "https://anilist.co/anime/206798",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1798992300,
      "episode": 1
@@ -5358,16 +6968,17 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000149623.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-04",
      "premiereTW": "",
      "episodes": "12",
      "studio": "",
-     "agency": "",
+     "agency": "木棉花",
      "official": "https://www.nhk-character.com/chara/irumafia/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149623",
     "acgSn": "149623",
@@ -5378,10 +6989,11 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000149623.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "Tatsunoko Production",
-    "agency": "",
+    "agency": "木棉花",
     "official": "https://www.nhk-character.com/chara/irumafia/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5393,14 +7005,25 @@
     "anilistId": 207251,
     "anilistUrl": "https://anilist.co/anime/207251",
     "totalEpisodes": 12,
+    "genres": [
+     "Action",
+     "Comedy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799071200,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "木棉花 YouTube",
+      "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%85%A5%E9%96%93%E5%90%8C%E5%AD%B8%E5%85%A5%E9%AD%94%E4%BA%86%EF%BC%81%20if%20Episode%20of%20%E9%AD%94%E6%89%8B%E9%BB%A8",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-04"
    },
    {
@@ -5413,6 +7036,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000150491.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-04",
      "premiereTW": "",
      "episodes": "",
@@ -5422,7 +7046,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150491",
     "acgSn": "150491",
@@ -5433,6 +7057,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/91/0000150491.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "J.C.STAFF",
@@ -5448,6 +7073,11 @@
     "anilistId": 209661,
     "anilistUrl": "https://anilist.co/anime/209661",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": null,
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-RHN7Jp3VPdFV.jpg",
     "anilistLinks": [
@@ -5470,6 +7100,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/42/0000151042.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-04",
      "premiereTW": "",
      "episodes": "",
@@ -5479,7 +7110,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-151042",
     "acgSn": "151042",
@@ -5490,6 +7121,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/42/0000151042.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "YANCHESTER",
@@ -5505,6 +7137,12 @@
     "anilistId": 211258,
     "anilistUrl": "https://anilist.co/anime/211258",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799065800,
      "episode": 1
@@ -5525,6 +7163,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-04",
      "premiereTW": "",
      "episodes": "",
@@ -5534,7 +7173,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152722",
     "acgSn": "152722",
@@ -5545,6 +7184,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "project No.9",
@@ -5560,6 +7200,13 @@
     "anilistId": 213497,
     "anilistUrl": "https://anilist.co/anime/213497",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799069400,
      "episode": 1
@@ -5580,6 +7227,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000144422.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-05",
      "premiereTW": "",
      "episodes": "",
@@ -5589,7 +7237,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-144422",
     "acgSn": "144422",
@@ -5600,6 +7248,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000144422.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "Synergy SP",
@@ -5615,6 +7264,11 @@
     "anilistId": 188892,
     "anilistUrl": "https://anilist.co/anime/188892",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799161200,
      "episode": 1
@@ -5635,6 +7289,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/13/0000150213.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-05",
      "premiereTW": "",
      "episodes": "",
@@ -5644,7 +7299,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150213",
     "acgSn": "150213",
@@ -5655,6 +7310,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/13/0000150213.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "MAHO FILM",
@@ -5670,6 +7326,12 @@
     "anilistId": 199590,
     "anilistUrl": "https://anilist.co/anime/199590",
     "totalEpisodes": null,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": null,
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg",
     "anilistLinks": [],
@@ -5687,6 +7349,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000152829.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-05",
      "premiereTW": "",
      "episodes": "",
@@ -5696,7 +7359,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152829",
     "acgSn": "152829",
@@ -5707,6 +7370,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/29/0000152829.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "BONES",
@@ -5722,6 +7386,13 @@
     "anilistId": 213752,
     "anilistUrl": "https://anilist.co/anime/213752",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799157600,
      "episode": 1
@@ -5742,6 +7413,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000137340.JPG",
      "genre": "其他",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-06",
      "premiereTW": "",
      "episodes": "",
@@ -5751,7 +7423,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-137340",
     "acgSn": "137340",
@@ -5762,6 +7434,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000137340.JPG",
     "genre": "其他",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Fanworks",
@@ -5777,6 +7450,10 @@
     "anilistId": 173334,
     "anilistUrl": "https://anilist.co/anime/173334",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy"
+    ],
+    "format": "TV_SHORT",
     "nextAiring": {
      "airingAt": 1799196840,
      "episode": 1
@@ -5797,6 +7474,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
      "genre": "料理美食",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-06",
      "premiereTW": "",
      "episodes": "",
@@ -5806,7 +7484,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152724",
     "acgSn": "152724",
@@ -5817,6 +7495,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
     "genre": "料理美食",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "J.C.STAFF",
@@ -5832,6 +7511,10 @@
     "anilistId": 213498,
     "anilistUrl": "https://anilist.co/anime/213498",
     "totalEpisodes": null,
+    "genres": [
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799598540,
      "episode": 1
@@ -5852,6 +7535,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/67/0000153567.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-06",
      "premiereTW": "",
      "episodes": "",
@@ -5861,7 +7545,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153567",
     "acgSn": "153567",
@@ -5872,6 +7556,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/67/0000153567.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Studio Deen",
@@ -5887,6 +7572,12 @@
     "anilistId": 209221,
     "anilistUrl": "https://anilist.co/anime/209221",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799240400,
      "episode": 1
@@ -5907,6 +7598,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-06",
      "premiereTW": "",
      "episodes": "",
@@ -5916,7 +7608,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-154318",
     "acgSn": "154318",
@@ -5927,6 +7619,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Studio fu（日本）",
@@ -5942,6 +7635,12 @@
     "anilistId": 216624,
     "anilistUrl": "https://anilist.co/anime/216624",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799250300,
      "episode": 1
@@ -5967,6 +7666,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000154669.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-06",
      "premiereTW": "",
      "episodes": "",
@@ -5976,7 +7676,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-154669",
     "acgSn": "154669",
@@ -5987,6 +7687,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000154669.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Studio Palette",
@@ -6002,6 +7703,12 @@
     "anilistId": 202503,
     "anilistUrl": "https://anilist.co/anime/202503",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "ONA",
     "nextAiring": {
      "airingAt": 1798642800,
      "episode": 1
@@ -6022,6 +7729,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000149048.JPG",
      "genre": "青春校園",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-07",
      "premiereTW": "",
      "episodes": "",
@@ -6031,7 +7739,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149048",
     "acgSn": "149048",
@@ -6042,6 +7750,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000149048.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-07",
     "studio": "Synergy SP",
@@ -6057,6 +7766,12 @@
     "anilistId": 204579,
     "anilistUrl": "https://anilist.co/anime/204579",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799335560,
      "episode": 1
@@ -6077,6 +7792,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000149169.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-07",
      "premiereTW": "",
      "episodes": "",
@@ -6086,7 +7802,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149169",
     "acgSn": "149169",
@@ -6097,6 +7813,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000149169.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-07",
     "studio": "Studio Palette",
@@ -6112,6 +7829,12 @@
     "anilistId": 205430,
     "anilistUrl": "https://anilist.co/anime/205430",
     "totalEpisodes": null,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799334000,
      "episode": 1
@@ -6128,33 +7851,35 @@
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152723",
      "title": "通過扭蛋增加同伴，組成最強的美少女軍團",
      "titleJa": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-     "titleEn": "",
+     "titleEn": "Gacha Girls Corps",
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000152723.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-07",
      "premiereTW": "",
      "episodes": "",
-     "studio": "ZERO-G X SABER WORKS",
+     "studio": "ZERO-G、SABER WORKS",
      "agency": "",
      "official": "https://gachanime.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152723",
     "acgSn": "152723",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152723",
     "title": "通過扭蛋增加同伴，組成最強的美少女軍團",
     "titleJa": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-    "titleEn": "",
+    "titleEn": "Gacha Girls Corps",
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000152723.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-07",
-    "studio": "ZERO-G X SABER WORKS",
+    "studio": "ZERO-G、SABER WORKS",
     "agency": "",
     "official": "https://gachanime.jp/",
     "aniUrl": "",
@@ -6167,6 +7892,15 @@
     "anilistId": 194030,
     "anilistUrl": "https://anilist.co/anime/194030",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799324700,
      "episode": 1
@@ -6187,6 +7921,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000155351.JPG",
      "genre": "幽默搞笑",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-07",
      "premiereTW": "",
      "episodes": "",
@@ -6196,7 +7931,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155351",
     "acgSn": "155351",
@@ -6207,6 +7942,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/51/0000155351.JPG",
     "genre": "幽默搞笑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-07",
     "studio": "PIERROT FILMS",
@@ -6222,6 +7958,11 @@
     "anilistId": 203116,
     "anilistUrl": "https://anilist.co/anime/203116",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Music"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799333760,
      "episode": 1
@@ -6242,6 +7983,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/13/0000155813.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-07",
      "premiereTW": "",
      "episodes": "",
@@ -6251,7 +7993,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155813",
     "acgSn": "155813",
@@ -6262,6 +8004,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/13/0000155813.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-07",
     "studio": "Imagica Infos✕Imageworks Studio",
@@ -6277,6 +8020,12 @@
     "anilistId": 220422,
     "anilistUrl": "https://anilist.co/anime/220422",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799326500,
      "episode": 1
@@ -6297,6 +8046,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000142265.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6306,7 +8056,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-142265",
     "acgSn": "142265",
@@ -6317,6 +8067,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000142265.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "Durandal",
@@ -6332,6 +8083,12 @@
     "anilistId": 183960,
     "anilistUrl": "https://anilist.co/anime/183960",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799335800,
      "episode": 1
@@ -6340,7 +8097,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com"
+      "url": "https://www.crunchyroll.com/series/GT00334356"
      }
     ],
     "sites": [
@@ -6363,6 +8120,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000143848.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6372,7 +8130,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-143848",
     "acgSn": "143848",
@@ -6383,6 +8141,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/48/0000143848.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "Clover Works",
@@ -6398,6 +8157,11 @@
     "anilistId": 186822,
     "anilistUrl": "https://anilist.co/anime/186822",
     "totalEpisodes": null,
+    "genres": [
+     "Music",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799419500,
      "episode": 1
@@ -6423,6 +8187,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000148345.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6432,7 +8197,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-148345",
     "acgSn": "148345",
@@ -6443,6 +8208,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000148345.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "ROLL2",
@@ -6458,12 +8224,23 @@
     "anilistId": 202564,
     "anilistUrl": "https://anilist.co/anime/202564",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799422200,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gueNtbyEJWfm.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00378093"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-08"
@@ -6478,6 +8255,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000149137.JPG",
      "genre": "歷史傳記",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6487,7 +8265,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-149137",
     "acgSn": "149137",
@@ -6498,6 +8276,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000149137.JPG",
     "genre": "歷史傳記",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "Lidenfilm",
@@ -6513,6 +8292,12 @@
     "anilistId": 205130,
     "anilistUrl": "https://anilist.co/anime/205130",
     "totalEpisodes": null,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Psychological"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799425380,
      "episode": 1
@@ -6533,6 +8318,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000150209.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6542,7 +8328,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150209",
     "acgSn": "150209",
@@ -6553,6 +8339,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000150209.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "A-1 Pictures",
@@ -6568,12 +8355,21 @@
     "anilistId": 208766,
     "anilistUrl": "https://anilist.co/anime/208766",
     "totalEpisodes": null,
+    "genres": [
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799418600,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00393632"
+     }
+    ],
     "sites": [
      {
       "name": "Ani-One YouTube",
@@ -6594,6 +8390,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000155501.JPG",
      "genre": "青春校園",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
@@ -6603,7 +8400,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155501",
     "acgSn": "155501",
@@ -6614,6 +8411,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000155501.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "",
@@ -6629,6 +8427,10 @@
     "anilistId": 189121,
     "anilistUrl": "https://anilist.co/anime/189121",
     "totalEpisodes": null,
+    "genres": [
+     "Music"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799421300,
      "episode": 1
@@ -6649,6 +8451,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000146380.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -6658,7 +8461,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-146380",
     "acgSn": "146380",
@@ -6669,6 +8472,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000146380.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "Production +h.",
@@ -6684,6 +8488,12 @@
     "anilistId": 196333,
     "anilistUrl": "https://anilist.co/anime/196333",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": null,
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
     "anilistLinks": [
@@ -6712,6 +8522,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000147559.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -6721,7 +8532,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-147559",
     "acgSn": "147559",
@@ -6732,6 +8543,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000147559.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "WIT STUDIO、Studio Kurm",
@@ -6758,6 +8570,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000150753.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -6767,7 +8580,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150753",
     "acgSn": "150753",
@@ -6778,6 +8591,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000150753.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "手塚Production",
@@ -6793,6 +8607,14 @@
     "anilistId": 210199,
     "anilistUrl": "https://anilist.co/anime/210199",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Thriller"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799510100,
      "episode": 1
@@ -6813,6 +8635,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
      "genre": "推理懸疑",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -6822,7 +8645,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150980",
     "acgSn": "150980",
@@ -6833,6 +8656,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "EMT Squared",
@@ -6848,6 +8672,12 @@
     "anilistId": 211070,
     "anilistUrl": "https://anilist.co/anime/211070",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Mystery",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799510400,
      "episode": 1
@@ -6868,6 +8698,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000152345.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -6877,7 +8708,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152345",
     "acgSn": "152345",
@@ -6888,6 +8719,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/45/0000152345.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "Studio Deen",
@@ -6903,12 +8735,23 @@
     "anilistId": 213052,
     "anilistUrl": "https://anilist.co/anime/213052",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799505000,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00392334"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-09"
@@ -6923,16 +8766,17 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000152631.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
      "studio": "ZEXCS",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://akane-banashi.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152631",
     "acgSn": "152631",
@@ -6943,10 +8787,11 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000152631.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "ZEXCS",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://akane-banashi.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -6958,6 +8803,10 @@
     "anilistId": 213360,
     "anilistUrl": "https://anilist.co/anime/213360",
     "totalEpisodes": null,
+    "genres": [
+     "Drama"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799505000,
      "episode": 1
@@ -6987,6 +8836,11 @@
       "name": "Netflix",
       "url": "https://www.netflix.com/title/82701514",
       "kind": "official"
+     },
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%9C%B1%E9%9F%B3%E8%90%BD%E8%AA%9E%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+      "kind": "search"
      }
     ],
     "taiwan": true,
@@ -7002,6 +8856,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/90/0000152890.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -7011,7 +8866,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152890",
     "acgSn": "152890",
@@ -7022,6 +8877,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/90/0000152890.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "Satelight X Staple Entertainment",
@@ -7037,6 +8893,12 @@
     "anilistId": 213877,
     "anilistUrl": "https://anilist.co/anime/213877",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Supernatural"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799501400,
      "episode": 1
@@ -7068,6 +8930,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000153034.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -7077,7 +8940,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153034",
     "acgSn": "153034",
@@ -7088,6 +8951,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/34/0000153034.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "J.C.STAFF",
@@ -7103,6 +8967,11 @@
     "anilistId": 214049,
     "anilistUrl": "https://anilist.co/anime/214049",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799514000,
      "episode": 1
@@ -7123,6 +8992,7 @@
      "cover": "https://i2.bahamut.com.tw/acg/acg_noImage.jpg",
      "genre": "運動競技",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "",
      "episodes": "",
@@ -7132,7 +9002,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-156199",
     "acgSn": "156199",
@@ -7143,6 +9013,7 @@
     "cover": "https://i2.bahamut.com.tw/acg/acg_noImage.jpg",
     "genre": "運動競技",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "Kinema Citrus、Gift Animation、STUDIO JEMI",
@@ -7158,6 +9029,8 @@
     "anilistId": 214537,
     "anilistUrl": "https://anilist.co/anime/214537",
     "totalEpisodes": null,
+    "genres": [],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799449200,
      "episode": 1
@@ -7178,6 +9051,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000150281.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-09",
      "premiereTW": "2027-01-10",
      "episodes": "",
@@ -7187,7 +9061,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150281",
     "acgSn": "150281",
@@ -7198,6 +9072,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/81/0000150281.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "2027-01-10",
     "premiereJP": "2027-01-09",
     "studio": "STUDIO MASSKET",
@@ -7213,6 +9088,13 @@
     "anilistId": 209224,
     "anilistUrl": "https://anilist.co/anime/209224",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799515800,
      "episode": 1
@@ -7239,6 +9121,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/20/0000139520.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7248,7 +9131,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-139520",
     "acgSn": "139520",
@@ -7259,6 +9142,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/20/0000139520.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "A-1 Pictures",
@@ -7274,6 +9158,12 @@
     "anilistId": 177704,
     "anilistUrl": "https://anilist.co/anime/177704",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799506800,
      "episode": 1
@@ -7299,6 +9189,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000143050.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7308,7 +9199,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-143050",
     "acgSn": "143050",
@@ -7319,6 +9210,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/50/0000143050.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "E&H production",
@@ -7334,6 +9226,12 @@
     "anilistId": 185699,
     "anilistUrl": "https://anilist.co/anime/185699",
     "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799569800,
      "episode": 1
@@ -7354,6 +9252,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
      "genre": "科幻未來",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7363,7 +9262,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-144294",
     "acgSn": "144294",
@@ -7374,6 +9273,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
     "genre": "科幻未來",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "橫濱Animation Laboratory",
@@ -7389,6 +9289,8 @@
     "anilistId": 185697,
     "anilistUrl": "https://anilist.co/anime/185697",
     "totalEpisodes": null,
+    "genres": [],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799512200,
      "episode": 1
@@ -7409,6 +9311,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000144399.JPG",
      "genre": "戀愛",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7418,7 +9321,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-144399",
     "acgSn": "144399",
@@ -7429,6 +9332,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/99/0000144399.JPG",
     "genre": "戀愛",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "雲雀工作室",
@@ -7444,6 +9348,11 @@
     "anilistId": 188546,
     "anilistUrl": "https://anilist.co/anime/188546",
     "totalEpisodes": null,
+    "genres": [
+     "Romance",
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799586000,
      "episode": 1
@@ -7464,6 +9373,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000144537.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7473,7 +9383,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-144537",
     "acgSn": "144537",
@@ -7484,6 +9394,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/37/0000144537.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "C2C",
@@ -7493,12 +9404,20 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 8474,
+    "popularity": 8833,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189323,
     "anilistUrl": "https://anilist.co/anime/189323",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1800172800,
      "episode": 1
@@ -7539,16 +9458,17 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000147241.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
      "studio": "Aniplex、Live2D、Drive",
-     "agency": "",
+     "agency": "木棉花",
      "official": "https://kaze-tsugu.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-147241",
     "acgSn": "147241",
@@ -7559,10 +9479,11 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000147241.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "Aniplex、Live2D、Drive",
-    "agency": "",
+    "agency": "木棉花",
     "official": "https://kaze-tsugu.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -7574,14 +9495,24 @@
     "anilistId": 198728,
     "anilistUrl": "https://anilist.co/anime/198728",
     "totalEpisodes": 13,
+    "genres": [
+     "Action"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799591400,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "木棉花 YouTube",
+      "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%A2%A8%E4%B9%8B%E7%B9%BC%E6%89%BF%E8%80%85",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-10"
    },
    {
@@ -7594,6 +9525,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/71/0000153071.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7603,7 +9535,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153071",
     "acgSn": "153071",
@@ -7614,6 +9546,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/71/0000153071.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "Teddy",
@@ -7629,6 +9562,13 @@
     "anilistId": 197095,
     "anilistUrl": "https://anilist.co/anime/197095",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799566200,
      "episode": 1
@@ -7649,6 +9589,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000153241.JPG",
      "genre": "推理懸疑",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7658,7 +9599,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153241",
     "acgSn": "153241",
@@ -7669,6 +9610,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/41/0000153241.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "つむぎ秋田アニメLab",
@@ -7684,6 +9626,12 @@
     "anilistId": 214461,
     "anilistUrl": "https://anilist.co/anime/214461",
     "totalEpisodes": null,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799589600,
      "episode": 1
@@ -7704,6 +9652,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/71/0000155171.JPG",
      "genre": "青春校園",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-10",
      "premiereTW": "",
      "episodes": "",
@@ -7713,7 +9662,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155171",
     "acgSn": "155171",
@@ -7724,6 +9673,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/71/0000155171.JPG",
     "genre": "青春校園",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "Sublimation",
@@ -7739,6 +9689,11 @@
     "anilistId": 210157,
     "anilistUrl": "https://anilist.co/anime/210157",
     "totalEpisodes": 7,
+    "genres": [
+     "Music",
+     "Slice of Life"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799587800,
      "episode": 1
@@ -7765,6 +9720,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000144031.JPG",
      "genre": "幽默搞笑",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-11",
      "premiereTW": "",
      "episodes": "",
@@ -7774,7 +9730,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-144031",
     "acgSn": "144031",
@@ -7785,6 +9741,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000144031.JPG",
     "genre": "幽默搞笑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-11",
     "studio": "龍之子",
@@ -7800,6 +9757,14 @@
     "anilistId": 187303,
     "anilistUrl": "https://anilist.co/anime/187303",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799685000,
      "episode": 1
@@ -7825,6 +9790,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
      "genre": "推理懸疑",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-11",
      "premiereTW": "",
      "episodes": "",
@@ -7834,7 +9800,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153609",
     "acgSn": "153609",
@@ -7845,6 +9811,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
     "genre": "推理懸疑",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-11",
     "studio": "BENTEN Film",
@@ -7860,9 +9827,22 @@
     "anilistId": 214969,
     "anilistUrl": "https://anilist.co/anime/214969",
     "totalEpisodes": null,
-    "nextAiring": null,
+    "genres": [
+     "Fantasy",
+     "Mystery"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799676000,
+     "episode": 1
+    },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
-    "anilistLinks": [],
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00393053"
+     }
+    ],
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-11"
@@ -7877,6 +9857,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000135740.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-13",
      "premiereTW": "",
      "episodes": "",
@@ -7886,7 +9867,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-135740",
     "acgSn": "135740",
@@ -7897,6 +9878,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000135740.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-13",
     "studio": "SILVER LINK.",
@@ -7929,6 +9911,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000141561.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-13",
      "premiereTW": "",
      "episodes": "",
@@ -7938,7 +9921,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-141561",
     "acgSn": "141561",
@@ -7949,6 +9932,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000141561.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-13",
     "studio": "Passione",
@@ -7975,6 +9959,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000150683.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-13",
      "premiereTW": "",
      "episodes": "",
@@ -7984,7 +9969,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150683",
     "acgSn": "150683",
@@ -7995,6 +9980,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/83/0000150683.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-13",
     "studio": "Millepensee",
@@ -8010,6 +9996,13 @@
     "anilistId": 209980,
     "anilistUrl": "https://anilist.co/anime/209980",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1799767800,
      "episode": 1
@@ -8041,6 +10034,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000148952.JPG",
      "genre": "社會寫實",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-01-18",
      "premiereTW": "",
      "episodes": "",
@@ -8050,7 +10044,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-148952",
     "acgSn": "148952",
@@ -8061,6 +10055,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/52/0000148952.JPG",
     "genre": "社會寫實",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-18",
     "studio": "TMS ENTERTAINMENT",
@@ -8076,6 +10071,11 @@
     "anilistId": 204363,
     "anilistUrl": "https://anilist.co/anime/204363",
     "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy"
+    ],
+    "format": "TV",
     "nextAiring": {
      "airingAt": 1800284400,
      "episode": 1
@@ -8107,6 +10107,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000142243.JPG",
      "genre": "科幻未來",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-01-15",
      "premiereTW": "2027-01-22",
      "episodes": "",
@@ -8116,7 +10117,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-142243",
     "acgSn": "142243",
@@ -8127,6 +10128,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/43/0000142243.JPG",
     "genre": "科幻未來",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "2027-01-22",
     "premiereJP": "2027-01-15",
     "studio": "Bandai Namco Filmworks",
@@ -8142,6 +10144,14 @@
     "anilistId": 183692,
     "anilistUrl": "https://anilist.co/anime/183692",
     "totalEpisodes": 1,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mecha",
+     "Romance",
+     "Sci-Fi"
+    ],
+    "format": "MOVIE",
     "nextAiring": {
      "airingAt": 1799938800,
      "episode": 1
@@ -8168,6 +10178,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000155525.JPG",
      "genre": "運動競技",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-01-29",
      "premiereTW": "",
      "episodes": "",
@@ -8177,7 +10188,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155525",
     "acgSn": "155525",
@@ -8188,6 +10199,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/25/0000155525.JPG",
     "genre": "運動競技",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-29",
     "studio": "龍之子",
@@ -8203,6 +10215,10 @@
     "anilistId": 219237,
     "anilistUrl": "https://anilist.co/anime/219237",
     "totalEpisodes": 1,
+    "genres": [
+     "Sports"
+    ],
+    "format": "MOVIE",
     "nextAiring": {
      "airingAt": 1801148400,
      "episode": 1
@@ -8234,6 +10250,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000136987.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-02-04",
      "premiereTW": "",
      "episodes": "7",
@@ -8243,7 +10260,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-136987",
     "acgSn": "136987",
@@ -8254,6 +10271,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/87/0000136987.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-02-04",
     "studio": "WIT STUDIO",
@@ -8269,6 +10287,10 @@
     "anilistId": 171630,
     "anilistUrl": "https://anilist.co/anime/171630",
     "totalEpisodes": 7,
+    "genres": [
+     "Adventure"
+    ],
+    "format": "ONA",
     "nextAiring": {
      "airingAt": 1801728000,
      "episode": 1
@@ -8300,6 +10322,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000145707.JPG",
      "genre": "其他",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-02-11",
      "premiereTW": "",
      "episodes": "",
@@ -8309,7 +10332,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-145707",
     "acgSn": "145707",
@@ -8320,6 +10343,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/07/0000145707.JPG",
     "genre": "其他",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-02-11",
     "studio": "MADHOUSE",
@@ -8335,6 +10359,10 @@
     "anilistId": 194213,
     "anilistUrl": "https://anilist.co/anime/194213",
     "totalEpisodes": 1,
+    "genres": [
+     "Supernatural"
+    ],
+    "format": "MOVIE",
     "nextAiring": {
      "airingAt": 1802271600,
      "episode": 1
@@ -8355,6 +10383,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000150502.JPG",
      "genre": "運動競技",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-02-19",
      "premiereTW": "",
      "episodes": "",
@@ -8364,7 +10393,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150502",
     "acgSn": "150502",
@@ -8375,6 +10404,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/02/0000150502.JPG",
     "genre": "運動競技",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-02-19",
     "studio": "ENGI",
@@ -8390,6 +10420,12 @@
     "anilistId": 206298,
     "anilistUrl": "https://anilist.co/anime/206298",
     "totalEpisodes": 1,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Sports"
+    ],
+    "format": "MOVIE",
     "nextAiring": {
      "airingAt": 1802962800,
      "episode": 1
@@ -8410,6 +10446,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000155835.WEBP",
      "genre": "科幻未來",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-02-23",
      "premiereTW": "",
      "episodes": "",
@@ -8419,7 +10456,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-155835",
     "acgSn": "155835",
@@ -8430,6 +10467,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/35/0000155835.WEBP",
     "genre": "科幻未來",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-02-23",
     "studio": "圓谷製作",
@@ -8456,6 +10494,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000152470.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-03-05",
      "premiereTW": "",
      "episodes": "",
@@ -8465,7 +10504,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-152470",
     "acgSn": "152470",
@@ -8476,6 +10515,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/70/0000152470.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-03-05",
     "studio": "皮克斯動畫",
@@ -8502,6 +10542,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000153231.JPG",
      "genre": "科幻未來",
      "broadcast": "電影",
+     "ageRating": "不明",
      "premiereJP": "2027-03-05",
      "premiereTW": "",
      "episodes": "",
@@ -8511,7 +10552,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-153231",
     "acgSn": "153231",
@@ -8522,6 +10563,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/31/0000153231.JPG",
     "genre": "科幻未來",
     "broadcast": "電影",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-03-05",
     "studio": "",
@@ -8548,6 +10590,7 @@
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000150722.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
+     "ageRating": "不明",
      "premiereJP": "2027-03-26",
      "premiereTW": "",
      "episodes": "",
@@ -8557,7 +10600,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-15T09:43:26.604Z",
+    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
     "aniAnimeSn": "",
     "id": "acg-150722",
     "acgSn": "150722",
@@ -8568,6 +10611,7 @@
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000150722.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
+    "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-03-26",
     "studio": "Brain's Base",

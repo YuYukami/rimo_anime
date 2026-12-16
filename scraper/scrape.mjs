@@ -78,7 +78,8 @@ function median(arr) {
 async function getDetails(sns, previous, ttl, label) {
   const fresh = (sn) => {
     const p = previous.get(sn);
-    return p?.detail && Date.now() - Date.parse(p.detailFetchedAt || 0) < ttl;
+    // 舊版快取沒有分級欄位 → 重抓一次
+    return p?.detail && 'ageRating' in p.detail && Date.now() - Date.parse(p.detailFetchedAt || 0) < ttl;
   };
   const toFetch = sns.filter((sn) => !fresh(sn));
   log(`ACG 詳細頁（${label}）：需抓 ${toFetch.length} 筆，沿用快取 ${sns.length - toFetch.length} 筆`);
@@ -119,6 +120,7 @@ function makeItem(sn, d, { listInfo, ani, previous, now, extra }) {
     cover: d.cover || listInfo?.cover || ani?.cover || '',
     genre: d.genre || listInfo?.genre || '',
     broadcast: d.broadcast,
+    ageRating: d.ageRating || '',
     premiereTW: d.premiereTW,
     premiereJP: d.premiereJP || listInfo?.date || '',
     studio: d.studio,
@@ -173,6 +175,8 @@ async function enrich(items, { index, catalog, aniByAcg, budget }) {
           : '';
       }
       it.totalEpisodes = m.episodes || null;
+      it.genres = m.genres || [];
+      it.format = m.format || '';
       it.nextAiring = m.nextAiringEpisode || null;
       it.coverHQ = m.coverImage?.extraLarge || m.coverImage?.large || '';
       it.anilistLinks = (m.externalLinks || []).filter((l) => l.type === 'STREAMING').map(({ site, url }) => ({ site, url }));

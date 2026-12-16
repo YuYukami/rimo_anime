@@ -100,11 +100,18 @@ export async function updateArchive(dir, { knownDetails }) {
       touched.add(it.d.slice(0, 4));
     }
   }
-  const pending = all.filter((it) => !it.dt).slice(0, DETAIL_PER_RUN);
+  // 沒有分級（rt）的也要抓作品頁：分級、播映方式只有作品頁才有
+  const pending = all.filter((it) => !it.dt || it.rt === undefined).slice(0, DETAIL_PER_RUN);
   for (const it of pending) {
     try {
       const d = await fetchAcgDetail(it.s);
-      Object.assign(it, { ag: d.agency || '', st: d.studio || '', dt: 1 });
+      Object.assign(it, {
+        ag: d.agency || '',
+        st: d.studio || it.st || '',
+        rt: d.ageRating || '',
+        bc: d.broadcast || '',
+        dt: 1,
+      });
       touched.add(it.d.slice(0, 4));
     } catch (err) {
       log(`ACG ${it.s} 詳細頁失敗：${err.message}`);
@@ -112,7 +119,8 @@ export async function updateArchive(dir, { knownDetails }) {
     await sleep(1500);
   }
   const missing = all.filter((it) => !it.dt).length;
-  log(`往期資料庫：代理商資料本次補 ${pending.length} 筆，尚缺 ${missing} 筆`);
+  const noRating = all.filter((it) => it.rt === undefined).length;
+  log(`往期資料庫：作品頁本次補 ${pending.length} 筆，代理商尚缺 ${missing} 筆、分級尚缺 ${noRating} 筆`);
 
   // 3.5) AniList：逐季比對日文 / 英文名，補製作公司與串流連結（Netflix 等）
   //      已比對過的季度記在 index.anilistDone；最近兩季每次都重做（新作品會陸續加入）
@@ -128,7 +136,7 @@ export async function updateArchive(dir, { knownDetails }) {
     const [yb, sb] = b.split('-');
     return yb - ya || SEASON_ORDER[sb] - SEASON_ORDER[sa];
   });
-  const done = new Set(index.anilistDone || []);
+  const done = new Set(index.anilistDone2 || []);
   const todo = [...keys.slice(0, 2), ...keys.slice(2).filter((k) => !done.has(k))].slice(0, ANILIST_SEASONS_PER_RUN);
   for (const k of todo) {
     const [year, season] = k.split('-');
@@ -141,6 +149,8 @@ export async function updateArchive(dir, { knownDetails }) {
         hit++;
         if (!it.st) it.st = m.studios.nodes.map((n) => n.name).join(' / ');
         it.au = m.siteUrl;
+        if (m.genres?.length) it.gn = m.genres;
+        if (m.format) it.fm = m.format;
         const links = (m.externalLinks || []).filter((l) => l.type === 'STREAMING').map(({ site, url }) => ({ site, url }));
         if (links.length) it.l = links;
         else delete it.l;
@@ -174,7 +184,7 @@ export async function updateArchive(dir, { knownDetails }) {
     complete,
     oldest: all.at(-1)?.d || '',
     detailMissing: missing,
-    anilistDone: [...done],
+    anilistDone2: [...done],
     years: yearCounts,
     seasons,
   };

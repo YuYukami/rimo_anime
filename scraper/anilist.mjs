@@ -4,7 +4,7 @@ import { sleep, normTitle, log } from './util.mjs';
 const ENDPOINT = 'https://graphql.anilist.co';
 
 const MEDIA_FIELDS = `
-  id siteUrl format status episodes
+  id siteUrl format status episodes genres
   title { native romaji english }
   synonyms
   startDate { year month day }

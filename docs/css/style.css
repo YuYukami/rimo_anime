@@ -168,6 +168,22 @@ code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
   100% { opacity: 0; }
 }
 
+/* ---------- 分類篩選 ---------- */
+.tag-panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 14px; margin: 4px 0 8px; }
+.tag-panel summary { cursor: pointer; font-size: .9rem; color: var(--muted); padding: 2px 0; }
+.tag-panel[open] summary { margin-bottom: 8px; }
+.tag-summary { color: var(--accent); margin-left: 6px; }
+.tag-row { display: grid; grid-template-columns: 3em 1fr; gap: 8px; align-items: start; margin: 6px 0; }
+.tag-label { color: var(--muted); font-size: .85rem; padding-top: 5px; }
+.tag-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag-chip {
+  border: 1px solid var(--line); background: var(--panel-2); border-radius: 8px; padding: 4px 10px;
+  font-size: .85rem; cursor: pointer;
+}
+.tag-chip small { color: var(--muted); margin-left: 4px; }
+.tag-chip[aria-pressed="true"] { border-color: var(--accent-2); color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 12%, var(--panel-2)); }
+.tag-chip:disabled { opacity: .35; cursor: default; }
+
 /* ---------- 站內播放 ---------- */
 dialog.player { width: min(1100px, calc(100% - 24px)); padding: 14px; }
 dialog.player h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
