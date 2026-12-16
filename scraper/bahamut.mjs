@@ -25,7 +25,8 @@ function parseAcgList(html) {
       title: link.text().trim(),
       genre: genre || '',
       date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '',
-      cover: absUrl($b.find('.ACG-mainbox2B img').attr('src'), ACG),
+      // 列表頁是小縮圖（/S/，127×180），換成同一張的大圖（/B/，226×320）
+      cover: absUrl($b.find('.ACG-mainbox2B img').attr('src'), ACG).replace('/S/ACG/', '/B/ACG/'),
       rating: parseFloat($b.find('.ACG-mainboxpoint span').text()) || null,
       popularity: parseInt($b.find('.ACG-mainplay span').text(), 10) || 0,
     });

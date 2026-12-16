@@ -385,7 +385,7 @@ function archiveToItem(r) {
     title: r.t,
     titleJa: r.j || '',
     titleEn: r.e || '',
-    cover: r.c,
+    cover: (r.c || '').replace('/S/ACG/', '/B/ACG/'), // 舊資料是小縮圖，換成大圖
     genre: r.g || '',
     genres: r.gn || [],
     format: r.fm || '',
