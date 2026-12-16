@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:42:34.833Z",
+ "generatedAt": "2026-12-16T09:40:22.835Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -4079,7 +4079,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.2,
-   "popularity": 6627,
+   "popularity": 6634,
    "inQuarterly": true,
    "anilistId": 199068,
    "anilistUrl": "https://anilist.co/anime/199068",
@@ -4414,7 +4414,7 @@
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
    "latestEpisode": "第10集",
    "onAniGamer": true,
-   "rating": 4.3,
+   "rating": 4.2,
    "popularity": 25233,
    "inQuarterly": true,
    "anilistId": 212503,
@@ -8028,7 +8028,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3534,
+    "popularity": 3814,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209224,
