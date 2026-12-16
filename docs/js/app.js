@@ -116,7 +116,9 @@ function seasonCard(a) {
     a.onAniGamer ? '<span class="badge ani">動畫瘋</span>' : '',
     a.agency ? `<span class="badge">${esc(a.agency)}</span>` : '',
     a.inQuarterly === false ? '<span class="badge">跨季</span>' : '',
+    a.seasonTag && a.seasonTag !== '下季預告' ? `<span class="badge">${esc(a.seasonTag)}</span>` : '',
     a.upcoming ? '<span class="badge status">下季預告</span>' : '',
+    a.twStatus === 'none' ? '<span class="badge">台灣未代理</span>' : a.twStatus === 'unknown' ? '<span class="badge">代理未知</span>' : '',
     listed ? `<span class="badge ${listed.status === 'watched' ? 'watched' : 'status'}">${listed.status === 'watched' ? '已看過' : '待看中'}</span>` : '',
   ].join('');
   const dateLine =
@@ -295,14 +297,18 @@ const catalogId = (a) => (a.acg ? `acg-${a.acg}` : `ani-${a.sn}`);
 const SEASON_ZH = { WINTER: '冬', SPRING: '春', SUMMER: '夏', FALL: '秋' };
 const SEASON_MONTH = { WINTER: 1, SPRING: 4, SUMMER: 7, FALL: 10 };
 const SEASON_ORDER = { WINTER: 0, SPRING: 1, SUMMER: 2, FALL: 3 };
+const SEASONS = ['WINTER', 'SPRING', 'SUMMER', 'FALL'];
 const monthToSeason = (m) => (m <= 3 ? 'WINTER' : m <= 6 ? 'SPRING' : m <= 9 ? 'SUMMER' : 'FALL');
 const seasonName = (year, season) => `${year} ${SEASON_ZH[season]}季（${SEASON_MONTH[season]} 月）`;
+const dateSeasonKey = (d) => (/^\d{4}-\d{2}/.test(d || '') ? `${d.slice(0, 4)}-${monthToSeason(Number(d.slice(5, 7)))}` : '');
+const SEARCH_LIMIT = 120;
 
 /** 動畫瘋目錄的「年份：2025/07」→ 2025-SUMMER */
 function catalogSeasonKey(a) {
   const m = (a.y || '').match(/^(\d{4})\/(\d{1,2})/);
   return m ? `${m[1]}-${monthToSeason(Number(m[2]))}` : '';
 }
+const keyMatches = (key, k) => (key.endsWith('-ALL') ? k.startsWith(key.slice(0, 5)) : k === key);
 
 /** 把動畫瘋目錄的一筆轉成新番卡片用的格式 */
 function catalogToItem(a) {
@@ -329,7 +335,89 @@ function catalogToItem(a) {
   };
 }
 
-/** 季度選單的選項：下季預告、本季、往期（動畫瘋目錄裡有作品的季度） */
+// ---------- 往期資料庫（巴哈「已播映」全部作品，依年份分檔）----------
+const archive = { index: null, years: new Map(), loading: new Map() };
+
+async function loadArchiveIndex() {
+  try {
+    const res = await fetch('data/acg/index.json', { cache: 'no-cache' });
+    if (res.ok) archive.index = await res.json();
+  } catch {}
+}
+
+/** 載入某一年的往期資料（載完會重新繪製） */
+function ensureYear(y) {
+  if (archive.years.has(y) || !archive.index?.years?.[y]) return Promise.resolve();
+  if (!archive.loading.has(y)) {
+    archive.loading.set(
+      y,
+      fetch(`data/acg/${y}.json`, { cache: 'no-cache' })
+        .then((r) => (r.ok ? r.json() : { items: [] }))
+        .then((f) => archive.years.set(y, f.items || []))
+        .catch(() => archive.years.set(y, []))
+        .finally(() => {
+          state.pastCache.clear();
+          render();
+        })
+    );
+  }
+  return archive.loading.get(y);
+}
+const allYears = () => Object.keys(archive.index?.years || {});
+const yearsReady = (ys) => ys.every((y) => archive.years.has(y) || !archive.index?.years?.[y]);
+
+/** 往期資料庫的一筆 → 新番卡片格式（合併動畫瘋、YouTube、AniList 的資訊） */
+function archiveToItem(r) {
+  const cat = state.aniByAcg.get(r.s);
+  const agency = r.ag || cat?.ag || '';
+  const aniUrl = cat ? aniRefUrl(cat.sn) : '';
+  const youtube = state.catalog
+    ? findPlaylists([r.t, r.e], state.catalog.youtube).map((p) => ({ name: p.ch, url: youtubePlaylistUrl(p.id) }))
+    : [];
+  const sites = buildSites({ title: r.t, aniUrl, agency, youtube, anilistLinks: r.l || [] });
+  const taiwan = Boolean(aniUrl || agency || sites.some((x) => x.kind === 'official'));
+  const known = r.dt || cat?.dt;
+  return {
+    id: `acg-${r.s}`,
+    acgSn: r.s,
+    title: r.t,
+    titleJa: r.j || '',
+    titleEn: r.e || '',
+    cover: r.c,
+    genre: r.g || '',
+    premiere: r.d,
+    studio: r.st || cat?.s || '',
+    agency,
+    acgUrl: `https://acg.gamer.com.tw/acgDetail.php?s=${r.s}`,
+    aniUrl,
+    anilistUrl: r.au || '',
+    sites,
+    onAniGamer: Boolean(cat),
+    taiwan,
+    twStatus: taiwan ? '' : known ? 'none' : 'unknown',
+    inQuarterly: true,
+    popularity: 0,
+  };
+}
+
+/** 往期某一季（或全年）的作品：往期資料庫 ∪ 動畫瘋目錄 */
+function pastItems(key) {
+  if (state.pastCache.has(key)) return state.pastCache.get(key);
+  const y = key.slice(0, 4);
+  const out = new Map();
+  for (const r of archive.years.get(y) || []) {
+    if (keyMatches(key, dateSeasonKey(r.d))) out.set(`acg-${r.s}`, archiveToItem(r));
+  }
+  for (const a of state.catalog?.ani || []) {
+    const id = catalogId(a);
+    if (!out.has(id) && keyMatches(key, catalogSeasonKey(a))) out.set(id, catalogToItem(a));
+  }
+  const items = [...out.values()];
+  state.pastCache.set(key, items);
+  return items;
+}
+
+/** 季度選單：下季預告、本季、往期（每年最上面有「全年」） */
 function seasonOptions() {
   const s = state.season;
   const opts = [];
@@ -337,21 +425,26 @@ function seasonOptions() {
     opts.push({ key: 'next', label: `${seasonName(s.next.year, s.next.season)}・下季預告（${s.next.items.length}）` });
   }
   if (s) opts.push({ key: 'current', label: `${seasonName(s.season.year, s.season.season)}・本季（${s.items.length}）` });
+  const counts = new Map();
+  for (const [k, n] of Object.entries(archive.index?.seasons || {})) counts.set(k, n);
   if (state.catalog) {
-    const skip = new Set([s && `${s.season.year}-${s.season.season}`, s?.next && `${s.next.year}-${s.next.season}`]);
-    const counts = new Map();
+    const cat = new Map();
     for (const a of state.catalog.ani) {
       const k = catalogSeasonKey(a);
-      if (k && !skip.has(k)) counts.set(k, (counts.get(k) || 0) + 1);
+      if (k) cat.set(k, (cat.get(k) || 0) + 1);
     }
-    const keys = [...counts.keys()].sort((x, y) => {
-      const [ya, sa] = x.split('-');
-      const [yb, sb] = y.split('-');
-      return yb - ya || SEASON_ORDER[sb] - SEASON_ORDER[sa];
-    });
-    for (const k of keys) {
-      const [y, se] = k.split('-');
-      opts.push({ key: k, label: `${SEASON_ZH[se]}季（${SEASON_MONTH[se]} 月）・${counts.get(k)} 部` });
+    for (const [k, n] of cat) counts.set(k, Math.max(counts.get(k) || 0, n));
+  }
+  const skip = new Set([s && `${s.season.year}-${s.season.season}`, s?.next && `${s.next.year}-${s.next.season}`]);
+  const years = [...new Set([...counts.keys()].map((k) => k.slice(0, 4)))].sort((a, b) => b - a);
+  for (const y of years) {
+    const total = SEASONS.reduce((t, se) => t + (counts.get(`${y}-${se}`) || 0), 0);
+    opts.push({ key: `${y}-ALL`, label: `${y} 全年・${total} 部` });
+    for (const se of [...SEASONS].reverse()) {
+      const k = `${y}-${se}`;
+      if (counts.get(k) && !skip.has(k)) {
+        opts.push({ key: k, label: `${SEASON_ZH[se]}季（${SEASON_MONTH[se]} 月）・${counts.get(k)} 部` });
+      }
     }
   }
   return opts;
@@ -367,7 +460,7 @@ function updateSeasonPicker() {
     const top = opts.filter((o) => o.key === 'next' || o.key === 'current');
     const byYear = new Map();
     for (const o of opts.filter((o) => !top.includes(o))) {
-      const y = o.key.split('-')[0];
+      const y = o.key.slice(0, 4);
       if (!byYear.has(y)) byYear.set(y, []);
       byYear.get(y).push(o);
     }
@@ -380,29 +473,75 @@ function updateSeasonPicker() {
   sel.value = state.seasonKey;
 }
 
-/** 目前選到的季度要顯示哪些作品 */
+/** 在全部季度裡搜尋（新番頁打字時） */
+function searchAll(q) {
+  const s = state.season;
+  const out = new Map();
+  const add = (a, tag) => {
+    if (!out.has(a.id) && matchesQuery(a, q)) out.set(a.id, { ...a, seasonTag: tag });
+  };
+  for (const a of s?.next?.items || []) add(a, '下季預告');
+  for (const a of s?.items || []) add(a, '本季');
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hit = (...f) => {
+    const hay = f.join(' ').toLowerCase();
+    return words.every((w) => hay.includes(w));
+  };
+  const tagOf = (k) => (k ? `${k.slice(0, 4)} ${SEASON_ZH[k.slice(5)]}` : '');
+  const rows = [];
+  for (const y of archive.years.keys()) {
+    for (const r of archive.years.get(y)) if (hit(r.t, r.j, r.e, r.g, r.st, r.ag)) rows.push(r);
+  }
+  rows.sort((a, b) => b.d.localeCompare(a.d));
+  for (const r of rows) {
+    const it = archiveToItem(r);
+    if (!out.has(it.id)) out.set(it.id, { ...it, seasonTag: tagOf(dateSeasonKey(r.d)) });
+  }
+  for (const a of state.catalog?.ani || []) {
+    if (hit(a.t, a.j, a.s, a.ag)) {
+      const it = catalogToItem(a);
+      if (!out.has(it.id)) out.set(it.id, { ...it, seasonTag: tagOf(catalogSeasonKey(a)) });
+    }
+  }
+  return [...out.values()];
+}
+
+/** 目前要顯示哪些作品 */
 function seasonView() {
   const s = state.season;
   if (!s) return { items: [], meta: '' };
   const updated = `資料更新於 ${new Date(s.generatedAt).toLocaleString('zh-TW')}`;
+
+  if (state.q) {
+    const ys = allYears();
+    ys.forEach(ensureYear);
+    const loading = !yearsReady(ys);
+    return {
+      items: searchAll(state.q),
+      search: true,
+      meta: `搜尋全部季度${loading ? '（往期資料載入中…）' : ''}・清空搜尋框就會回到原本選的季度`,
+    };
+  }
   if (state.seasonKey === 'next' && s.next) {
     return {
       items: s.next.items,
       meta: `${s.next.label}（預告）・共 ${s.next.items.length} 部・台灣代理已公布 ${s.next.items.filter((a) => a.agency).length} 部，會隨巴哈公布陸續更新・${updated}`,
     };
   }
-  if (state.seasonKey !== 'current' && state.catalog) {
-    if (!state.pastCache.has(state.seasonKey)) {
-      state.pastCache.set(
-        state.seasonKey,
-        state.catalog.ani.filter((a) => catalogSeasonKey(a) === state.seasonKey).map(catalogToItem)
-      );
-    }
-    const items = state.pastCache.get(state.seasonKey);
-    const [y, se] = state.seasonKey.split('-');
+  if (state.seasonKey !== 'current') {
+    const key = state.seasonKey;
+    const y = key.slice(0, 4);
+    ensureYear(y);
+    const items = pastItems(key);
+    const loading = !yearsReady([y]);
+    const name = key.endsWith('-ALL') ? `${y} 全年` : seasonName(y, key.slice(5));
+    const hidden = items.filter((a) => !a.taiwan).length;
     return {
       items,
-      meta: `${seasonName(y, se)}・動畫瘋有上架的 ${items.length} 部・製作公司、首播日陸續補齊中`,
+      meta:
+        `${name}・共 ${items.length} 部（台灣有播 ${items.length - hidden} 部）` +
+        (hidden && $('#f-taiwan').checked ? `・取消勾選「只看台灣有播」可看沒代理的 ${hidden} 部` : '') +
+        (loading ? '・資料載入中…' : ''),
     };
   }
   return { items: s.items, meta: `${s.season.label}・共 ${s.items.length} 部・${updated}` };
@@ -417,7 +556,7 @@ function render() {
   const seasonItems = view.items;
   state.viewById = new Map(seasonItems.map((a) => [a.id, a]));
 
-  const twFilter = $('#f-taiwan').checked && state.seasonKey !== 'next';
+  const twFilter = $('#f-taiwan').checked && (view.search || state.seasonKey !== 'next');
   $('#count-season').textContent = seasonItems.filter((a) => !twFilter || a.taiwan).length;
   $('#count-towatch').textContent = towatch.length;
   $('#count-watched').textContent = watched.length;
@@ -435,11 +574,15 @@ function render() {
     const onlyAni = $('#f-ani').checked;
     const hideListed = $('#f-hide-listed').checked;
     list = seasonItems.filter(
-      (a) => (!onlyTW || a.taiwan) && (!onlyAni || a.onAniGamer) && (!hideListed || !store.get(a.id)) && matchesQuery(a, state.q)
+      (a) => (!onlyTW || a.taiwan) && (!onlyAni || a.onAniGamer) && (!hideListed || !store.get(a.id)) && (view.search || matchesQuery(a, state.q))
     );
-    list.sort(sorter(state.sort.season));
+    if (!view.search) list.sort(sorter(state.sort.season));
+    const total = list.length;
+    if (view.search && total > SEARCH_LIMIT) list = list.slice(0, SEARCH_LIMIT);
     html = list.map(seasonCard).join('');
-    $('#meta').textContent = view.meta;
+    $('#meta').textContent = view.search
+      ? `${view.meta}・找到 ${total} 部${total > SEARCH_LIMIT ? `（顯示前 ${SEARCH_LIMIT} 部，請再多打幾個字）` : ''}`
+      : view.meta;
   } else {
     list = (state.tab === 'towatch' ? towatch : watched).filter((a) => matchesQuery(a, state.q));
     list.sort(sorter(state.sort[state.tab]));
@@ -455,7 +598,7 @@ function render() {
     : state.tab === 'season'
       ? state.season ? '沒有符合篩選條件的動畫。' : '新番資料載入中…'
       : state.tab === 'towatch'
-        ? '待看清單是空的，到「本季新番」按「＋ 加入待看」，或用「搜尋 / 手動新增」加入。'
+        ? '待看清單是空的，到「新番」按「＋ 加入待看」，或用「搜尋 / 手動新增」加入。'
         : '還沒有看完的動畫。';
 }
 
@@ -701,6 +844,7 @@ async function anilistSearch(q) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({ query: ANILIST_QUERY, variables: { q } }),
+    signal: AbortSignal.timeout(15_000),
   });
   const json = await res.json();
   return json.data?.Page?.media || [];
@@ -974,7 +1118,7 @@ if (['season', 'towatch', 'watched'].includes(initialTab)) {
   $$('.tabs button').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.tab === initialTab)));
 }
 render();
-loadSeason().then(loadCatalog);
+Promise.all([loadSeason(), loadArchiveIndex()]).then(loadCatalog);
 store.syncNow();
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') store.syncNow();

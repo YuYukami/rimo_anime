@@ -16,8 +16,12 @@ function parseAcgList(html) {
     if (!sn) return;
     const meta = $b.find('.ACG-mainbox2 > ul').first().find('li').first().text().trim();
     const [genre, date] = meta.split('/').map((s) => s.trim());
+    // 封面 alt 依序是「中文名,日文名,英文名」（英文名本身可能含逗號）
+    const names = ($b.find('.ACG-mainbox2B img').attr('alt') || '').split(',');
     items.push({
       acgSn: sn,
+      titleJa: (names[1] || '').trim(),
+      titleEn: names.slice(2).join(',').trim(),
       title: link.text().trim(),
       genre: genre || '',
       date: /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : '',
@@ -40,6 +44,14 @@ export async function fetchQuarterly({ maxPages = 15 } = {}) {
     if (!added || !hasNext) break;
   }
   return [...out.values()];
+}
+
+/** ACG「已播映」列表的某一頁（依首播日由新到舊，包含台灣沒代理的作品），回傳 { items, lastPage } */
+export async function fetchAiredPage(page) {
+  const html = await fetchText(`${ACG}index.php?page=${page}&p=ANIME&t=1`);
+  const { items } = parseAcgList(html);
+  const nums = [...html.matchAll(/page=(\d+)&p=ANIME&t=1/gi)].map((m) => Number(m[1]));
+  return { items, lastPage: nums.length ? Math.max(...nums) : page };
 }
 
 /**

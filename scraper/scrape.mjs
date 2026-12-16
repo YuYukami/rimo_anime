@@ -23,6 +23,7 @@ import {
   nextSeason,
 } from './anilist.mjs';
 import { fetchPlaylists, playlistUrl } from './youtube.mjs';
+import { updateArchive } from './archive.mjs';
 import { buildSites } from '../docs/js/sites.js';
 import { findPlaylists } from '../docs/js/match.js';
 import { mapLimit, log, sleep } from './util.mjs';
@@ -30,6 +31,7 @@ import { mapLimit, log, sleep } from './util.mjs';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'docs/data/season.json');
 const CATALOG = resolve(ROOT, 'docs/data/catalog.json');
+const ARCHIVE_DIR = resolve(ROOT, 'docs/data/acg');
 const DAY = 24 * 3600 * 1000;
 const DETAIL_TTL = 7 * DAY; // 本季作品頁快取
 const UPCOMING_TTL = 3 * DAY; // 下一季資訊變動快（代理商、首播日陸續公布），快取短一點
@@ -350,6 +352,16 @@ async function main() {
   };
   await mkdir(dirname(OUT), { recursive: true });
   await writeFile(OUT, JSON.stringify(out, null, 1) + '\n', 'utf8');
+  // 7) 往期資料庫（巴哈「已播映」全部作品，包含台灣沒代理的）
+  try {
+    const known = new Map();
+    for (const a of catalog.ani) if (a.acg && a.dt) known.set(a.acg, { agency: a.ag, studio: a.s });
+    for (const it of all) known.set(it.acgSn, { agency: it.agency, studio: it.studio });
+    await updateArchive(ARCHIVE_DIR, { knownDetails: known });
+  } catch (err) {
+    log('往期資料庫更新失敗（略過）：', err.message);
+  }
+
   log(`完成：本季 ${items.length} 部（台灣有播 ${items.filter((i) => i.taiwan).length} 部）、下一季 ${nextItems.length} 部 → ${OUT}`);
 }
 
