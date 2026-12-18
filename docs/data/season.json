@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:24:56.005Z",
+ "generatedAt": "2026-12-18T01:05:48.889Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,242 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "149355",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149355",
-    "title": "FX 戰士久留美",
-    "titleJa": "FX戦士くるみちゃん",
-    "titleEn": "FX Fighter Kurumi-chan",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
-    "genre": "社會寫實",
-    "broadcast": "電視",
-    "ageRating": "輔15級",
-    "premiereJP": "2026-10-01",
-    "premiereTW": "2026-10-01",
-    "episodes": "",
-    "studio": "Passione",
-    "agency": "羚邦",
-    "official": "https://fxkurumi-info.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114196",
-   "id": "acg-149355",
-   "acgSn": "149355",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149355",
-   "title": "FX 戰士久留美",
-   "titleJa": "FX戦士くるみちゃん",
-   "titleEn": "FX Fighter Kurumi-chan",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/55/0000149355.JPG",
-   "genre": "社會寫實",
-   "broadcast": "電視",
-   "ageRating": "輔15級",
-   "premiereTW": "2026-10-01",
-   "premiereJP": "2026-10-01",
-   "studio": "Passione",
-   "agency": "羚邦",
-   "official": "https://fxkurumi-info.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4.9,
-   "popularity": 90469,
-   "inQuarterly": true,
-   "anilistId": 206401,
-   "anilistUrl": "https://anilist.co/anime/206401",
-   "totalEpisodes": 12,
-   "genres": [
-    "Drama",
-    "Slice of Life"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://crunchyroll.com/series/GT00384001/fx-fighter-kurumi-chan"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51705",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLTLb2byRtEek",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLTQxh5nM9A2w",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-01"
-  },
-  {
-   "detail": {
-    "acgSn": "152869",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152869",
-    "title": "冰之城牆 第二季",
-    "titleJa": "氷の城壁 第2期",
-    "titleEn": "THE RAMPARTS OF ICE Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
-    "genre": "青春校園",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereJP": "2026-10-01",
-    "premiereTW": "2026-10-01",
-    "episodes": "",
-    "studio": "Studio KAI",
-    "agency": "Netflix",
-    "official": "https://korinojoheki-pr.com/",
-    "aniUrl": "",
-    "aniEpisodes": 0
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "",
-   "id": "acg-152869",
-   "acgSn": "152869",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152869",
-   "title": "冰之城牆 第二季",
-   "titleJa": "氷の城壁 第2期",
-   "titleEn": "THE RAMPARTS OF ICE Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000152869.JPG",
-   "genre": "青春校園",
-   "broadcast": "電視",
-   "ageRating": "不明",
-   "premiereTW": "2026-10-01",
-   "premiereJP": "2026-10-01",
-   "studio": "Studio KAI",
-   "agency": "Netflix",
-   "official": "https://korinojoheki-pr.com/",
-   "aniUrl": "",
-   "latestEpisode": "",
-   "onAniGamer": false,
-   "rating": null,
-   "popularity": 22,
-   "inQuarterly": true,
-   "anilistId": 213805,
-   "anilistUrl": "https://anilist.co/anime/213805",
-   "totalEpisodes": 13,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798124160,
-    "episode": 13
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-   "anilistLinks": [
-    {
-     "site": "Netflix",
-     "url": "https://www.netflix.com/title/82031882"
-    }
-   ],
-   "sites": [
-    {
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/82031882",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-01"
-  },
-  {
-   "detail": {
-    "acgSn": "151577",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151577",
-    "title": "黑化吧！聖女大人 第二季",
-    "titleJa": "傷だらけ聖女より報復をこめて Season2",
-    "titleEn": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-01",
-    "premiereTW": "2026-10-02",
-    "episodes": "",
-    "studio": "Imagica Infos、Imageworks Studio",
-    "agency": "羚邦",
-    "official": "https://animationid.com/kizudarakeseijo2/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114198",
-   "id": "acg-151577",
-   "acgSn": "151577",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151577",
-   "title": "黑化吧！聖女大人 第二季",
-   "titleJa": "傷だらけ聖女より報復をこめて Season2",
-   "titleEn": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/77/0000151577.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-02",
-   "premiereJP": "2026-10-01",
-   "studio": "Imagica Infos、Imageworks Studio",
-   "agency": "羚邦",
-   "official": "https://animationid.com/kizudarakeseijo2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4,
-   "popularity": 11675,
-   "inQuarterly": true,
-   "anilistId": 212144,
-   "anilistUrl": "https://anilist.co/anime/212144",
-   "totalEpisodes": null,
-   "genres": [
-    "Fantasy",
-    "Romance"
-   ],
-   "format": "TV_SHORT",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
-   "anilistLinks": [
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLcnM8O8NMtiU"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51761",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLCKGkGXkIuDs",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLcnM8O8NMtiU",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-02"
-  },
   {
    "detail": {
     "acgSn": "139962",
@@ -4217,7 +3981,7 @@
    "inQuarterly": true,
    "anilistId": 212503,
    "anilistUrl": "https://anilist.co/anime/212503",
-   "totalEpisodes": null,
+   "totalEpisodes": 12,
    "genres": [
     "Action",
     "Adventure",
@@ -4225,8 +3989,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797524880,
-    "episode": 11
+    "airingAt": 1798133280,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
    "anilistLinks": [
@@ -5256,6 +5020,53 @@
    ],
    "taiwan": true,
    "premiere": "2026-11-26"
+  },
+  {
+   "detail": {
+    "acgSn": "156233",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156233",
+    "title": "雷岡恩：黑暗星城",
+    "titleJa": "",
+    "titleEn": "RAY GUNN",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/33/0000156233.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereJP": "2026-12-18",
+    "premiereTW": "",
+    "episodes": "",
+    "studio": "SKYDANCE animation",
+    "agency": "",
+    "official": "",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-18T01:05:48.889Z",
+   "aniAnimeSn": "",
+   "id": "acg-156233",
+   "acgSn": "156233",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156233",
+   "title": "雷岡恩：黑暗星城",
+   "titleJa": "",
+   "titleEn": "RAY GUNN",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/33/0000156233.JPG",
+   "genre": "科幻未來",
+   "broadcast": "電視",
+   "ageRating": "不明",
+   "premiereTW": "",
+   "premiereJP": "2026-12-18",
+   "studio": "SKYDANCE animation",
+   "agency": "",
+   "official": "",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "rating": null,
+   "popularity": 0,
+   "inQuarterly": true,
+   "sites": [],
+   "taiwan": false,
+   "premiere": "2026-12-18"
   },
   {
    "detail": {
@@ -6677,6 +6488,75 @@
    },
    {
     "detail": {
+     "acgSn": "153053",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153053",
+     "title": "虎鶇 -TSUGUMI PROJECT-",
+     "titleJa": "虎鶫 －TSUGUMI PROJECT－",
+     "titleEn": "Tsugumi Project",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000153053.JPG",
+     "genre": "科幻未來",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-07",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "曉",
+     "agency": "羚邦",
+     "official": "https://toratsugumi.jp/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-17T16:24:56.005Z",
+    "aniAnimeSn": "",
+    "id": "acg-153053",
+    "acgSn": "153053",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153053",
+    "title": "虎鶇 -TSUGUMI PROJECT-",
+    "titleJa": "虎鶫 －TSUGUMI PROJECT－",
+    "titleEn": "Tsugumi Project",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000153053.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-07",
+    "studio": "曉",
+    "agency": "羚邦",
+    "official": "https://toratsugumi.jp/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 609,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 214055,
+    "anilistUrl": "https://anilist.co/anime/214055",
+    "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799332200,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+    "anilistLinks": [],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%99%8E%E9%B6%87%20-TSUGUMI%20PROJECT-",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-07"
+   },
+   {
+    "detail": {
      "acgSn": "155351",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155351",
      "title": "Charisma",
@@ -6798,75 +6678,6 @@
     "anilistLinks": [],
     "sites": [],
     "taiwan": false,
-    "premiere": "2027-01-07"
-   },
-   {
-    "detail": {
-     "acgSn": "153053",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153053",
-     "title": "虎鶇 -TSUGUMI PROJECT-",
-     "titleJa": "虎鶫 －TSUGUMI PROJECT－",
-     "titleEn": "Tsugumi Project",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000153053.JPG",
-     "genre": "科幻未來",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-07",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "曉",
-     "agency": "羚邦",
-     "official": "https://toratsugumi.jp/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-17T16:24:56.005Z",
-    "aniAnimeSn": "",
-    "id": "acg-153053",
-    "acgSn": "153053",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153053",
-    "title": "虎鶇 -TSUGUMI PROJECT-",
-    "titleJa": "虎鶫 －TSUGUMI PROJECT－",
-    "titleEn": "Tsugumi Project",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/53/0000153053.JPG",
-    "genre": "科幻未來",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-07",
-    "studio": "曉",
-    "agency": "羚邦",
-    "official": "https://toratsugumi.jp/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 609,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 214055,
-    "anilistUrl": "https://anilist.co/anime/214055",
-    "totalEpisodes": null,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Sci-Fi"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799332200,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
-    "anilistLinks": [],
-    "sites": [
-     {
-      "name": "Ani-One YouTube",
-      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%99%8E%E9%B6%87%20-TSUGUMI%20PROJECT-",
-      "kind": "search"
-     }
-    ],
-    "taiwan": true,
     "premiere": "2027-01-07"
    },
    {
@@ -7269,10 +7080,86 @@
      "airingAt": 1799421300,
      "episode": 1
     },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-m3EHJ33Y8jgT.png",
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
     "anilistLinks": [],
     "sites": [],
     "taiwan": false,
+    "premiere": "2027-01-08"
+   },
+   {
+    "detail": {
+     "acgSn": "156296",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156296",
+     "title": "再一次的青春",
+     "titleJa": "アオハル・ワンスモア",
+     "titleEn": "",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000156296.JPG",
+     "genre": "戀愛",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-08",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "Imagica Infos × Imageworks Studio",
+     "agency": "羚邦",
+     "official": "",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-18T01:05:48.889Z",
+    "aniAnimeSn": "",
+    "id": "acg-156296",
+    "acgSn": "156296",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156296",
+    "title": "再一次的青春",
+    "titleJa": "アオハル・ワンスモア",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/96/0000156296.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-08",
+    "studio": "Imagica Infos × Imageworks Studio",
+    "agency": "羚邦",
+    "official": "",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 0,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 216404,
+    "anilistUrl": "https://anilist.co/anime/216404",
+    "totalEpisodes": null,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "format": "TV",
+    "nextAiring": null,
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216404-FnJwb9h3Bn0Y.jpg",
+    "anilistLinks": [
+     {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/@BALLOON.project"
+     }
+    ],
+    "sites": [
+     {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@BALLOON.project",
+      "kind": "official"
+     },
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%86%8D%E4%B8%80%E6%AC%A1%E7%9A%84%E9%9D%92%E6%98%A5",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-08"
    },
    {
