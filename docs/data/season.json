@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:57:35.267Z",
+ "generatedAt": "2026-12-19T15:25:52.494Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -64,8 +64,8 @@
    ],
    "format": "ONA",
    "nextAiring": {
-    "airingAt": 1797681600,
-    "episode": 12
+    "airingAt": 1798286400,
+    "episode": 13
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
    "anilistLinks": [
@@ -129,7 +129,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.2,
-   "popularity": 8701,
+   "popularity": 8733,
    "inQuarterly": true,
    "anilistId": 187316,
    "anilistUrl": "https://anilist.co/anime/187316",
@@ -224,7 +224,7 @@
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 43835,
+   "popularity": 43871,
    "inQuarterly": true,
    "anilistId": 187402,
    "anilistUrl": "https://anilist.co/anime/187402",
@@ -235,10 +235,7 @@
     "Fantasy"
    ],
    "format": "ONA",
-   "nextAiring": {
-    "airingAt": 1797685200,
-    "episode": 13
-   },
+   "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg",
    "anilistLinks": [
     {
@@ -324,7 +321,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 5,
-   "popularity": 46162,
+   "popularity": 46264,
    "inQuarterly": true,
    "anilistId": 195604,
    "anilistUrl": "https://anilist.co/anime/195604",
@@ -334,10 +331,7 @@
     "Fantasy"
    ],
    "format": "TV",
-   "nextAiring": {
-    "airingAt": 1797688800,
-    "episode": 12
-   },
+   "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
    "anilistLinks": [
     {
@@ -428,8 +422,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797690600,
-    "episode": 11
+    "airingAt": 1798295400,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
    "anilistLinks": [
@@ -483,7 +477,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 21217,
+   "popularity": 21230,
    "inQuarterly": true,
    "anilistId": 216557,
    "anilistUrl": "https://anilist.co/anime/216557",
@@ -494,7 +488,7 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1798245000,
+    "airingAt": 1799454600,
     "episode": 13
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-b72dAqbVEDO7.jpg",
@@ -576,10 +570,7 @@
    "totalEpisodes": null,
    "genres": [],
    "format": "TV",
-   "nextAiring": {
-    "airingAt": 1797665340,
-    "episode": 12
-   },
+   "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png",
    "anilistLinks": [
     {
@@ -703,8 +694,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797672300,
-    "episode": 11
+    "airingAt": 1798277100,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
    "anilistLinks": [
@@ -769,7 +760,7 @@
    "latestEpisode": "第12集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 43804,
+   "popularity": 43871,
    "inQuarterly": true,
    "anilistId": 169581,
    "anilistUrl": "https://anilist.co/anime/169581",
@@ -782,10 +773,7 @@
     "Romance"
    ],
    "format": "ONA",
-   "nextAiring": {
-    "airingAt": 1797692400,
-    "episode": 13
-   },
+   "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169581-UlAviVH36Hxi.png",
    "anilistLinks": [
     {
@@ -849,7 +837,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 3.7,
-   "popularity": 49348,
+   "popularity": 49398,
    "inQuarterly": true,
    "anilistId": 202250,
    "anilistUrl": "https://anilist.co/anime/202250",
@@ -945,7 +933,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.1,
-   "popularity": 12997,
+   "popularity": 13007,
    "inQuarterly": true,
    "anilistId": 209562,
    "anilistUrl": "https://anilist.co/anime/209562",
@@ -955,10 +943,7 @@
     "Mecha"
    ],
    "format": "TV",
-   "nextAiring": {
-    "airingAt": 1797690600,
-    "episode": 12
-   },
+   "nextAiring": null,
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
    "anilistLinks": [
     {
@@ -1022,7 +1007,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 46290,
+   "popularity": 46342,
    "inQuarterly": true,
    "anilistId": 186541,
    "anilistUrl": "https://anilist.co/anime/186541",
@@ -1176,7 +1161,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 8319,
+   "popularity": 8350,
    "inQuarterly": true,
    "anilistId": 191788,
    "anilistUrl": "https://anilist.co/anime/191788",
@@ -1265,7 +1250,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.7,
-   "popularity": 19861,
+   "popularity": 19890,
    "inQuarterly": true,
    "anilistId": 200455,
    "anilistUrl": "https://anilist.co/anime/200455",
@@ -1338,7 +1323,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 12696,
+   "popularity": 12713,
    "inQuarterly": true,
    "anilistId": 202079,
    "anilistUrl": "https://anilist.co/anime/202079",
@@ -1569,7 +1554,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4,
-   "popularity": 6244,
+   "popularity": 6250,
    "inQuarterly": true,
    "anilistId": 209463,
    "anilistUrl": "https://anilist.co/anime/209463",
@@ -1778,7 +1763,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 6596,
+   "popularity": 6607,
    "inQuarterly": true,
    "anilistId": 218011,
    "anilistUrl": "https://anilist.co/anime/218011",
@@ -2061,7 +2046,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 5,
-   "popularity": 109243,
+   "popularity": 109409,
    "inQuarterly": true,
    "anilistId": 191656,
    "anilistUrl": "https://anilist.co/anime/191656",
@@ -2225,7 +2210,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.3,
-   "popularity": 34218,
+   "popularity": 34248,
    "inQuarterly": true,
    "anilistId": 209219,
    "anilistUrl": "https://anilist.co/anime/209219",
@@ -2328,7 +2313,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 43940,
+   "popularity": 44068,
    "inQuarterly": true,
    "anilistId": 207191,
    "anilistUrl": "https://anilist.co/anime/207191",
@@ -2400,7 +2385,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.7,
-   "popularity": 17297,
+   "popularity": 17339,
    "inQuarterly": true,
    "anilistId": 160803,
    "anilistUrl": "https://anilist.co/anime/160803",
@@ -2492,7 +2477,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 15267,
+   "popularity": 15305,
    "inQuarterly": true,
    "anilistId": 200294,
    "anilistUrl": "https://anilist.co/anime/200294",
@@ -2578,7 +2563,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 68226,
+   "popularity": 68395,
    "inQuarterly": true,
    "anilistId": 206949,
    "anilistUrl": "https://anilist.co/anime/206949",
@@ -2668,7 +2653,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 87122,
+   "popularity": 87360,
    "inQuarterly": true,
    "anilistId": 207329,
    "anilistUrl": "https://anilist.co/anime/207329",
@@ -2765,7 +2750,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.6,
-   "popularity": 34375,
+   "popularity": 34412,
    "inQuarterly": true,
    "anilistId": 209502,
    "anilistUrl": "https://anilist.co/anime/209502",
@@ -2851,7 +2836,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3.5,
-   "popularity": 5365,
+   "popularity": 5366,
    "inQuarterly": true,
    "anilistId": 187990,
    "anilistUrl": "https://anilist.co/anime/187990",
@@ -2937,7 +2922,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.7,
-   "popularity": 28919,
+   "popularity": 28975,
    "inQuarterly": true,
    "anilistId": 152677,
    "anilistUrl": "https://anilist.co/anime/152677",
@@ -3017,7 +3002,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 34798,
+   "popularity": 34877,
    "inQuarterly": true,
    "anilistId": 176314,
    "anilistUrl": "https://anilist.co/anime/176314",
@@ -3104,7 +3089,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 14351,
+   "popularity": 14377,
    "inQuarterly": true,
    "anilistId": 435,
    "anilistUrl": "https://anilist.co/anime/435",
@@ -3217,7 +3202,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 49794,
+   "popularity": 49957,
    "inQuarterly": true,
    "anilistId": 211778,
    "anilistUrl": "https://anilist.co/anime/211778",
@@ -3313,7 +3298,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.6,
-   "popularity": 32274,
+   "popularity": 32361,
    "inQuarterly": true,
    "anilistId": 172192,
    "anilistUrl": "https://anilist.co/anime/172192",
@@ -3400,7 +3385,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3,
-   "popularity": 6931,
+   "popularity": 6940,
    "inQuarterly": true,
    "anilistId": 213068,
    "anilistUrl": "https://anilist.co/anime/213068",
@@ -3477,7 +3462,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 13254,
+   "popularity": 13346,
    "inQuarterly": true,
    "anilistId": 199594,
    "anilistUrl": "https://anilist.co/anime/199594",
@@ -3562,7 +3547,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.2,
-   "popularity": 25330,
+   "popularity": 25441,
    "inQuarterly": true,
    "anilistId": 212503,
    "anilistUrl": "https://anilist.co/anime/212503",
@@ -3649,7 +3634,7 @@
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 38944,
+   "popularity": 39079,
    "inQuarterly": true,
    "anilistId": 186742,
    "anilistUrl": "https://anilist.co/anime/186742",
@@ -3726,7 +3711,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 47149,
+   "popularity": 47248,
    "inQuarterly": true,
    "anilistId": 205909,
    "anilistUrl": "https://anilist.co/anime/205909",
@@ -3803,7 +3788,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.3,
-   "popularity": 12430,
+   "popularity": 12438,
    "inQuarterly": true,
    "anilistId": 195571,
    "anilistUrl": "https://anilist.co/anime/195571",
@@ -3815,8 +3800,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797669000,
-    "episode": 11
+    "airingAt": 1798273800,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
    "anilistLinks": [
@@ -3893,8 +3878,8 @@
    ],
    "format": "TV",
    "nextAiring": {
-    "airingAt": 1797691500,
-    "episode": 11
+    "airingAt": 1798296300,
+    "episode": 12
    },
    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
    "anilistLinks": [
@@ -3948,7 +3933,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.7,
-   "popularity": 41124,
+   "popularity": 41224,
    "inQuarterly": true,
    "anilistId": 205896,
    "anilistUrl": "https://anilist.co/anime/205896",
@@ -4155,7 +4140,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 3.5,
-   "popularity": 6171,
+   "popularity": 6170,
    "inQuarterly": true,
    "anilistId": 179876,
    "anilistUrl": "https://anilist.co/anime/179876",
@@ -4241,7 +4226,7 @@
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "rating": null,
-   "popularity": 219,
+   "popularity": 230,
    "inQuarterly": true,
    "anilistId": 214593,
    "anilistUrl": "https://anilist.co/anime/214593",
@@ -4727,38 +4712,38 @@
     "detail": {
      "acgSn": "155461",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
-     "title": "魂環",
+     "title": "Spirit Circle -魂環-",
      "titleJa": "スピリットサークル -魂環-",
-     "titleEn": "",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG?v=1797252211",
+     "titleEn": "Spirit Circle",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
      "genre": "奇幻冒險",
      "broadcast": "電視",
      "ageRating": "不明",
      "premiereJP": "2026-12-27",
      "premiereTW": "",
      "episodes": "",
-     "studio": "NAGOMI × EOTA",
-     "agency": "",
+     "studio": "NAGOMI、EOTA",
+     "agency": "REMOW",
      "official": "https://www.spiritcircle.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155461",
     "acgSn": "155461",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
-    "title": "魂環",
+    "title": "Spirit Circle -魂環-",
     "titleJa": "スピリットサークル -魂環-",
-    "titleEn": "",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG?v=1797252211",
+    "titleEn": "Spirit Circle",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
     "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2026-12-27",
-    "studio": "NAGOMI × EOTA",
-    "agency": "",
+    "studio": "NAGOMI、EOTA",
+    "agency": "REMOW",
     "official": "https://www.spiritcircle.jp/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -4767,8 +4752,36 @@
     "popularity": 6,
     "inQuarterly": true,
     "upcoming": true,
-    "sites": [],
-    "taiwan": false,
+    "anilistId": 219548,
+    "anilistUrl": "https://anilist.co/anime/219548",
+    "totalEpisodes": 18,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance",
+     "Sci-Fi",
+     "Supernatural"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1798362000,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
+    "sites": [
+     {
+      "name": "REMOW（搜尋）",
+      "url": "https://www.youtube.com/results?search_query=REMOW%20Spirit%20Circle%20-%E9%AD%82%E7%92%B0-",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2026-12-27"
    },
    {
@@ -4786,12 +4799,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "STUDIO LINGS",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://odebuakujo-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149867",
     "acgSn": "149867",
@@ -4806,7 +4819,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-01",
     "studio": "STUDIO LINGS",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://odebuakujo-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -4835,7 +4848,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-01"
    },
    {
@@ -4853,12 +4866,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "OLM",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://nekoryuu-pr.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-154565",
     "acgSn": "154565",
@@ -4873,7 +4886,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-02",
     "studio": "OLM",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://nekoryuu-pr.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -4901,8 +4914,14 @@
       "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%B2%93%E8%88%87%E9%BE%8D%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-02"
    },
    {
@@ -4920,12 +4939,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "BLADE",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://himehimo.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-143807",
     "acgSn": "143807",
@@ -4940,7 +4959,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "BLADE",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://himehimo.jp/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -4972,7 +4991,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-03"
    },
    {
@@ -4990,12 +5009,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Studio Elle",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://asley-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149690",
     "acgSn": "149690",
@@ -5010,7 +5029,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "Studio Elle",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://asley-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5040,8 +5059,14 @@
       "url": "https://www.crunchyroll.com/series/GT00392393"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%82%A0%E4%B9%85%E6%84%9A%E8%80%85%EF%BC%8E%E9%98%BF%E8%8C%B2%E5%88%A9%E7%9A%84%E8%B3%A2%E8%80%85%E4%B9%8B%E9%81%93",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-03"
    },
    {
@@ -5059,12 +5084,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Wolfs Bane、Lightbox",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://onnashisho.deregula.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153543",
     "acgSn": "153543",
@@ -5079,7 +5104,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-03",
     "studio": "Wolfs Bane、Lightbox",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://onnashisho.deregula.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5110,7 +5135,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-03"
    },
    {
@@ -5133,7 +5158,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149623",
     "acgSn": "149623",
@@ -5201,12 +5226,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "J.C.STAFF",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://zatsuyofuyo-pr.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150491",
     "acgSn": "150491",
@@ -5221,7 +5246,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "J.C.STAFF",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://zatsuyofuyo-pr.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5247,7 +5272,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-04"
    },
    {
@@ -5265,12 +5290,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "YANCHESTER",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://arafo-kenja.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-151042",
     "acgSn": "151042",
@@ -5285,7 +5310,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "YANCHESTER",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://arafo-kenja.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5315,7 +5340,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-04"
    },
    {
@@ -5333,12 +5358,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "project No.9",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://www.sudachi-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152722",
     "acgSn": "152722",
@@ -5353,13 +5378,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-04",
     "studio": "project No.9",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://www.sudachi-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1757,
+    "popularity": 2007,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213497,
@@ -5392,6 +5417,11 @@
       "name": "YouTube",
       "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
       "kind": "official"
+     },
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%95%9F%E7%A8%8B%E7%9A%84%E9%AD%94%E7%8E%8B%E5%9F%8E",
+      "kind": "search"
      }
     ],
     "taiwan": true,
@@ -5412,12 +5442,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Synergy SP",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://monaxmedaka.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-144422",
     "acgSn": "144422",
@@ -5432,7 +5462,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "Synergy SP",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://monaxmedaka.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5461,7 +5491,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-05"
    },
    {
@@ -5479,12 +5509,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "MAHO FILM",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://matsurika-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150213",
     "acgSn": "150213",
@@ -5499,7 +5529,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "MAHO FILM",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://matsurika-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5529,7 +5559,7 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-05"
    },
    {
@@ -5547,12 +5577,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "BONES",
-     "agency": "",
+     "agency": "木棉花",
      "official": "https://www.marriagetoxin-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152829",
     "acgSn": "152829",
@@ -5567,13 +5597,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-05",
     "studio": "BONES",
-    "agency": "",
+    "agency": "木棉花",
     "official": "https://www.marriagetoxin-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2206,
+    "popularity": 3453,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213752,
@@ -5597,8 +5627,14 @@
       "url": "https://www.crunchyroll.com/series/GT00371857/marriagetoxin"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "木棉花 YouTube",
+      "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-05"
    },
    {
@@ -5671,7 +5707,7 @@
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137340",
      "title": "淘氣！刀劍亂舞",
      "titleJa": "わんぱく！刀剣乱舞",
-     "titleEn": "",
+     "titleEn": "Wanpaku! Touken Ranbu",
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000137340.JPG",
      "genre": "其他",
      "broadcast": "電視",
@@ -5680,19 +5716,19 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Fanworks",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://touken-ranbu.athree3pr.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-137340",
     "acgSn": "137340",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137340",
     "title": "淘氣！刀劍亂舞",
     "titleJa": "わんぱく！刀剣乱舞",
-    "titleEn": "",
+    "titleEn": "Wanpaku! Touken Ranbu",
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/40/0000137340.JPG",
     "genre": "其他",
     "broadcast": "電視",
@@ -5700,7 +5736,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Fanworks",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://touken-ranbu.athree3pr.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5741,6 +5777,11 @@
       "name": "YouTube",
       "url": "https://www.youtube.com/playlist",
       "kind": "official"
+     },
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%B7%98%E6%B0%A3%EF%BC%81%E5%88%80%E5%8A%8D%E4%BA%82%E8%88%9E",
+      "kind": "search"
      }
     ],
     "taiwan": true,
@@ -5761,12 +5802,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "J.C.STAFF",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://nabetama.asmik-ace.co.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152724",
     "acgSn": "152724",
@@ -5781,7 +5822,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "J.C.STAFF",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://nabetama.asmik-ace.co.jp/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -5803,8 +5844,14 @@
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%94%A8%E9%8D%8B%E5%AD%90%E6%93%8B%E5%AD%90%E5%BD%88%E7%9A%84%E5%90%8C%E6%99%82",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-06"
    },
    {
@@ -5822,12 +5869,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Studio Deen",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://www.soudouki.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153567",
     "acgSn": "153567",
@@ -5842,13 +5889,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-06",
     "studio": "Studio Deen",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://www.soudouki.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2016,
+    "popularity": 2333,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209221,
@@ -5871,76 +5918,14 @@
       "url": "https://www.crunchyroll.com/"
      }
     ],
-    "sites": [],
-    "taiwan": false,
-    "premiere": "2027-01-06"
-   },
-   {
-    "detail": {
-     "acgSn": "154318",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154318",
-     "title": "SSS 級死而復生的獵人",
-     "titleJa": "死して生きるSSS級ハンター",
-     "titleEn": "SSS-CLASS REVIVAL HUNTER",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
-     "genre": "奇幻冒險",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-06",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "Studio fu（日本）",
-     "agency": "",
-     "official": "https://sss-revival.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-    "aniAnimeSn": "",
-    "id": "acg-154318",
-    "acgSn": "154318",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154318",
-    "title": "SSS 級死而復生的獵人",
-    "titleJa": "死して生きるSSS級ハンター",
-    "titleEn": "SSS-CLASS REVIVAL HUNTER",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-06",
-    "studio": "Studio fu（日本）",
-    "agency": "",
-    "official": "https://sss-revival.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 2345,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 216624,
-    "anilistUrl": "https://anilist.co/anime/216624",
-    "totalEpisodes": null,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Fantasy"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799250300,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
-    "anilistLinks": [
+    "sites": [
      {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%95%B0%E4%B8%96%E7%95%8C%E8%BD%89%E7%94%9F%E9%A8%B7%E5%8B%95%E8%A8%98",
+      "kind": "search"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-06"
    },
    {
@@ -5963,7 +5948,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-154669",
     "acgSn": "154669",
@@ -6013,6 +5998,80 @@
    },
    {
     "detail": {
+     "acgSn": "154318",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154318",
+     "title": "SSS 級死而復生的獵人",
+     "titleJa": "死して生きるSSS級ハンター",
+     "titleEn": "SSS-CLASS REVIVAL HUNTER",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
+     "genre": "奇幻冒險",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-06",
+     "premiereTW": "2027-01-07",
+     "episodes": "",
+     "studio": "Studio fu",
+     "agency": "羚邦",
+     "official": "https://sss-revival.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
+    "aniAnimeSn": "",
+    "id": "acg-154318",
+    "acgSn": "154318",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154318",
+    "title": "SSS 級死而復生的獵人",
+    "titleJa": "死して生きるSSS級ハンター",
+    "titleEn": "SSS-CLASS REVIVAL HUNTER",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "2027-01-07",
+    "premiereJP": "2027-01-06",
+    "studio": "Studio fu",
+    "agency": "羚邦",
+    "official": "https://sss-revival.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 2754,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 216624,
+    "anilistUrl": "https://anilist.co/anime/216624",
+    "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799250300,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20SSS%20%E7%B4%9A%E6%AD%BB%E8%80%8C%E5%BE%A9%E7%94%9F%E7%9A%84%E7%8D%B5%E4%BA%BA",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-07"
+   },
+   {
+    "detail": {
      "acgSn": "149048",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149048",
      "title": "你是地雷系女子嗎？地原同學",
@@ -6031,7 +6090,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149048",
     "acgSn": "149048",
@@ -6094,12 +6153,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Studio Palette",
-     "agency": "",
+     "agency": "Crunchyroll",
      "official": "https://boukensha-license-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149169",
     "acgSn": "149169",
@@ -6114,7 +6173,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-07",
     "studio": "Studio Palette",
-    "agency": "",
+    "agency": "Crunchyroll",
     "official": "https://boukensha-license-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -6144,14 +6203,14 @@
      }
     ],
     "sites": [],
-    "taiwan": false,
+    "taiwan": true,
     "premiere": "2027-01-07"
    },
    {
     "detail": {
      "acgSn": "152723",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152723",
-     "title": "通過扭蛋增加同伴，組成最強的美少女軍團",
+     "title": "通過扭蛋增加同伴͏，組建成最強的美少女軍團",
      "titleJa": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
      "titleEn": "Gacha Girls Corps",
      "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000152723.JPG",
@@ -6159,36 +6218,36 @@
      "broadcast": "電視",
      "ageRating": "不明",
      "premiereJP": "2027-01-07",
-     "premiereTW": "",
+     "premiereTW": "2027-01-07",
      "episodes": "",
      "studio": "ZERO-G、SABER WORKS",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://gachanime.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152723",
     "acgSn": "152723",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152723",
-    "title": "通過扭蛋增加同伴，組成最強的美少女軍團",
+    "title": "通過扭蛋增加同伴͏，組建成最強的美少女軍團",
     "titleJa": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
     "titleEn": "Gacha Girls Corps",
     "cover": "https://p2.bahamut.com.tw/B/ACG/c/23/0000152723.JPG",
     "genre": "奇幻冒險",
     "broadcast": "電視",
     "ageRating": "不明",
-    "premiereTW": "",
+    "premiereTW": "2027-01-07",
     "premiereJP": "2027-01-07",
     "studio": "ZERO-G、SABER WORKS",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://gachanime.jp/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2406,
+    "popularity": 2773,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 194030,
@@ -6214,8 +6273,14 @@
       "url": "https://www.crunchyroll.com/series/GT00355232/gacha-girls-corps"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E9%80%9A%E9%81%8E%E6%89%AD%E8%9B%8B%E5%A2%9E%E5%8A%A0%E5%90%8C%E4%BC%B4%CD%8F%EF%BC%8C%E7%B5%84%E5%BB%BA%E6%88%90%E6%9C%80%E5%BC%B7%E7%9A%84%E7%BE%8E%E5%B0%91%E5%A5%B3%E8%BB%8D%E5%9C%98",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-07"
    },
    {
@@ -6259,7 +6324,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 901,
+    "popularity": 1039,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214055,
@@ -6307,7 +6372,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155351",
     "acgSn": "155351",
@@ -6369,7 +6434,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155813",
     "acgSn": "155813",
@@ -6432,7 +6497,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-142265",
     "acgSn": "142265",
@@ -6453,7 +6518,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1517,
+    "popularity": 2354,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 183960,
@@ -6506,7 +6571,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-143848",
     "acgSn": "143848",
@@ -6573,7 +6638,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-148345",
     "acgSn": "148345",
@@ -6636,12 +6701,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Lidenfilm",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://www.historie.info/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-149137",
     "acgSn": "149137",
@@ -6656,13 +6721,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "Lidenfilm",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://www.historie.info/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1086,
+    "popularity": 1276,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 205130,
@@ -6680,8 +6745,14 @@
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%AD%B7%E5%8F%B2%E4%B9%8B%E7%9C%BC",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-08"
    },
    {
@@ -6697,14 +6768,14 @@
      "ageRating": "不明",
      "premiereJP": "2027-01-08",
      "premiereTW": "",
-     "episodes": "",
+     "episodes": "12",
      "studio": "A-1 Pictures",
      "agency": "",
      "official": "https://bless-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150209",
     "acgSn": "150209",
@@ -6770,13 +6841,13 @@
      "premiereJP": "2027-01-08",
      "premiereTW": "",
      "episodes": "",
-     "studio": "",
-     "agency": "",
+     "studio": "NICHICALINE",
+     "agency": "羚邦",
      "official": "https://anime.bang-dream.com/mygo-avemujica/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155501",
     "acgSn": "155501",
@@ -6791,13 +6862,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-08",
     "studio": "NICHICALINE",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://anime.bang-dream.com/mygo-avemujica/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2015,
+    "popularity": 2455,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189121,
@@ -6814,8 +6885,14 @@
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20BanG%20Dream!%20MyGO!!!!!%20%2F%2F%20Ave%20Mujica",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-08"
    },
    {
@@ -6914,7 +6991,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-146380",
     "acgSn": "146380",
@@ -6985,7 +7062,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-147559",
     "acgSn": "147559",
@@ -7033,7 +7110,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150753",
     "acgSn": "150753",
@@ -7109,7 +7186,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150980",
     "acgSn": "150980",
@@ -7172,7 +7249,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152345",
     "acgSn": "152345",
@@ -7240,7 +7317,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152631",
     "acgSn": "152631",
@@ -7261,7 +7338,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1533,
+    "popularity": 1791,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213360,
@@ -7330,7 +7407,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152890",
     "acgSn": "152890",
@@ -7351,7 +7428,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2026,
+    "popularity": 2092,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213877,
@@ -7399,12 +7476,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "J.C.STAFF",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://houtaidoumei.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153034",
     "acgSn": "153034",
@@ -7419,13 +7496,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-09",
     "studio": "J.C.STAFF",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://houtaidoumei.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1346,
+    "popularity": 1595,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214049,
@@ -7447,8 +7524,14 @@
       "url": "https://www.crunchyroll.com/series/GT00392353"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%82%B7%E5%8F%A3%E8%88%87%E7%B9%83%E5%B8%B6",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-09"
    },
    {
@@ -7471,7 +7554,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-156199",
     "acgSn": "156199",
@@ -7530,7 +7613,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150281",
     "acgSn": "150281",
@@ -7551,7 +7634,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 4268,
+    "popularity": 4417,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209224,
@@ -7600,12 +7683,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "A-1 Pictures",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://mashle.pw/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-139520",
     "acgSn": "139520",
@@ -7620,7 +7703,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "A-1 Pictures",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://mashle.pw/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -7649,8 +7732,14 @@
       "url": "https://www.crunchyroll.com/series/GDKHZEP8W/mashle-magic-and-muscles"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E8%82%8C%E8%82%89%E9%AD%94%E6%B3%95%E4%BD%BF-MASHLE-%20%E4%B8%89%E9%AD%94%E5%B0%8D%E7%88%AD%E7%A5%9E%E8%A6%BA%E8%80%85%E6%9C%80%E7%B5%82%E8%A9%A6%E9%A9%97%E7%AF%87",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-10"
    },
    {
@@ -7668,12 +7757,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "E&H production",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://ramenakaneko.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-143050",
     "acgSn": "143050",
@@ -7688,13 +7777,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "E&H production",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://ramenakaneko.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1489,
+    "popularity": 1778,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 185699,
@@ -7712,8 +7801,14 @@
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185699-LBNuYhvjYoHB.jpg",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%8B%89%E9%BA%B5%E8%B5%A4%E8%B2%93%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-10"
    },
    {
@@ -7736,7 +7831,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-144294",
     "acgSn": "144294",
@@ -7795,12 +7890,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "雲雀工作室",
-     "agency": "",
+     "agency": "回歸線娛樂",
      "official": "https://oretoyunii.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-144399",
     "acgSn": "144399",
@@ -7815,7 +7910,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "雲雀工作室",
-    "agency": "",
+    "agency": "回歸線娛樂",
     "official": "https://oretoyunii.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -7838,8 +7933,14 @@
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg",
     "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "回歸線娛樂（搜尋）",
+      "url": "https://www.youtube.com/results?search_query=%E5%9B%9E%E6%AD%B8%E7%B7%9A%E5%A8%9B%E6%A8%82%20%E6%88%91%E8%88%87%E6%82%A0%E5%93%A5%E5%93%A5%EF%BC%81",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-10"
    },
    {
@@ -7862,7 +7963,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-144537",
     "acgSn": "144537",
@@ -7883,7 +7984,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 9497,
+    "popularity": 9752,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189323,
@@ -7947,7 +8048,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-147241",
     "acgSn": "147241",
@@ -7968,7 +8069,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 685,
+    "popularity": 1121,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 198728,
@@ -8020,7 +8121,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153071",
     "acgSn": "153071",
@@ -8089,7 +8190,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153241",
     "acgSn": "153241",
@@ -8152,12 +8253,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "Sublimation",
-     "agency": "",
+     "agency": "木棉花",
      "official": "https://www.lovelive-anime.jp/hasunosora/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155171",
     "acgSn": "155171",
@@ -8172,7 +8273,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-10",
     "studio": "Sublimation",
-    "agency": "",
+    "agency": "木棉花",
     "official": "https://www.lovelive-anime.jp/hasunosora/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -8225,7 +8326,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-144031",
     "acgSn": "144031",
@@ -8290,12 +8391,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "BENTEN Film",
-     "agency": "",
+     "agency": "羚邦",
      "official": "https://akazukin-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153609",
     "acgSn": "153609",
@@ -8310,7 +8411,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-11",
     "studio": "BENTEN Film",
-    "agency": "",
+    "agency": "羚邦",
     "official": "https://akazukin-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -8338,8 +8439,14 @@
       "url": "https://www.crunchyroll.com/series/GT00393053"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%B0%8F%E7%B4%85%E5%B8%BD%EF%BC%8C%E5%9C%A8%E6%97%85%E9%80%94%E4%B8%AD%E9%81%87%E8%A6%8B%E5%B1%8D%E9%AB%94",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-11"
    },
    {
@@ -8362,7 +8469,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-135740",
     "acgSn": "135740",
@@ -8383,7 +8490,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 8893,
+    "popularity": 9128,
     "inQuarterly": true,
     "upcoming": true,
     "sites": [
@@ -8416,7 +8523,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-141561",
     "acgSn": "141561",
@@ -8464,7 +8571,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150683",
     "acgSn": "150683",
@@ -8485,7 +8592,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 5851,
+    "popularity": 5989,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209980,
@@ -8534,12 +8641,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "TMS ENTERTAINMENT",
-     "agency": "",
+     "agency": "Netflix",
      "official": "https://sakamotodays.jp/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-148952",
     "acgSn": "148952",
@@ -8554,7 +8661,7 @@
     "premiereTW": "",
     "premiereJP": "2027-01-18",
     "studio": "TMS ENTERTAINMENT",
-    "agency": "",
+    "agency": "Netflix",
     "official": "https://sakamotodays.jp/",
     "aniUrl": "",
     "latestEpisode": "",
@@ -8612,7 +8719,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-142243",
     "acgSn": "142243",
@@ -8683,7 +8790,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155525",
     "acgSn": "155525",
@@ -8755,7 +8862,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-136987",
     "acgSn": "136987",
@@ -8827,7 +8934,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-145707",
     "acgSn": "145707",
@@ -8888,7 +8995,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150502",
     "acgSn": "150502",
@@ -8951,7 +9058,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-155835",
     "acgSn": "155835",
@@ -8999,7 +9106,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-152470",
     "acgSn": "152470",
@@ -9047,7 +9154,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-153231",
     "acgSn": "153231",
@@ -9095,7 +9202,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+    "detailFetchedAt": "2026-12-19T15:25:52.494Z",
     "aniAnimeSn": "",
     "id": "acg-150722",
     "acgSn": "150722",
