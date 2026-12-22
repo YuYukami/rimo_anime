@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-22T03:01:53.776Z",
+ "updatedAt": "2026-12-22T17:36:04.331Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 5440,
+ "detailMissing": 5384,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -97,7 +97,13 @@
   "2004-FALL",
   "2004-SUMMER",
   "2004-SPRING",
-  "2004-WINTER"
+  "2004-WINTER",
+  "2003-FALL",
+  "2003-SUMMER",
+  "2003-SPRING",
+  "2003-WINTER",
+  "2002-FALL",
+  "2002-SUMMER"
  ],
  "years": {
   "1933": 1,
@@ -177,7 +183,7 @@
   "2023": 352,
   "2024": 350,
   "2025": 366,
-  "2026": 334
+  "2026": 336
  },
  "seasons": {
   "1933-SUMMER": 1,
@@ -427,7 +433,7 @@
   "2025-SUMMER": 90,
   "2025-SPRING": 99,
   "2025-WINTER": 90,
-  "2026-FALL": 87,
+  "2026-FALL": 89,
   "2026-SUMMER": 91,
   "2026-SPRING": 80,
   "2026-WINTER": 76
