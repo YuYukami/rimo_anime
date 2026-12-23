@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:52:01.595Z",
+ "generatedAt": "2026-12-23T17:09:46.946Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,546 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "125975",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125975",
-    "title": "偵探已經，死了。Season 2",
-    "titleJa": "探偵はもう、死んでいる。 Season 2",
-    "titleEn": "The Detective Is Already Dead Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
-    "genre": "推理懸疑",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-07",
-    "episodes": "",
-    "studio": "ENGI",
-    "agency": "木棉花",
-    "official": "https://tanmoshi-anime.jp/Season2/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114189",
-   "id": "acg-125975",
-   "acgSn": "125975",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=125975",
-   "title": "偵探已經，死了。Season 2",
-   "titleJa": "探偵はもう、死んでいる。 Season 2",
-   "titleEn": "The Detective Is Already Dead Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000125975.JPG",
-   "genre": "推理懸疑",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-07",
-   "premiereJP": "2026-10-07",
-   "studio": "ENGI",
-   "agency": "木棉花",
-   "official": "https://tanmoshi-anime.jp/Season2/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 4.7,
-   "popularity": 29118,
-   "inQuarterly": true,
-   "anilistId": 152677,
-   "anilistUrl": "https://anilist.co/anime/152677",
-   "totalEpisodes": 13,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery",
-    "Romance",
-    "Supernatural"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798029000,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51867",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLHuZZOeCIsd0",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "138501",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
-    "title": "佐佐木與文鳥小嗶 Season 2",
-    "titleJa": "佐々木とピーちゃん シーズン 2",
-    "titleEn": "Sasaki and Peeps Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "保護級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-07",
-    "episodes": "",
-    "studio": "SILVER LINK.",
-    "agency": "木棉花",
-    "official": "https://sasapi-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114194",
-   "id": "acg-138501",
-   "acgSn": "138501",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=138501",
-   "title": "佐佐木與文鳥小嗶 Season 2",
-   "titleJa": "佐々木とピーちゃん シーズン 2",
-   "titleEn": "Sasaki and Peeps Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/01/0000138501.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "保護級",
-   "premiereTW": "2026-10-07",
-   "premiereJP": "2026-10-07",
-   "studio": "SILVER LINK.",
-   "agency": "木棉花",
-   "official": "https://sasapi-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 4.9,
-   "popularity": 35117,
-   "inQuarterly": true,
-   "anilistId": 176314,
-   "anilistUrl": "https://anilist.co/anime/176314",
-   "totalEpisodes": 12,
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Mahou Shoujo"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798030800,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2412591"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51865",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLKfpXGXJdV4Y",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2412591",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "140275",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
-    "title": "魔法騎士雷阿斯",
-    "titleJa": "魔法騎士レイアース",
-    "titleEn": "Magic Knight Rayearth",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "保護級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-07",
-    "episodes": "",
-    "studio": "E&H production",
-    "agency": "羚邦",
-    "official": "https://rayearth-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114191",
-   "id": "acg-140275",
-   "acgSn": "140275",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=140275",
-   "title": "魔法騎士雷阿斯",
-   "titleJa": "魔法騎士レイアース",
-   "titleEn": "Magic Knight Rayearth",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/75/0000140275.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "保護級",
-   "premiereTW": "2026-10-07",
-   "premiereJP": "2026-10-07",
-   "studio": "E&H production",
-   "agency": "羚邦",
-   "official": "https://rayearth-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 4.9,
-   "popularity": 14441,
-   "inQuarterly": true,
-   "anilistId": 435,
-   "anilistUrl": "https://anilist.co/anime/435",
-   "totalEpisodes": 20,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Mahou Shoujo",
-    "Mecha"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx435-WO3USrR2jB5u.png",
-   "anilistLinks": [
-    {
-     "site": "Amazon Prime Video",
-     "url": "https://www.amazon.com/dp/B08MPW6Q2Y/"
-    },
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/magic-knight-rayearth"
-    },
-    {
-     "site": "Crackle",
-     "url": "https://www.crackle.com/details/6b813297-6c09-4699-a4bb-e1a3bc250b5b/magic-knight-rayearth-(english-dub)"
-    },
-    {
-     "site": "Tubi TV",
-     "url": "https://tubitv.com/series/300009547/magic-knight-rayearth"
-    },
-    {
-     "site": "RetroCrush",
-     "url": "https://www.retrocrush.tv/details/1000000025640/Magic-Knight-Rayearth-(English-Dubbed)"
-    },
-    {
-     "site": "RetroCrush",
-     "url": "https://www.retrocrush.tv/details/1000000025741/Magic-Knight-Rayearth-(Original-Japanese)"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLhLIuhReJ4ccJf7m1w3ClOWylJ0rUugcK"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51872",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLNSkiFi7V55g",
-     "kind": "official"
-    },
-    {
-     "name": "Prime Video",
-     "url": "https://www.amazon.com/dp/B08MPW6Q2Y/",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLhLIuhReJ4ccJf7m1w3ClOWylJ0rUugcK",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "151278",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151278",
-    "title": "世界最強的魔女，就此開始",
-    "titleJa": "世界最強の魔女、始めました",
-    "titleEn": "The World's Strongest Witch",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-07",
-    "episodes": "",
-    "studio": "Bridge、AISLE",
-    "agency": "木棉花",
-    "official": "https://sekamajo-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114190",
-   "id": "acg-151278",
-   "acgSn": "151278",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=151278",
-   "title": "世界最強的魔女，就此開始",
-   "titleJa": "世界最強の魔女、始めました",
-   "titleEn": "The World's Strongest Witch",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000151278.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-07",
-   "premiereJP": "2026-10-07",
-   "studio": "Bridge、AISLE",
-   "agency": "木棉花",
-   "official": "https://sekamajo-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 4.9,
-   "popularity": 50303,
-   "inQuarterly": true,
-   "anilistId": 211778,
-   "anilistUrl": "https://anilist.co/anime/211778",
-   "totalEpisodes": 12,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798030800,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2432827"
-    },
-    {
-     "site": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51866",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLAZ-ROApuBlI",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2432827",
-     "kind": "official"
-    },
-    {
-     "name": "YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-07"
-  },
-  {
-   "detail": {
-    "acgSn": "137069",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137069",
-    "title": "重生者的魔法一定要特別 第二季",
-    "titleJa": "帰還者の魔法は特別です 第2期",
-    "titleEn": "A Returner's Magic Should Be Special Season 2",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-08",
-    "episodes": "",
-    "studio": "ARVO ANIMATION",
-    "agency": "木棉花",
-    "official": "https://returners-magic.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114193",
-   "id": "acg-137069",
-   "acgSn": "137069",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137069",
-   "title": "重生者的魔法一定要特別 第二季",
-   "titleJa": "帰還者の魔法は特別です 第2期",
-   "titleEn": "A Returner's Magic Should Be Special Season 2",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/69/0000137069.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-08",
-   "premiereJP": "2026-10-07",
-   "studio": "ARVO ANIMATION",
-   "agency": "木棉花",
-   "official": "https://returners-magic.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 4.6,
-   "popularity": 32544,
-   "inQuarterly": true,
-   "anilistId": 172192,
-   "anilistUrl": "https://anilist.co/anime/172192",
-   "totalEpisodes": 12,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798040700,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special"
-    },
-    {
-     "site": "Bilibili TV",
-     "url": "https://www.bilibili.tv/en/media/2432495"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51871",
-     "kind": "official"
-    },
-    {
-     "name": "bilibili",
-     "url": "https://www.bilibili.tv/en/media/2432495",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E9%87%8D%E7%94%9F%E8%80%85%E7%9A%84%E9%AD%94%E6%B3%95%E4%B8%80%E5%AE%9A%E8%A6%81%E7%89%B9%E5%88%A5%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-08"
-  },
-  {
-   "detail": {
-    "acgSn": "152136",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152136",
-    "title": "獸王武神丹帝拜恩",
-    "titleJa": "獣王武神ダンデヴァイン",
-    "titleEn": "DANDIVINE",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
-    "genre": "科幻未來",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-07",
-    "premiereTW": "2026-10-08",
-    "episodes": "",
-    "studio": "LIDENFILMS、KAYAC ANIMATION",
-    "agency": "木棉花",
-    "official": "https://gattaishin.com/dandivine/zh/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
-    "aniEpisodes": 10
-   },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
-   "aniAnimeSn": "114192",
-   "id": "acg-152136",
-   "acgSn": "152136",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152136",
-   "title": "獸王武神丹帝拜恩",
-   "titleJa": "獣王武神ダンデヴァイン",
-   "titleEn": "DANDIVINE",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/36/0000152136.JPG",
-   "genre": "科幻未來",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-08",
-   "premiereJP": "2026-10-07",
-   "studio": "LIDENFILMS、KAYAC ANIMATION",
-   "agency": "木棉花",
-   "official": "https://gattaishin.com/dandivine/zh/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
-   "latestEpisode": "第10集",
-   "onAniGamer": true,
-   "rating": 3,
-   "popularity": 6953,
-   "inQuarterly": true,
-   "anilistId": 213068,
-   "anilistUrl": "https://anilist.co/anime/213068",
-   "totalEpisodes": 12,
-   "genres": [
-    "Action",
-    "Mecha"
-   ],
-   "format": "TV",
-   "nextAiring": {
-    "airingAt": 1798039800,
-    "episode": 12
-   },
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00385792/dandivine"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51870",
-     "kind": "official"
-    },
-    {
-     "name": "木棉花 YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLHAiR2_HNQdc",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-08"
-  },
   {
    "detail": {
     "acgSn": "148486",
@@ -569,9 +29,9 @@
     "agency": "羚邦",
     "official": "https://tetsuryo-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114227",
    "id": "acg-148486",
    "acgSn": "148486",
@@ -589,10 +49,10 @@
    "agency": "羚邦",
    "official": "https://tetsuryo-anime.com/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51901",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 13462,
+   "popularity": 13488,
    "inQuarterly": true,
    "anilistId": 199594,
    "anilistUrl": "https://anilist.co/anime/199594",
@@ -654,9 +114,9 @@
     "agency": "羚邦",
     "official": "https://hyouken-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114197",
    "id": "acg-151823",
    "acgSn": "151823",
@@ -674,7 +134,7 @@
    "agency": "羚邦",
    "official": "https://hyouken-anime.com/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51914",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.2,
    "popularity": 25596,
@@ -741,9 +201,9 @@
     "agency": "木棉花",
     "official": "https://toaru-project.com/item/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
-    "aniEpisodes": 9
+    "aniEpisodes": 10
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114202",
    "id": "acg-143816",
    "acgSn": "143816",
@@ -761,7 +221,7 @@
    "agency": "木棉花",
    "official": "https://toaru-project.com/item/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51881",
-   "latestEpisode": "第9集",
+   "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
    "popularity": 39562,
@@ -818,9 +278,9 @@
     "agency": "木棉花",
     "official": "https://hotaru-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114200",
    "id": "acg-149241",
    "acgSn": "149241",
@@ -838,10 +298,10 @@
    "agency": "木棉花",
    "official": "https://hotaru-anime.com/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51873",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.8,
-   "popularity": 47618,
+   "popularity": 47680,
    "inQuarterly": true,
    "anilistId": 205909,
    "anilistUrl": "https://anilist.co/anime/205909",
@@ -895,9 +355,9 @@
     "agency": "羚邦",
     "official": "https://the-vermilion-mask.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114203",
    "id": "acg-146157",
    "acgSn": "146157",
@@ -915,10 +375,10 @@
    "agency": "羚邦",
    "official": "https://the-vermilion-mask.com/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.3,
-   "popularity": 12534,
+   "popularity": 12549,
    "inQuarterly": true,
    "anilistId": 195571,
    "anilistUrl": "https://anilist.co/anime/195571",
@@ -975,7 +435,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-148578",
    "acgSn": "148578",
@@ -1040,9 +500,9 @@
     "agency": "ANIPLUS",
     "official": "https://zero-believers-anime.com/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114217",
    "id": "acg-149262",
    "acgSn": "149262",
@@ -1060,10 +520,10 @@
    "agency": "ANIPLUS",
    "official": "https://zero-believers-anime.com/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.6,
-   "popularity": 41780,
+   "popularity": 41935,
    "inQuarterly": true,
    "anilistId": 205896,
    "anilistUrl": "https://anilist.co/anime/205896",
@@ -1119,7 +579,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-149492",
    "acgSn": "149492",
@@ -1196,7 +656,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-153051",
    "acgSn": "153051",
@@ -1247,9 +707,9 @@
     "agency": "羚邦",
     "official": "https://www.fujitv.co.jp/darkmachine_anime/",
     "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
-    "aniEpisodes": 10
+    "aniEpisodes": 11
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "114188",
    "id": "acg-148362",
    "acgSn": "148362",
@@ -1267,10 +727,10 @@
    "agency": "羚邦",
    "official": "https://www.fujitv.co.jp/darkmachine_anime/",
    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51930",
-   "latestEpisode": "第10集",
+   "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 3.5,
-   "popularity": 6175,
+   "popularity": 6176,
    "inQuarterly": true,
    "anilistId": 179876,
    "anilistUrl": "https://anilist.co/anime/179876",
@@ -1332,7 +792,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-153107",
    "acgSn": "153107",
@@ -1379,7 +839,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-144706",
    "acgSn": "144706",
@@ -1449,7 +909,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-148521",
    "acgSn": "148521",
@@ -1527,7 +987,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-149304",
    "acgSn": "149304",
@@ -1585,7 +1045,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-152678",
    "acgSn": "152678",
@@ -1726,11 +1186,30 @@
    "rating": null,
    "popularity": 1,
    "inQuarterly": true,
+   "anilistId": 202282,
+   "anilistUrl": "https://anilist.co/anime/202282",
+   "totalEpisodes": 8,
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "format": "ONA",
+   "nextAiring": {
+    "airingAt": 1798556400,
+    "episode": 2
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+   "anilistLinks": [
+    {
+     "site": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37"
+    }
+   ],
    "sites": [
     {
      "name": "Disney+",
-     "url": "https://www.disneyplus.com/search?q=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%89%AD%E6%9B%B2%E4%BB%99%E5%A2%83%EF%BC%9A%E5%8B%95%E7%95%AB%E7%89%88%EF%BC%8D%E8%8E%BD%E5%8E%9F%E4%B9%8B%E7%88%AA%E7%AF%87",
-     "kind": "search"
+     "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
+     "kind": "official"
     }
    ],
    "taiwan": true,
@@ -1756,7 +1235,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-16T01:58:51.501Z",
+   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
    "aniAnimeSn": "",
    "id": "acg-152868",
    "acgSn": "152868",
@@ -1990,7 +1469,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3,
+    "popularity": 4,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 217011,
@@ -2208,7 +1687,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 7,
+    "popularity": 6,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 206798,
@@ -2482,7 +1961,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2477,
+    "popularity": 2575,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213497,
@@ -2768,7 +2247,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 5379,
+    "popularity": 5746,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213752,
@@ -2853,9 +2332,9 @@
      "Drama",
      "Slice of Life"
     ],
-    "format": "TV",
+    "format": "ONA",
     "nextAiring": {
-     "airingAt": 1799082000,
+     "airingAt": 1798822800,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217008-F5nigq5dj2hI.png",
@@ -3070,7 +2549,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2928,
+    "popularity": 3070,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213498,
@@ -3137,7 +2616,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2968,
+    "popularity": 3090,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209221,
@@ -3279,7 +2758,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3605,
+    "popularity": 3782,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 216624,
@@ -3423,7 +2902,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11,
+    "popularity": 12,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 204579,
@@ -3559,7 +3038,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3538,
+    "popularity": 3690,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 194030,
@@ -3636,7 +3115,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1291,
+    "popularity": 1349,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214055,
@@ -3830,7 +3309,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3570,
+    "popularity": 3809,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 183960,
@@ -4039,7 +3518,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1606,
+    "popularity": 1664,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 205130,
@@ -4180,7 +3659,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3226,
+    "popularity": 3375,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189121,
@@ -4327,7 +3806,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 14,
+    "popularity": 15,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 177704,
@@ -4820,7 +4299,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2234,
+    "popularity": 2275,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213877,
@@ -4894,7 +4373,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2023,
+    "popularity": 2118,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214049,
@@ -5026,7 +4505,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 4797,
+    "popularity": 4890,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209224,
@@ -5101,7 +4580,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2308,
+    "popularity": 2423,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 185699,
@@ -5302,7 +4781,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 10496,
+    "popularity": 10693,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189323,
@@ -5387,7 +4866,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1720,
+    "popularity": 1836,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 198728,
@@ -5665,7 +5144,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2587,
+    "popularity": 2714,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214969,
@@ -5675,9 +5154,9 @@
      "Fantasy",
      "Mystery"
     ],
-    "format": "TV",
+    "format": "ONA",
     "nextAiring": {
-     "airingAt": 1799676000,
+     "airingAt": 1798984800,
      "episode": 1
     },
     "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
@@ -5808,7 +5287,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 9790,
+    "popularity": 9973,
     "inQuarterly": true,
     "upcoming": true,
     "sites": [
@@ -5910,7 +5389,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 6396,
+    "popularity": 6501,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209980,
@@ -6422,7 +5901,7 @@
      "airingAt": 1802962800,
      "episode": 1
     },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-q8wPQWpcT4WV.png",
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-34NCp0hH3E1L.png",
     "anilistLinks": [],
     "sites": [],
     "taiwan": false,

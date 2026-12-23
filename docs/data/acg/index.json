@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T01:57:23.521Z",
+ "updatedAt": "2026-12-23T17:15:23.958Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 5331,
+ "detailMissing": 5275,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -109,7 +109,13 @@
   "2001-FALL",
   "2001-SUMMER",
   "2001-SPRING",
-  "2001-WINTER"
+  "2001-WINTER",
+  "2000-FALL",
+  "2000-SUMMER",
+  "2000-SPRING",
+  "2000-WINTER",
+  "1999-FALL",
+  "1999-SUMMER"
  ],
  "years": {
   "1933": 1,
