@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:28:36.483Z",
+ "generatedAt": "2026-12-23T01:52:01.595Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -132,7 +132,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 35051,
+   "popularity": 35117,
    "inQuarterly": true,
    "anilistId": 176314,
    "anilistUrl": "https://anilist.co/anime/176314",
@@ -219,7 +219,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 14426,
+   "popularity": 14441,
    "inQuarterly": true,
    "anilistId": 435,
    "anilistUrl": "https://anilist.co/anime/435",
@@ -677,7 +677,7 @@
    "latestEpisode": "第10集",
    "onAniGamer": true,
    "rating": 4.2,
-   "popularity": 25572,
+   "popularity": 25596,
    "inQuarterly": true,
    "anilistId": 212503,
    "anilistUrl": "https://anilist.co/anime/212503",
@@ -764,7 +764,7 @@
    "latestEpisode": "第9集",
    "onAniGamer": true,
    "rating": 4.9,
-   "popularity": 39492,
+   "popularity": 39562,
    "inQuarterly": true,
    "anilistId": 186742,
    "anilistUrl": "https://anilist.co/anime/186742",
@@ -2527,6 +2527,73 @@
    },
    {
     "detail": {
+     "acgSn": "156359",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156359",
+     "title": "春與源 ～70 歲才開始的育兒人生～",
+     "titleJa": "ハルとゲン ～70歳、はじめての子育て～",
+     "titleEn": "",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000156359.JPG",
+     "genre": "溫馨",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-04",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "Imagica Infos / Imageworks Studio",
+     "agency": "羚邦",
+     "official": "https://animationid.com/haruandgen/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-23T01:52:01.595Z",
+    "aniAnimeSn": "",
+    "id": "acg-156359",
+    "acgSn": "156359",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=156359",
+    "title": "春與源 ～70 歲才開始的育兒人生～",
+    "titleJa": "ハルとゲン ～70歳、はじめての子育て～",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/59/0000156359.JPG",
+    "genre": "溫馨",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-04",
+    "studio": "Imagica Infos / Imageworks Studio",
+    "agency": "羚邦",
+    "official": "https://animationid.com/haruandgen/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 0,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 216858,
+    "anilistUrl": "https://anilist.co/anime/216858",
+    "totalEpisodes": null,
+    "genres": [
+     "Slice of Life"
+    ],
+    "format": "TV_SHORT",
+    "nextAiring": {
+     "airingAt": 1799067360,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216858-NzPvwHTaYzID.png",
+    "anilistLinks": [],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E6%98%A5%E8%88%87%E6%BA%90%20%EF%BD%9E70%20%E6%AD%B2%E6%89%8D%E9%96%8B%E5%A7%8B%E7%9A%84%E8%82%B2%E5%85%92%E4%BA%BA%E7%94%9F%EF%BD%9E",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-04"
+   },
+   {
+    "detail": {
      "acgSn": "144422",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144422",
      "title": "黑岩目高不把我的可愛放在眼裡 第二季",
@@ -2730,6 +2797,83 @@
       "name": "木棉花 YouTube",
       "url": "https://www.youtube.com/results?search_query=%E6%9C%A8%E6%A3%89%E8%8A%B1%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20%E7%AC%AC%E4%BA%8C%E5%AD%A3",
       "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-05"
+   },
+   {
+    "detail": {
+     "acgSn": "154657",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154657",
+     "title": "新 美味大挑戰",
+     "titleJa": "新 美味しんぼ",
+     "titleEn": "",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000154657.JPG",
+     "genre": "料理美食",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-05",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "SynergySP × VEGA ENTERTAINMENT",
+     "agency": "Crunchyroll",
+     "official": "https://shin-oishinbo-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-23T01:52:01.595Z",
+    "aniAnimeSn": "",
+    "id": "acg-154657",
+    "acgSn": "154657",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=154657",
+    "title": "新 美味大挑戰",
+    "titleJa": "新 美味しんぼ",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000154657.JPG",
+    "genre": "料理美食",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-05",
+    "studio": "SynergySP × VEGA ENTERTAINMENT",
+    "agency": "Crunchyroll",
+    "official": "https://shin-oishinbo-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 1,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 217008,
+    "anilistUrl": "https://anilist.co/anime/217008",
+    "totalEpisodes": null,
+    "genres": [
+     "Drama",
+     "Slice of Life"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799082000,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217008-F5nigq5dj2hI.png",
+    "anilistLinks": [
+     {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/@Oishinbo"
+     },
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com"
+     }
+    ],
+    "sites": [
+     {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@Oishinbo",
+      "kind": "official"
      }
     ],
     "taiwan": true,
@@ -3170,6 +3314,76 @@
    },
    {
     "detail": {
+     "acgSn": "147819",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147819",
+     "title": "一式警花動了戀心。",
+     "titleJa": "一式さんは恋を知りたい。",
+     "titleEn": "ISSHIKI-SAN wa KOI wo SHIRITAI.",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000147819.JPG",
+     "genre": "戀愛",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-07",
+     "premiereTW": "",
+     "episodes": "12",
+     "studio": "作樂CREATE",
+     "agency": "Crunchyroll",
+     "official": "https://isshikisan-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-22T17:28:36.483Z",
+    "aniAnimeSn": "",
+    "id": "acg-147819",
+    "acgSn": "147819",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147819",
+    "title": "一式警花動了戀心。",
+    "titleJa": "一式さんは恋を知りたい。",
+    "titleEn": "ISSHIKI-SAN wa KOI wo SHIRITAI.",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000147819.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-07",
+    "studio": "作樂CREATE",
+    "agency": "Crunchyroll",
+    "official": "https://isshikisan-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 12,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 200578,
+    "anilistUrl": "https://anilist.co/anime/200578",
+    "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Ecchi",
+     "Mystery",
+     "Romance"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799325000,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00392340"
+     }
+    ],
+    "sites": [],
+    "taiwan": true,
+    "premiere": "2027-01-07"
+   },
+   {
+    "detail": {
      "acgSn": "149048",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149048",
      "title": "你是地雷系女子嗎？地原同學",
@@ -3573,76 +3787,6 @@
     "anilistLinks": [],
     "sites": [],
     "taiwan": false,
-    "premiere": "2027-01-07"
-   },
-   {
-    "detail": {
-     "acgSn": "147819",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147819",
-     "title": "一式警花動了戀心。",
-     "titleJa": "一式さんは恋を知りたい。",
-     "titleEn": "ISSHIKI-SAN wa KOI wo SHIRITAI.",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000147819.JPG",
-     "genre": "戀愛",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-07",
-     "premiereTW": "",
-     "episodes": "12",
-     "studio": "作樂CREATE",
-     "agency": "Crunchyroll",
-     "official": "https://isshikisan-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-22T17:28:36.483Z",
-    "aniAnimeSn": "",
-    "id": "acg-147819",
-    "acgSn": "147819",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=147819",
-    "title": "一式警花動了戀心。",
-    "titleJa": "一式さんは恋を知りたい。",
-    "titleEn": "ISSHIKI-SAN wa KOI wo SHIRITAI.",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/19/0000147819.JPG",
-    "genre": "戀愛",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-07",
-    "studio": "作樂CREATE",
-    "agency": "Crunchyroll",
-    "official": "https://isshikisan-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 12,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 200578,
-    "anilistUrl": "https://anilist.co/anime/200578",
-    "totalEpisodes": null,
-    "genres": [
-     "Action",
-     "Comedy",
-     "Ecchi",
-     "Mystery",
-     "Romance"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799325000,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
-    "anilistLinks": [
-     {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/series/GT00392340"
-     }
-    ],
-    "sites": [],
-    "taiwan": true,
     "premiere": "2027-01-07"
    },
    {
