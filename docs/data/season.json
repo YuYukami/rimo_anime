@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:09:00.821Z",
+ "generatedAt": "2026-12-25T01:58:23.430Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -206,7 +206,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 4.3,
-   "popularity": 12561,
+   "popularity": 12573,
    "inQuarterly": true,
    "anilistId": 195571,
    "anilistUrl": "https://anilist.co/anime/195571",
@@ -944,7 +944,7 @@
     "aniUrl": "",
     "aniEpisodes": 0
    },
-   "detailFetchedAt": "2026-12-18T01:05:48.889Z",
+   "detailFetchedAt": "2026-12-25T01:58:23.430Z",
    "aniAnimeSn": "",
    "id": "acg-156233",
    "acgSn": "156233",
@@ -1030,13 +1030,13 @@
    "anilistLinks": [
     {
      "site": "Disney Plus",
-     "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37"
+     "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
     }
    ],
    "sites": [
     {
      "name": "Disney+",
-     "url": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37",
+     "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
      "kind": "official"
     }
    ],
@@ -2408,6 +2408,80 @@
    },
    {
     "detail": {
+     "acgSn": "146784",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146784",
+     "title": "結界師的一輪華",
+     "titleJa": "結界師の一輪華",
+     "titleEn": "",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/84/0000146784.JPG",
+     "genre": "戀愛",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-06",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "TROYCA",
+     "agency": "Netflix",
+     "official": "https://kekkaishi-ichirinka-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-24T17:09:00.821Z",
+    "aniAnimeSn": "",
+    "id": "acg-146784",
+    "acgSn": "146784",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146784",
+    "title": "結界師的一輪華",
+    "titleJa": "結界師の一輪華",
+    "titleEn": "",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/84/0000146784.JPG",
+    "genre": "戀愛",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-06",
+    "studio": "TROYCA",
+    "agency": "Netflix",
+    "official": "https://kekkaishi-ichirinka-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 8,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 197619,
+    "anilistUrl": "https://anilist.co/anime/197619",
+    "totalEpisodes": null,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799244000,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+    "anilistLinks": [
+     {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/82036677"
+     }
+    ],
+    "sites": [
+     {
+      "name": "Netflix",
+      "url": "https://www.netflix.com/title/82036677",
+      "kind": "official"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-06"
+   },
+   {
+    "detail": {
      "acgSn": "152724",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
      "title": "用鍋子擋子彈的同時",
@@ -2612,80 +2686,6 @@
      }
     ],
     "sites": [],
-    "taiwan": true,
-    "premiere": "2027-01-06"
-   },
-   {
-    "detail": {
-     "acgSn": "146784",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146784",
-     "title": "結界師的一輪華",
-     "titleJa": "結界師の一輪華",
-     "titleEn": "",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/84/0000146784.JPG",
-     "genre": "戀愛",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-06",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "TROYCA",
-     "agency": "Netflix",
-     "official": "https://kekkaishi-ichirinka-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-24T17:09:00.821Z",
-    "aniAnimeSn": "",
-    "id": "acg-146784",
-    "acgSn": "146784",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146784",
-    "title": "結界師的一輪華",
-    "titleJa": "結界師の一輪華",
-    "titleEn": "",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/84/0000146784.JPG",
-    "genre": "戀愛",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-06",
-    "studio": "TROYCA",
-    "agency": "Netflix",
-    "official": "https://kekkaishi-ichirinka-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 8,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 197619,
-    "anilistUrl": "https://anilist.co/anime/197619",
-    "totalEpisodes": null,
-    "genres": [
-     "Drama",
-     "Fantasy",
-     "Romance"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799244000,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
-    "anilistLinks": [
-     {
-      "site": "Netflix",
-      "url": "https://www.netflix.com/title/82036677"
-     }
-    ],
-    "sites": [
-     {
-      "name": "Netflix",
-      "url": "https://www.netflix.com/title/82036677",
-      "kind": "official"
-     }
-    ],
     "taiwan": true,
     "premiere": "2027-01-06"
    },
@@ -3631,7 +3631,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3375,
+    "popularity": 3714,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189121,
@@ -3678,7 +3678,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-21T19:44:59.702Z",
+    "detailFetchedAt": "2026-12-25T01:58:23.430Z",
     "aniAnimeSn": "",
     "id": "acg-156296",
     "acgSn": "156296",
@@ -3778,7 +3778,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 15,
+    "popularity": 2428,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 177704,
@@ -4345,7 +4345,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2118,
+    "popularity": 2235,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214049,
@@ -4435,6 +4435,70 @@
     "sites": [],
     "taiwan": false,
     "premiere": "2027-01-09"
+   },
+   {
+    "detail": {
+     "acgSn": "144294",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144294",
+     "title": "ARCANADEA 阿爾卡納蒂亞",
+     "titleJa": "アルカナディア",
+     "titleEn": "ARCANADEA",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
+     "genre": "科幻未來",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-10",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "橫濱Animation Laboratory",
+     "agency": "",
+     "official": "https://www.arcanadea-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-22T17:28:36.483Z",
+    "aniAnimeSn": "",
+    "id": "acg-144294",
+    "acgSn": "144294",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144294",
+    "title": "ARCANADEA 阿爾卡納蒂亞",
+    "titleJa": "アルカナディア",
+    "titleEn": "ARCANADEA",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
+    "genre": "科幻未來",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-10",
+    "studio": "橫濱Animation Laboratory",
+    "agency": "",
+    "official": "https://www.arcanadea-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 4,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 185697,
+    "anilistUrl": "https://anilist.co/anime/185697",
+    "totalEpisodes": null,
+    "genres": [],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799512200,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/"
+     }
+    ],
+    "sites": [],
+    "taiwan": false,
+    "premiere": "2027-01-10"
    },
    {
     "detail": {
@@ -4578,70 +4642,6 @@
      }
     ],
     "taiwan": true,
-    "premiere": "2027-01-10"
-   },
-   {
-    "detail": {
-     "acgSn": "144294",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144294",
-     "title": "ARCANADEA 阿爾卡納蒂亞",
-     "titleJa": "アルカナディア",
-     "titleEn": "ARCANADEA",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
-     "genre": "科幻未來",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-10",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "橫濱Animation Laboratory",
-     "agency": "",
-     "official": "https://www.arcanadea-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-22T17:28:36.483Z",
-    "aniAnimeSn": "",
-    "id": "acg-144294",
-    "acgSn": "144294",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144294",
-    "title": "ARCANADEA 阿爾卡納蒂亞",
-    "titleJa": "アルカナディア",
-    "titleEn": "ARCANADEA",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/94/0000144294.JPG",
-    "genre": "科幻未來",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-10",
-    "studio": "橫濱Animation Laboratory",
-    "agency": "",
-    "official": "https://www.arcanadea-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 4,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 185697,
-    "anilistUrl": "https://anilist.co/anime/185697",
-    "totalEpisodes": null,
-    "genres": [],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799512200,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
-    "anilistLinks": [
-     {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
-     }
-    ],
-    "sites": [],
-    "taiwan": false,
     "premiere": "2027-01-10"
    },
    {
@@ -5125,7 +5125,7 @@
     "genres": [
      "Comedy"
     ],
-    "format": "TV",
+    "format": "TV_SHORT",
     "nextAiring": {
      "airingAt": 1799532000,
      "episode": 1
@@ -5320,7 +5320,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 10176,
+    "popularity": 10379,
     "inQuarterly": true,
     "upcoming": true,
     "sites": [
@@ -5476,7 +5476,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-21T19:44:59.702Z",
+    "detailFetchedAt": "2026-12-25T01:58:23.430Z",
     "aniAnimeSn": "",
     "id": "acg-156295",
     "acgSn": "156295",
