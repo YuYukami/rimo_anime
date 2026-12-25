@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-25T02:03:41.928Z",
+ "updatedAt": "2026-12-25T17:15:31.710Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 5094,
+ "detailMissing": 5032,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -133,7 +133,13 @@
   "1995-FALL",
   "1995-SUMMER",
   "1995-SPRING",
-  "1995-WINTER"
+  "1995-WINTER",
+  "1994-FALL",
+  "1994-SUMMER",
+  "1994-SPRING",
+  "1994-WINTER",
+  "1993-FALL",
+  "1993-SUMMER"
  ],
  "years": {
   "1933": 1,
