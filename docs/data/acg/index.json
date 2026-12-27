@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-26T16:16:17.228Z",
+ "updatedAt": "2026-12-27T01:11:25.269Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 4888,
+ "detailMissing": 4810,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -151,7 +151,13 @@
   "1991-SPRING",
   "1991-WINTER",
   "1990-FALL",
-  "1990-SUMMER"
+  "1990-SUMMER",
+  "1990-SPRING",
+  "1990-WINTER",
+  "1989-FALL",
+  "1989-SUMMER",
+  "1989-SPRING",
+  "1989-WINTER"
  ],
  "years": {
   "1933": 1,
@@ -231,7 +237,7 @@
   "2023": 352,
   "2024": 350,
   "2025": 366,
-  "2026": 336
+  "2026": 337
  },
  "seasons": {
   "1933-SUMMER": 1,
@@ -481,7 +487,7 @@
   "2025-SUMMER": 90,
   "2025-SPRING": 99,
   "2025-WINTER": 90,
-  "2026-FALL": 89,
+  "2026-FALL": 90,
   "2026-SUMMER": 91,
   "2026-SPRING": 80,
   "2026-WINTER": 76

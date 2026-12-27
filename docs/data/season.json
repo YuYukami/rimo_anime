@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:11:00.003Z",
+ "generatedAt": "2026-12-27T01:06:17.338Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,145 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "146157",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
-    "title": "朱色假面",
-    "titleJa": "朱色の仮面",
-    "titleEn": "THE VERMILION MASK",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-10",
-    "premiereTW": "2026-10-10",
-    "episodes": "",
-    "studio": "100studio",
-    "agency": "羚邦",
-    "official": "https://the-vermilion-mask.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
-   "aniAnimeSn": "114203",
-   "id": "acg-146157",
-   "acgSn": "146157",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=146157",
-   "title": "朱色假面",
-   "titleJa": "朱色の仮面",
-   "titleEn": "THE VERMILION MASK",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/57/0000146157.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-10",
-   "premiereJP": "2026-10-10",
-   "studio": "100studio",
-   "agency": "羚邦",
-   "official": "https://the-vermilion-mask.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4.3,
-   "popularity": 12578,
-   "inQuarterly": true,
-   "anilistId": 195571,
-   "anilistUrl": "https://anilist.co/anime/195571",
-   "totalEpisodes": 12,
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00384015"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51919",
-     "kind": "official"
-    },
-    {
-     "name": "Ani-One YouTube",
-     "url": "https://www.youtube.com/playlist?list=PLB_KS-c7Tg50",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-10"
-  },
-  {
-   "detail": {
-    "acgSn": "148578",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148578",
-    "title": "恐怖收集者",
-    "titleJa": "恐怖コレクター",
-    "titleEn": "Horror Collector",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
-    "genre": "靈異神怪",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereJP": "2026-10-10",
-    "premiereTW": "",
-    "episodes": "",
-    "studio": "Studio Palette",
-    "agency": "Crunchyroll",
-    "official": "https://www.nhk-character.com/chara/kyoufucollector/",
-    "aniUrl": "",
-    "aniEpisodes": 0
-   },
-   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
-   "aniAnimeSn": "",
-   "id": "acg-148578",
-   "acgSn": "148578",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=148578",
-   "title": "恐怖收集者",
-   "titleJa": "恐怖コレクター",
-   "titleEn": "Horror Collector",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/78/0000148578.JPG",
-   "genre": "靈異神怪",
-   "broadcast": "電視",
-   "ageRating": "不明",
-   "premiereTW": "",
-   "premiereJP": "2026-10-10",
-   "studio": "Studio Palette",
-   "agency": "Crunchyroll",
-   "official": "https://www.nhk-character.com/chara/kyoufucollector/",
-   "aniUrl": "",
-   "latestEpisode": "",
-   "onAniGamer": false,
-   "rating": null,
-   "popularity": 7,
-   "inQuarterly": true,
-   "anilistId": 203473,
-   "anilistUrl": "https://anilist.co/anime/203473",
-   "totalEpisodes": 12,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Supernatural"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00383993"
-    }
-   ],
-   "sites": [],
-   "taiwan": true,
-   "premiere": "2026-10-10"
-  },
   {
    "detail": {
     "acgSn": "149262",
@@ -885,6 +746,81 @@
   },
   {
    "detail": {
+    "acgSn": "155461",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
+    "title": "Spirit Circle -魂環-",
+    "titleJa": "スピリットサークル -魂環-",
+    "titleEn": "Spirit Circle",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereJP": "2026-12-27",
+    "premiereTW": "",
+    "episodes": "18",
+    "studio": "NAGOMI、EOTA",
+    "agency": "REMOW",
+    "official": "https://www.spiritcircle.jp/",
+    "aniUrl": "",
+    "aniEpisodes": 0
+   },
+   "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+   "aniAnimeSn": "",
+   "id": "acg-155461",
+   "acgSn": "155461",
+   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
+   "title": "Spirit Circle -魂環-",
+   "titleJa": "スピリットサークル -魂環-",
+   "titleEn": "Spirit Circle",
+   "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
+   "genre": "奇幻冒險",
+   "broadcast": "電視",
+   "ageRating": "不明",
+   "premiereTW": "",
+   "premiereJP": "2026-12-27",
+   "studio": "NAGOMI、EOTA",
+   "agency": "REMOW",
+   "official": "https://www.spiritcircle.jp/",
+   "aniUrl": "",
+   "latestEpisode": "",
+   "onAniGamer": false,
+   "rating": null,
+   "popularity": 11,
+   "inQuarterly": true,
+   "anilistId": 219548,
+   "anilistUrl": "https://anilist.co/anime/219548",
+   "totalEpisodes": 18,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "format": "TV",
+   "nextAiring": {
+    "airingAt": 1798362000,
+    "episode": 1
+   },
+   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+   "anilistLinks": [
+    {
+     "site": "Crunchyroll",
+     "url": "https://www.crunchyroll.com/series/GT00384011"
+    }
+   ],
+   "sites": [
+    {
+     "name": "REMOW（搜尋）",
+     "url": "https://www.youtube.com/results?search_query=REMOW%20Spirit%20Circle%20-%E9%AD%82%E7%92%B0-",
+     "kind": "search"
+    }
+   ],
+   "taiwan": true,
+   "premiere": "2026-12-27"
+  },
+  {
+   "detail": {
     "acgSn": "152868",
     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152868",
     "title": "劇場版 藥師少女的獨語 亡妃的祕寶",
@@ -953,82 +889,6 @@
   "season": "WINTER",
   "label": "2027 年 1 月（冬季）新番",
   "items": [
-   {
-    "detail": {
-     "acgSn": "155461",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
-     "title": "Spirit Circle -魂環-",
-     "titleJa": "スピリットサークル -魂環-",
-     "titleEn": "Spirit Circle",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
-     "genre": "奇幻冒險",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2026-12-27",
-     "premiereTW": "",
-     "episodes": "18",
-     "studio": "NAGOMI、EOTA",
-     "agency": "REMOW",
-     "official": "https://www.spiritcircle.jp/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
-    "aniAnimeSn": "",
-    "id": "acg-155461",
-    "acgSn": "155461",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=155461",
-    "title": "Spirit Circle -魂環-",
-    "titleJa": "スピリットサークル -魂環-",
-    "titleEn": "Spirit Circle",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/61/0000155461.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2026-12-27",
-    "studio": "NAGOMI、EOTA",
-    "agency": "REMOW",
-    "official": "https://www.spiritcircle.jp/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 9,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 219548,
-    "anilistUrl": "https://anilist.co/anime/219548",
-    "totalEpisodes": 18,
-    "genres": [
-     "Action",
-     "Comedy",
-     "Romance",
-     "Sci-Fi",
-     "Supernatural"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1798362000,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-    "anilistLinks": [
-     {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/series/GT00384011"
-     }
-    ],
-    "sites": [
-     {
-      "name": "REMOW（搜尋）",
-      "url": "https://www.youtube.com/results?search_query=REMOW%20Spirit%20Circle%20-%E9%AD%82%E7%92%B0-",
-      "kind": "search"
-     }
-    ],
-    "taiwan": true,
-    "premiere": "2026-12-27"
-   },
    {
     "detail": {
      "acgSn": "149867",
@@ -1350,7 +1210,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1786,
+    "popularity": 1843,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207328,
@@ -1567,7 +1427,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11,
+    "popularity": 12,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209661,
@@ -2428,7 +2288,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3376,
+    "popularity": 3500,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209221,
@@ -3471,7 +3331,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3714,
+    "popularity": 3859,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189121,
