@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:52:29.601Z",
+ "generatedAt": "2026-12-28T01:49:09.008Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -11,154 +11,6 @@
   "AniList"
  ],
  "items": [
-  {
-   "detail": {
-    "acgSn": "149262",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149262",
-    "title": "和沒有信徒的女神大人一起攻略異世界",
-    "titleJa": "信者ゼロの女神サマと始める異世界攻略",
-    "titleEn": "Full Clearing Another World under a Goddess with Zero Belivers",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "輔12級",
-    "premiereJP": "2026-10-11",
-    "premiereTW": "2026-10-11",
-    "episodes": "",
-    "studio": "HORNETS",
-    "agency": "ANIPLUS",
-    "official": "https://zero-believers-anime.com/",
-    "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
-    "aniEpisodes": 11
-   },
-   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
-   "aniAnimeSn": "114217",
-   "id": "acg-149262",
-   "acgSn": "149262",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149262",
-   "title": "和沒有信徒的女神大人一起攻略異世界",
-   "titleJa": "信者ゼロの女神サマと始める異世界攻略",
-   "titleEn": "Full Clearing Another World under a Goddess with Zero Belivers",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/62/0000149262.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "輔12級",
-   "premiereTW": "2026-10-11",
-   "premiereJP": "2026-10-11",
-   "studio": "HORNETS",
-   "agency": "ANIPLUS",
-   "official": "https://zero-believers-anime.com/",
-   "aniUrl": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
-   "latestEpisode": "第11集",
-   "onAniGamer": true,
-   "rating": 4.6,
-   "popularity": 42282,
-   "inQuarterly": true,
-   "anilistId": 205896,
-   "anilistUrl": "https://anilist.co/anime/205896",
-   "totalEpisodes": 12,
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-   "anilistLinks": [
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
-    }
-   ],
-   "sites": [
-    {
-     "name": "巴哈姆特動畫瘋",
-     "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51890",
-     "kind": "official"
-    },
-    {
-     "name": "ANIPLUS（搜尋）",
-     "url": "https://www.youtube.com/results?search_query=ANIPLUS%20%E5%92%8C%E6%B2%92%E6%9C%89%E4%BF%A1%E5%BE%92%E7%9A%84%E5%A5%B3%E7%A5%9E%E5%A4%A7%E4%BA%BA%E4%B8%80%E8%B5%B7%E6%94%BB%E7%95%A5%E7%95%B0%E4%B8%96%E7%95%8C",
-     "kind": "search"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-11"
-  },
-  {
-   "detail": {
-    "acgSn": "149492",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149492",
-    "title": "七龍珠超：比魯斯",
-    "titleJa": "ドラゴンボール超 ビルス",
-    "titleEn": "",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereJP": "2026-10-11",
-    "premiereTW": "",
-    "episodes": "",
-    "studio": "",
-    "agency": "Netflix",
-    "official": "https://dragonball-super.com/",
-    "aniUrl": "",
-    "aniEpisodes": 0
-   },
-   "detailFetchedAt": "2026-12-23T17:09:46.946Z",
-   "aniAnimeSn": "",
-   "id": "acg-149492",
-   "acgSn": "149492",
-   "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149492",
-   "title": "七龍珠超：比魯斯",
-   "titleJa": "ドラゴンボール超 ビルス",
-   "titleEn": "",
-   "cover": "https://p2.bahamut.com.tw/B/ACG/c/92/0000149492.JPG",
-   "genre": "奇幻冒險",
-   "broadcast": "電視",
-   "ageRating": "不明",
-   "premiereTW": "",
-   "premiereJP": "2026-10-11",
-   "studio": "Toei Animation",
-   "agency": "Netflix",
-   "official": "https://dragonball-super.com/",
-   "aniUrl": "",
-   "latestEpisode": "",
-   "onAniGamer": false,
-   "rating": null,
-   "popularity": 15,
-   "inQuarterly": true,
-   "anilistId": 206814,
-   "anilistUrl": "https://anilist.co/anime/206814",
-   "totalEpisodes": null,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "format": "TV",
-   "nextAiring": null,
-   "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-   "anilistLinks": [
-    {
-     "site": "Netflix",
-     "url": "https://www.netflix.com/title/83189604"
-    },
-    {
-     "site": "Crunchyroll",
-     "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-    }
-   ],
-   "sites": [
-    {
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/83189604",
-     "kind": "official"
-    }
-   ],
-   "taiwan": true,
-   "premiere": "2026-10-11"
-  },
   {
    "detail": {
     "acgSn": "153051",
@@ -1204,7 +1056,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1843,
+    "popularity": 1901,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207328,
@@ -1348,7 +1200,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 6,
+    "popularity": 7,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207251,
@@ -1839,7 +1691,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 6912,
+    "popularity": 7160,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213752,
@@ -2120,7 +1972,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-24T17:09:00.821Z",
+    "detailFetchedAt": "2026-12-28T01:49:09.008Z",
     "aniAnimeSn": "",
     "id": "acg-146784",
     "acgSn": "146784",
@@ -2424,7 +2276,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 4367,
+    "popularity": 4508,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 216624,
@@ -3393,7 +3245,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 0,
+    "popularity": 1,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 216404,
@@ -4029,7 +3881,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2394,
+    "popularity": 2476,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213877,
@@ -4379,7 +4231,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1136,
+    "popularity": 1284,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 188546,
@@ -5020,7 +4872,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 10791,
+    "popularity": 11005,
     "inQuarterly": true,
     "upcoming": true,
     "sites": [
