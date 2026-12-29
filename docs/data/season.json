@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:42:33.958Z",
+ "generatedAt": "2026-12-29T04:03:58.400Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -105,7 +105,7 @@
    "latestEpisode": "第11集",
    "onAniGamer": true,
    "rating": 3.5,
-   "popularity": 6290,
+   "popularity": 6298,
    "inQuarterly": true,
    "anilistId": 179876,
    "anilistUrl": "https://anilist.co/anime/179876",
@@ -755,7 +755,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149867",
     "acgSn": "149867",
@@ -843,7 +843,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1711,
+    "popularity": 1823,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 174427,
@@ -879,7 +879,7 @@
      "title": "貓與龍 第二季",
      "titleJa": "猫と竜 第2期",
      "titleEn": "",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG?v=1798428075",
      "genre": "奇幻冒險",
      "broadcast": "電視",
      "ageRating": "不明",
@@ -892,7 +892,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-154565",
     "acgSn": "154565",
@@ -900,7 +900,7 @@
     "title": "貓與龍 第二季",
     "titleJa": "猫と竜 第2期",
     "titleEn": "",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/65/0000154565.JPG?v=1798428075",
     "genre": "奇幻冒險",
     "broadcast": "電視",
     "ageRating": "不明",
@@ -913,7 +913,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 7,
+    "popularity": 8,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 217011,
@@ -965,7 +965,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-143807",
     "acgSn": "143807",
@@ -986,7 +986,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2832,
+    "popularity": 3029,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 186741,
@@ -1035,7 +1035,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149690",
     "acgSn": "149690",
@@ -1056,7 +1056,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1901,
+    "popularity": 1954,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207328,
@@ -1110,7 +1110,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153543",
     "acgSn": "153543",
@@ -1161,6 +1161,79 @@
    },
    {
     "detail": {
+     "acgSn": "153609",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153609",
+     "title": "小紅帽，在旅途中遇見屍體",
+     "titleJa": "赤ずきん、旅の途中で死体と出会う。",
+     "titleEn": "Red Riding Hood: A Detective Story",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
+     "genre": "推理懸疑",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-03",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "BENTEN Film",
+     "agency": "羚邦",
+     "official": "https://akazukin-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-153609",
+    "acgSn": "153609",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153609",
+    "title": "小紅帽，在旅途中遇見屍體",
+    "titleJa": "赤ずきん、旅の途中で死体と出会う。",
+    "titleEn": "Red Riding Hood: A Detective Story",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-03",
+    "studio": "BENTEN Film",
+    "agency": "羚邦",
+    "official": "https://akazukin-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 3390,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 214969,
+    "anilistUrl": "https://anilist.co/anime/214969",
+    "totalEpisodes": null,
+    "genres": [
+     "Fantasy",
+     "Mystery"
+    ],
+    "format": "ONA",
+    "nextAiring": {
+     "airingAt": 1798984800,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00393053"
+     }
+    ],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%B0%8F%E7%B4%85%E5%B8%BD%EF%BC%8C%E5%9C%A8%E6%97%85%E9%80%94%E4%B8%AD%E9%81%87%E8%A6%8B%E5%B1%8D%E9%AB%94",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-03"
+   },
+   {
+    "detail": {
      "acgSn": "149623",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=149623",
      "title": "入間同學入魔了！ if Episode of 魔手黨",
@@ -1173,13 +1246,13 @@
      "premiereJP": "2027-01-04",
      "premiereTW": "",
      "episodes": "12",
-     "studio": "",
+     "studio": "龍之子製作",
      "agency": "木棉花",
      "official": "https://www.nhk-character.com/chara/irumafia/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149623",
     "acgSn": "149623",
@@ -1193,14 +1266,14 @@
     "ageRating": "不明",
     "premiereTW": "",
     "premiereJP": "2027-01-04",
-    "studio": "Tatsunoko Production",
+    "studio": "龍之子製作",
     "agency": "木棉花",
     "official": "https://www.nhk-character.com/chara/irumafia/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 7,
+    "popularity": 1356,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207251,
@@ -1252,7 +1325,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150491",
     "acgSn": "150491",
@@ -1316,7 +1389,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-151042",
     "acgSn": "151042",
@@ -1361,90 +1434,6 @@
      }
     ],
     "sites": [],
-    "taiwan": true,
-    "premiere": "2027-01-04"
-   },
-   {
-    "detail": {
-     "acgSn": "152722",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152722",
-     "title": "啟程的魔王城",
-     "titleJa": "すだちの魔王城",
-     "titleEn": "The Fledgling Demon Lord's Starter Shop",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG",
-     "genre": "奇幻冒險",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-04",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "project No.9",
-     "agency": "羚邦",
-     "official": "https://www.sudachi-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
-    "aniAnimeSn": "",
-    "id": "acg-152722",
-    "acgSn": "152722",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152722",
-    "title": "啟程的魔王城",
-    "titleJa": "すだちの魔王城",
-    "titleEn": "The Fledgling Demon Lord's Starter Shop",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG",
-    "genre": "奇幻冒險",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-04",
-    "studio": "project No.9",
-    "agency": "羚邦",
-    "official": "https://www.sudachi-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 3082,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 213497,
-    "anilistUrl": "https://anilist.co/anime/213497",
-    "totalEpisodes": null,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Comedy",
-     "Fantasy"
-    ],
-    "format": "ONA",
-    "nextAiring": {
-     "airingAt": 1798727400,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
-    "anilistLinks": [
-     {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/series/GT00392351"
-     },
-     {
-      "site": "YouTube",
-      "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
-     }
-    ],
-    "sites": [
-     {
-      "name": "YouTube",
-      "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
-      "kind": "official"
-     },
-     {
-      "name": "Ani-One YouTube",
-      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%95%9F%E7%A8%8B%E7%9A%84%E9%AD%94%E7%8E%8B%E5%9F%8E",
-      "kind": "search"
-     }
-    ],
     "taiwan": true,
     "premiere": "2027-01-04"
    },
@@ -1534,7 +1523,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-156359",
     "acgSn": "156359",
@@ -1583,6 +1572,69 @@
    },
    {
     "detail": {
+     "acgSn": "150980",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
+     "title": "筆、手銬和事實婚",
+     "titleJa": "ペンと手錠と事実婚",
+     "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
+     "genre": "推理懸疑",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-04",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "EMT Squared",
+     "agency": "",
+     "official": "https://pentowappa-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-150980",
+    "acgSn": "150980",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
+    "title": "筆、手銬和事實婚",
+    "titleJa": "ペンと手錠と事実婚",
+    "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-04",
+    "studio": "EMT Squared",
+    "agency": "",
+    "official": "https://pentowappa-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 7,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 211070,
+    "anilistUrl": "https://anilist.co/anime/211070",
+    "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Mystery",
+     "Romance"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799510400,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
+    "anilistLinks": [],
+    "sites": [],
+    "taiwan": false,
+    "premiere": "2027-01-04"
+   },
+   {
+    "detail": {
      "acgSn": "144422",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144422",
      "title": "黑岩目高不把我的可愛放在眼裡 第二季",
@@ -1601,7 +1653,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-144422",
     "acgSn": "144422",
@@ -1668,7 +1720,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150213",
     "acgSn": "150213",
@@ -1736,7 +1788,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152829",
     "acgSn": "152829",
@@ -1757,7 +1809,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 7160,
+    "popularity": 7377,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213752,
@@ -1811,7 +1863,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-154657",
     "acgSn": "154657",
@@ -1934,6 +1986,73 @@
    },
    {
     "detail": {
+     "acgSn": "152724",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
+     "title": "用鍋子擋子彈的同時",
+     "titleJa": "鍋に弾丸を受けながら",
+     "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
+     "genre": "料理美食",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-05",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "J.C.STAFF",
+     "agency": "羚邦",
+     "official": "https://nabetama.asmik-ace.co.jp/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-152724",
+    "acgSn": "152724",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
+    "title": "用鍋子擋子彈的同時",
+    "titleJa": "鍋に弾丸を受けながら",
+    "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
+    "genre": "料理美食",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-05",
+    "studio": "J.C.STAFF",
+    "agency": "羚邦",
+    "official": "https://nabetama.asmik-ace.co.jp/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 3801,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 213498,
+    "anilistUrl": "https://anilist.co/anime/213498",
+    "totalEpisodes": null,
+    "genres": [
+     "Slice of Life"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799598540,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png",
+    "anilistLinks": [],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%94%A8%E9%8D%8B%E5%AD%90%E6%93%8B%E5%AD%90%E5%BD%88%E7%9A%84%E5%90%8C%E6%99%82",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-01-05"
+   },
+   {
+    "detail": {
      "acgSn": "137340",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=137340",
      "title": "淘氣！刀劍亂舞",
@@ -1952,7 +2071,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-137340",
     "acgSn": "137340",
@@ -2094,73 +2213,6 @@
    },
    {
     "detail": {
-     "acgSn": "152724",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
-     "title": "用鍋子擋子彈的同時",
-     "titleJa": "鍋に弾丸を受けながら",
-     "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
-     "genre": "料理美食",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-06",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "J.C.STAFF",
-     "agency": "羚邦",
-     "official": "https://nabetama.asmik-ace.co.jp/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
-    "aniAnimeSn": "",
-    "id": "acg-152724",
-    "acgSn": "152724",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
-    "title": "用鍋子擋子彈的同時",
-    "titleJa": "鍋に弾丸を受けながら",
-    "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
-    "genre": "料理美食",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-06",
-    "studio": "J.C.STAFF",
-    "agency": "羚邦",
-    "official": "https://nabetama.asmik-ace.co.jp/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 3690,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 213498,
-    "anilistUrl": "https://anilist.co/anime/213498",
-    "totalEpisodes": null,
-    "genres": [
-     "Slice of Life"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799598540,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png",
-    "anilistLinks": [],
-    "sites": [
-     {
-      "name": "Ani-One YouTube",
-      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%94%A8%E9%8D%8B%E5%AD%90%E6%93%8B%E5%AD%90%E5%BD%88%E7%9A%84%E5%90%8C%E6%99%82",
-      "kind": "search"
-     }
-    ],
-    "taiwan": true,
-    "premiere": "2027-01-06"
-   },
-   {
-    "detail": {
      "acgSn": "153567",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153567",
      "title": "異世界轉生騷動記",
@@ -2179,7 +2231,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153567",
     "acgSn": "153567",
@@ -2253,7 +2305,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-154669",
     "acgSn": "154669",
@@ -2321,7 +2373,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-154318",
     "acgSn": "154318",
@@ -2342,7 +2394,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 4669,
+    "popularity": 4810,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 216624,
@@ -2395,7 +2447,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-147819",
     "acgSn": "147819",
@@ -2465,7 +2517,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149048",
     "acgSn": "149048",
@@ -2533,7 +2585,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149169",
     "acgSn": "149169",
@@ -2601,7 +2653,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152723",
     "acgSn": "152723",
@@ -2622,7 +2674,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 4460,
+    "popularity": 4588,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 194030,
@@ -2699,7 +2751,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1613,
+    "popularity": 1652,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214055,
@@ -2747,7 +2799,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155351",
     "acgSn": "155351",
@@ -2809,7 +2861,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155813",
     "acgSn": "155813",
@@ -2872,7 +2924,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-142265",
     "acgSn": "142265",
@@ -2946,7 +2998,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-143848",
     "acgSn": "143848",
@@ -3013,7 +3065,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-148345",
     "acgSn": "148345",
@@ -3081,7 +3133,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-149137",
     "acgSn": "149137",
@@ -3150,7 +3202,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150209",
     "acgSn": "150209",
@@ -3171,7 +3223,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1277,
+    "popularity": 1431,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 208766,
@@ -3222,7 +3274,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155501",
     "acgSn": "155501",
@@ -3369,7 +3421,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-139520",
     "acgSn": "139520",
@@ -3390,7 +3442,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 6072,
+    "popularity": 6749,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 177704,
@@ -3443,7 +3495,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-144294",
     "acgSn": "144294",
@@ -3507,7 +3559,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-146380",
     "acgSn": "146380",
@@ -3581,7 +3633,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-147559",
     "acgSn": "147559",
@@ -3629,7 +3681,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150753",
     "acgSn": "150753",
@@ -3687,69 +3739,6 @@
    },
    {
     "detail": {
-     "acgSn": "150980",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
-     "title": "筆、手銬和事實婚",
-     "titleJa": "ペンと手錠と事実婚",
-     "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
-     "genre": "推理懸疑",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-09",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "EMT Squared",
-     "agency": "",
-     "official": "https://pentowappa-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
-    "aniAnimeSn": "",
-    "id": "acg-150980",
-    "acgSn": "150980",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
-    "title": "筆、手銬和事實婚",
-    "titleJa": "ペンと手錠と事実婚",
-    "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
-    "genre": "推理懸疑",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-09",
-    "studio": "EMT Squared",
-    "agency": "",
-    "official": "https://pentowappa-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 6,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 211070,
-    "anilistUrl": "https://anilist.co/anime/211070",
-    "totalEpisodes": null,
-    "genres": [
-     "Comedy",
-     "Mystery",
-     "Romance"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799510400,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
-    "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
-    "premiere": "2027-01-09"
-   },
-   {
-    "detail": {
      "acgSn": "152345",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152345",
      "title": "愛情接合器",
@@ -3768,7 +3757,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152345",
     "acgSn": "152345",
@@ -3836,7 +3825,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152631",
     "acgSn": "152631",
@@ -3926,7 +3915,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152890",
     "acgSn": "152890",
@@ -4000,7 +3989,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153034",
     "acgSn": "153034",
@@ -4073,7 +4062,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-156199",
     "acgSn": "156199",
@@ -4132,7 +4121,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150281",
     "acgSn": "150281",
@@ -4207,7 +4196,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-143050",
     "acgSn": "143050",
@@ -4228,7 +4217,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2919,
+    "popularity": 2996,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 185699,
@@ -4276,7 +4265,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-144399",
     "acgSn": "144399",
@@ -4297,7 +4286,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1284,
+    "popularity": 1409,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 188546,
@@ -4344,7 +4333,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-144537",
     "acgSn": "144537",
@@ -4365,7 +4354,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11805,
+    "popularity": 12031,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 189323,
@@ -4429,7 +4418,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-147241",
     "acgSn": "147241",
@@ -4502,7 +4491,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153071",
     "acgSn": "153071",
@@ -4571,7 +4560,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153241",
     "acgSn": "153241",
@@ -4592,7 +4581,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3257,
+    "popularity": 3493,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214461,
@@ -4645,7 +4634,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155171",
     "acgSn": "155171",
@@ -4666,7 +4655,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3,
+    "popularity": 546,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 210157,
@@ -4756,79 +4745,6 @@
    },
    {
     "detail": {
-     "acgSn": "153609",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153609",
-     "title": "小紅帽，在旅途中遇見屍體",
-     "titleJa": "赤ずきん、旅の途中で死体と出会う。",
-     "titleEn": "Red Riding Hood: A Detective Story",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
-     "genre": "推理懸疑",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-11",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "BENTEN Film",
-     "agency": "羚邦",
-     "official": "https://akazukin-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
-    "aniAnimeSn": "",
-    "id": "acg-153609",
-    "acgSn": "153609",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=153609",
-    "title": "小紅帽，在旅途中遇見屍體",
-    "titleJa": "赤ずきん、旅の途中で死体と出会う。",
-    "titleEn": "Red Riding Hood: A Detective Story",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/09/0000153609.JPG",
-    "genre": "推理懸疑",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-11",
-    "studio": "BENTEN Film",
-    "agency": "羚邦",
-    "official": "https://akazukin-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 3281,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 214969,
-    "anilistUrl": "https://anilist.co/anime/214969",
-    "totalEpisodes": null,
-    "genres": [
-     "Fantasy",
-     "Mystery"
-    ],
-    "format": "ONA",
-    "nextAiring": {
-     "airingAt": 1798984800,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
-    "anilistLinks": [
-     {
-      "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/series/GT00393053"
-     }
-    ],
-    "sites": [
-     {
-      "name": "Ani-One YouTube",
-      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%B0%8F%E7%B4%85%E5%B8%BD%EF%BC%8C%E5%9C%A8%E6%97%85%E9%80%94%E4%B8%AD%E9%81%87%E8%A6%8B%E5%B1%8D%E9%AB%94",
-      "kind": "search"
-     }
-    ],
-    "taiwan": true,
-    "premiere": "2027-01-11"
-   },
-   {
-    "detail": {
      "acgSn": "144031",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144031",
      "title": "巨人大小姐",
@@ -4842,12 +4758,12 @@
      "premiereTW": "",
      "episodes": "",
      "studio": "龍之子",
-     "agency": "",
+     "agency": "ANIPLUS",
      "official": "https://giant-ojosama-anime.com/",
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-144031",
     "acgSn": "144031",
@@ -4862,13 +4778,13 @@
     "premiereTW": "",
     "premiereJP": "2027-01-12",
     "studio": "龍之子",
-    "agency": "",
+    "agency": "ANIPLUS",
     "official": "https://giant-ojosama-anime.com/",
     "aniUrl": "",
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11,
+    "popularity": 1135,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 187303,
@@ -4893,8 +4809,14 @@
       "url": "https://www.hidive.com"
      }
     ],
-    "sites": [],
-    "taiwan": false,
+    "sites": [
+     {
+      "name": "ANIPLUS（搜尋）",
+      "url": "https://www.youtube.com/results?search_query=ANIPLUS%20%E5%B7%A8%E4%BA%BA%E5%A4%A7%E5%B0%8F%E5%A7%90",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
     "premiere": "2027-01-12"
    },
    {
@@ -4917,7 +4839,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-135740",
     "acgSn": "135740",
@@ -4938,7 +4860,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11005,
+    "popularity": 11212,
     "inQuarterly": true,
     "upcoming": true,
     "sites": [
@@ -4971,7 +4893,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-141561",
     "acgSn": "141561",
@@ -5025,7 +4947,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150683",
     "acgSn": "150683",
@@ -5046,7 +4968,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 7128,
+    "popularity": 7255,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209980,
@@ -5172,7 +5094,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-148952",
     "acgSn": "148952",
@@ -5245,7 +5167,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-142243",
     "acgSn": "142243",
@@ -5316,7 +5238,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155525",
     "acgSn": "155525",
@@ -5388,7 +5310,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-136987",
     "acgSn": "136987",
@@ -5460,7 +5382,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-145707",
     "acgSn": "145707",
@@ -5521,7 +5443,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150502",
     "acgSn": "150502",
@@ -5584,7 +5506,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-155835",
     "acgSn": "155835",
@@ -5632,7 +5554,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-152470",
     "acgSn": "152470",
@@ -5680,7 +5602,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-153231",
     "acgSn": "153231",
@@ -5728,7 +5650,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-26T01:54:51.008Z",
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
     "aniAnimeSn": "",
     "id": "acg-150722",
     "acgSn": "150722",
@@ -5755,6 +5677,90 @@
     "sites": [],
     "taiwan": false,
     "premiere": "2027-03-26"
+   },
+   {
+    "detail": {
+     "acgSn": "152722",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152722",
+     "title": "啟程的魔王城",
+     "titleJa": "すだちの魔王城",
+     "titleEn": "The Fledgling Demon Lord's Starter Shop",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG?v=1798512560",
+     "genre": "奇幻冒險",
+     "broadcast": "電視",
+     "ageRating": "輔12級",
+     "premiereJP": "2027-01-04",
+     "premiereTW": "2027-12-31",
+     "episodes": "",
+     "studio": "project No.9",
+     "agency": "羚邦",
+     "official": "https://www.sudachi-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-152722",
+    "acgSn": "152722",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152722",
+    "title": "啟程的魔王城",
+    "titleJa": "すだちの魔王城",
+    "titleEn": "The Fledgling Demon Lord's Starter Shop",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG?v=1798512560",
+    "genre": "奇幻冒險",
+    "broadcast": "電視",
+    "ageRating": "輔12級",
+    "premiereTW": "2027-12-31",
+    "premiereJP": "2027-01-04",
+    "studio": "project No.9",
+    "agency": "羚邦",
+    "official": "https://www.sudachi-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 3155,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 213497,
+    "anilistUrl": "https://anilist.co/anime/213497",
+    "totalEpisodes": null,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "format": "ONA",
+    "nextAiring": {
+     "airingAt": 1798727400,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+    "anilistLinks": [
+     {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00392351"
+     },
+     {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+     }
+    ],
+    "sites": [
+     {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA",
+      "kind": "official"
+     },
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E5%95%9F%E7%A8%8B%E7%9A%84%E9%AD%94%E7%8E%8B%E5%9F%8E",
+      "kind": "search"
+     }
+    ],
+    "taiwan": true,
+    "premiere": "2027-12-31"
    }
   ]
  }
