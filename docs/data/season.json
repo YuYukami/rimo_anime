@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:50:14.679Z",
+ "generatedAt": "2026-12-30T02:20:10.357Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -1099,7 +1099,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com"
+      "url": "https://www.crunchyroll.com/series/GT00393636"
      }
     ],
     "sites": [],
@@ -1309,11 +1309,74 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://crunchyroll.com"
+      "url": "https://www.crunchyroll.com/series/GT00392389"
      }
     ],
     "sites": [],
     "taiwan": true,
+    "premiere": "2027-01-04"
+   },
+   {
+    "detail": {
+     "acgSn": "150980",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
+     "title": "筆、手銬和事實婚",
+     "titleJa": "ペンと手錠と事実婚",
+     "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
+     "genre": "推理懸疑",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-04",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "EMT Squared",
+     "agency": "",
+     "official": "https://pentowappa-anime.com/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-150980",
+    "acgSn": "150980",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
+    "title": "筆、手銬和事實婚",
+    "titleJa": "ペンと手錠と事実婚",
+    "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
+    "genre": "推理懸疑",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-04",
+    "studio": "EMT Squared",
+    "agency": "",
+    "official": "https://pentowappa-anime.com/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 7,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 211070,
+    "anilistUrl": "https://anilist.co/anime/211070",
+    "totalEpisodes": null,
+    "genres": [
+     "Comedy",
+     "Mystery",
+     "Romance"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799510400,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
+    "anilistLinks": [],
+    "sites": [],
+    "taiwan": false,
     "premiere": "2027-01-04"
    },
    {
@@ -1519,69 +1582,6 @@
    },
    {
     "detail": {
-     "acgSn": "150980",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
-     "title": "筆、手銬和事實婚",
-     "titleJa": "ペンと手錠と事実婚",
-     "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
-     "genre": "推理懸疑",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-04",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "EMT Squared",
-     "agency": "",
-     "official": "https://pentowappa-anime.com/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
-    "aniAnimeSn": "",
-    "id": "acg-150980",
-    "acgSn": "150980",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=150980",
-    "title": "筆、手銬和事實婚",
-    "titleJa": "ペンと手錠と事実婚",
-    "titleEn": "A Pen, Handcuffs, and a Common-Low Marriage",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/80/0000150980.JPG",
-    "genre": "推理懸疑",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-04",
-    "studio": "EMT Squared",
-    "agency": "",
-    "official": "https://pentowappa-anime.com/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 7,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 211070,
-    "anilistUrl": "https://anilist.co/anime/211070",
-    "totalEpisodes": null,
-    "genres": [
-     "Comedy",
-     "Mystery",
-     "Romance"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799510400,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
-    "anilistLinks": [],
-    "sites": [],
-    "taiwan": false,
-    "premiere": "2027-01-04"
-   },
-   {
-    "detail": {
      "acgSn": "144422",
      "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=144422",
      "title": "黑岩目高不把我的可愛放在眼裡 第二季",
@@ -1708,10 +1708,77 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com"
+      "url": "https://www.crunchyroll.com/series/GT00392348"
      }
     ],
     "sites": [],
+    "taiwan": true,
+    "premiere": "2027-01-05"
+   },
+   {
+    "detail": {
+     "acgSn": "152724",
+     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
+     "title": "用鍋子擋子彈的同時",
+     "titleJa": "鍋に弾丸を受けながら",
+     "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
+     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
+     "genre": "料理美食",
+     "broadcast": "電視",
+     "ageRating": "不明",
+     "premiereJP": "2027-01-05",
+     "premiereTW": "",
+     "episodes": "",
+     "studio": "J.C.STAFF",
+     "agency": "羚邦",
+     "official": "https://nabetama.asmik-ace.co.jp/",
+     "aniUrl": "",
+     "aniEpisodes": 0
+    },
+    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
+    "aniAnimeSn": "",
+    "id": "acg-152724",
+    "acgSn": "152724",
+    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
+    "title": "用鍋子擋子彈的同時",
+    "titleJa": "鍋に弾丸を受けながら",
+    "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
+    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
+    "genre": "料理美食",
+    "broadcast": "電視",
+    "ageRating": "不明",
+    "premiereTW": "",
+    "premiereJP": "2027-01-05",
+    "studio": "J.C.STAFF",
+    "agency": "羚邦",
+    "official": "https://nabetama.asmik-ace.co.jp/",
+    "aniUrl": "",
+    "latestEpisode": "",
+    "onAniGamer": false,
+    "rating": null,
+    "popularity": 3801,
+    "inQuarterly": true,
+    "upcoming": true,
+    "anilistId": 213498,
+    "anilistUrl": "https://anilist.co/anime/213498",
+    "totalEpisodes": null,
+    "genres": [
+     "Slice of Life"
+    ],
+    "format": "TV",
+    "nextAiring": {
+     "airingAt": 1799598540,
+     "episode": 1
+    },
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-8cGkVASJBcAL.jpg",
+    "anilistLinks": [],
+    "sites": [
+     {
+      "name": "Ani-One YouTube",
+      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%94%A8%E9%8D%8B%E5%AD%90%E6%93%8B%E5%AD%90%E5%BD%88%E7%9A%84%E5%90%8C%E6%99%82",
+      "kind": "search"
+     }
+    ],
     "taiwan": true,
     "premiere": "2027-01-05"
    },
@@ -1925,77 +1992,10 @@
      "airingAt": 1799154000,
      "episode": 1
     },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-FMRlzJZ64Yzw.jpg",
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
     "anilistLinks": [],
     "sites": [],
     "taiwan": false,
-    "premiere": "2027-01-05"
-   },
-   {
-    "detail": {
-     "acgSn": "152724",
-     "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
-     "title": "用鍋子擋子彈的同時",
-     "titleJa": "鍋に弾丸を受けながら",
-     "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
-     "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
-     "genre": "料理美食",
-     "broadcast": "電視",
-     "ageRating": "不明",
-     "premiereJP": "2027-01-05",
-     "premiereTW": "",
-     "episodes": "",
-     "studio": "J.C.STAFF",
-     "agency": "羚邦",
-     "official": "https://nabetama.asmik-ace.co.jp/",
-     "aniUrl": "",
-     "aniEpisodes": 0
-    },
-    "detailFetchedAt": "2026-12-29T04:03:58.400Z",
-    "aniAnimeSn": "",
-    "id": "acg-152724",
-    "acgSn": "152724",
-    "acgUrl": "https://acg.gamer.com.tw/acgDetail.php?s=152724",
-    "title": "用鍋子擋子彈的同時",
-    "titleJa": "鍋に弾丸を受けながら",
-    "titleEn": "NABETAMA GETTING SHOTS ON FRYING PAN",
-    "cover": "https://p2.bahamut.com.tw/B/ACG/c/24/0000152724.JPG",
-    "genre": "料理美食",
-    "broadcast": "電視",
-    "ageRating": "不明",
-    "premiereTW": "",
-    "premiereJP": "2027-01-05",
-    "studio": "J.C.STAFF",
-    "agency": "羚邦",
-    "official": "https://nabetama.asmik-ace.co.jp/",
-    "aniUrl": "",
-    "latestEpisode": "",
-    "onAniGamer": false,
-    "rating": null,
-    "popularity": 3801,
-    "inQuarterly": true,
-    "upcoming": true,
-    "anilistId": 213498,
-    "anilistUrl": "https://anilist.co/anime/213498",
-    "totalEpisodes": null,
-    "genres": [
-     "Slice of Life"
-    ],
-    "format": "TV",
-    "nextAiring": {
-     "airingAt": 1799598540,
-     "episode": 1
-    },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png",
-    "anilistLinks": [],
-    "sites": [
-     {
-      "name": "Ani-One YouTube",
-      "url": "https://www.youtube.com/results?search_query=Ani-One%20%E7%94%A8%E9%8D%8B%E5%AD%90%E6%93%8B%E5%AD%90%E5%BD%88%E7%9A%84%E5%90%8C%E6%99%82",
-      "kind": "search"
-     }
-    ],
-    "taiwan": true,
     "premiere": "2027-01-05"
    },
    {
@@ -2053,7 +2053,7 @@
      "airingAt": 1799196840,
      "episode": 1
     },
-    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-swSZ8tepzbOw.jpg",
+    "coverHQ": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-7kxhUOxwuu3U.jpg",
     "anilistLinks": [
      {
       "site": "Amazon Prime Video",
@@ -2361,7 +2361,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
+      "url": "https://www.crunchyroll.com/series/GT00392347"
      }
     ],
     "sites": [
@@ -2985,7 +2985,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
+      "url": "https://www.crunchyroll.com/series/GT00392395"
      }
     ],
     "sites": [],
@@ -3033,7 +3033,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 11,
+    "popularity": 1824,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 202564,
@@ -3170,7 +3170,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1431,
+    "popularity": 1531,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 208766,
@@ -3793,7 +3793,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2945,
+    "popularity": 3032,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213360,
@@ -3883,7 +3883,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2476,
+    "popularity": 2525,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213877,
@@ -4233,7 +4233,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1409,
+    "popularity": 1515,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 188546,
