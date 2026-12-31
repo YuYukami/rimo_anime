@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T17:38:53.970Z",
+ "updatedAt": "2026-12-31T02:06:49.918Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 4242,
+ "detailMissing": 4167,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -199,7 +199,13 @@
   "1979-WINTER",
   "1978-FALL",
   "1978-SUMMER",
-  "1978-SPRING"
+  "1978-SPRING",
+  "1978-WINTER",
+  "1977-FALL",
+  "1977-SUMMER",
+  "1977-SPRING",
+  "1977-WINTER",
+  "1976-FALL"
  ],
  "years": {
   "1933": 1,

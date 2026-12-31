@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:33:27.885Z",
+ "generatedAt": "2026-12-31T02:01:37.571Z",
  "season": {
   "year": 2026,
   "season": "FALL",
@@ -640,7 +640,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2,
+    "popularity": 3,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 207782,
@@ -1210,7 +1210,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 16,
+    "popularity": 17,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209661,
@@ -1357,7 +1357,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com"
+      "url": "https://www.crunchyroll.com/series/GT00392349"
      }
     ],
     "sites": [],
@@ -1538,7 +1538,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 5,
+    "popularity": 6,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 188892,
@@ -2021,7 +2021,7 @@
      "aniUrl": "",
      "aniEpisodes": 0
     },
-    "detailFetchedAt": "2026-12-28T01:49:09.008Z",
+    "detailFetchedAt": "2026-12-31T02:01:37.571Z",
     "aniAnimeSn": "",
     "id": "acg-146784",
     "acgSn": "146784",
@@ -2116,7 +2116,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3917,
+    "popularity": 4018,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209221,
@@ -2136,7 +2136,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
+      "url": "https://www.crunchyroll.com/series/GT00392341"
      }
     ],
     "sites": [
@@ -2422,7 +2422,7 @@
     "anilistLinks": [
      {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/"
+      "url": "https://www.crunchyroll.com/series/GT00392332"
      }
     ],
     "sites": [],
@@ -2615,7 +2615,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1652,
+    "popularity": 1697,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 214055,
@@ -2950,7 +2950,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 1824,
+    "popularity": 2642,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 202564,
@@ -3710,7 +3710,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 3032,
+    "popularity": 3113,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213360,
@@ -3800,7 +3800,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 2525,
+    "popularity": 2566,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 213877,
@@ -4006,7 +4006,7 @@
     "latestEpisode": "",
     "onAniGamer": false,
     "rating": null,
-    "popularity": 5495,
+    "popularity": 5599,
     "inQuarterly": true,
     "upcoming": true,
     "anilistId": 209224,
