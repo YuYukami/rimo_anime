@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-01T02:24:30.567Z",
+ "updatedAt": "2027-01-01T18:10:06.169Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 4008,
+ "detailMissing": 3930,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -218,7 +218,13 @@
   "1974-SUMMER",
   "1974-SPRING",
   "1974-WINTER",
-  "1973-FALL"
+  "1973-FALL",
+  "1973-SPRING",
+  "1973-WINTER",
+  "1972-FALL",
+  "1972-SPRING",
+  "1971-FALL",
+  "1970-FALL"
  ],
  "years": {
   "1933": 1,
@@ -299,7 +305,7 @@
   "2024": 350,
   "2025": 366,
   "2026": 337,
-  "2027": 1
+  "2027": 3
  },
  "seasons": {
   "1933-SUMMER": 1,
@@ -553,6 +559,6 @@
   "2026-SUMMER": 91,
   "2026-SPRING": 80,
   "2026-WINTER": 76,
-  "2027-WINTER": 1
+  "2027-WINTER": 3
  }
 }
