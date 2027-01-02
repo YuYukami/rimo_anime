@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-01T18:10:06.169Z",
+ "updatedAt": "2027-01-02T02:24:58.835Z",
  "nextPage": 568,
  "totalPages": 567,
  "complete": true,
  "oldest": "1933-07-14",
- "detailMissing": 3930,
+ "detailMissing": 3845,
  "anilistDone2": [
   "2026-FALL",
   "2026-SUMMER",
@@ -224,7 +224,13 @@
   "1972-FALL",
   "1972-SPRING",
   "1971-FALL",
-  "1970-FALL"
+  "1970-FALL",
+  "1970-SPRING",
+  "1969-FALL",
+  "1969-SUMMER",
+  "1969-SPRING",
+  "1969-WINTER",
+  "1968-FALL"
  ],
  "years": {
   "1933": 1,
